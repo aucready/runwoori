@@ -14,7 +14,7 @@
 {
 "path": "month/2026-10.html",
 "url": "https://runwoori.com/month/2026-10.html",
-"indexable": true,
+"indexable": false,
 "count": 10,
 "changefreq": "yearly",
 "priority": "0.4",
@@ -24,7 +24,7 @@
 {
 "path": "month/2026-11.html",
 "url": "https://runwoori.com/month/2026-11.html",
-"indexable": true,
+"indexable": false,
 "count": 116,
 "changefreq": "yearly",
 "priority": "0.4",

@@ -14,6 +14,7 @@ import json, os, re, sys, html, datetime, collections, hashlib
 sys.path.insert(0, os.path.dirname(__file__))
 import build_race_pages as brp
 import build_overseas as bo
+import head_snippets
 from hubs import MIN_MONTH, MIN_REGION, MIN_HUB, REGIONS, DISTS, months_of, month_keys, region_keys, year_keys, dist_indexable   # 허브 기준은 hubs.py 한 곳에서
 
 ROOT = brp.ROOT; SITE = brp.SITE; TODAY = brp.TODAY
@@ -57,7 +58,8 @@ def read_races():
     pages = {p['id']: p for p in json.load(open(os.path.join(ROOT, 'data', 'race_pages.json'), encoding='utf8'))['pages']}
     allr = {}
     for rid, rec in arch.items():
-        if not pages.get(rid, {}).get('indexable'): continue
+        pg = pages.get(rid, {})
+        if not pg.get('listed', pg.get('indexable')): continue   # 목록 노출 기준(색인 여부와 별개)
         allr[rid] = cur.get(rid) or brp.adapt({k: v for k, v in rec.items() if k != '_last_seen'})
     fetched = (src.get('fetched_at') or '')[:10]
     return cur, allr, fetched
@@ -106,7 +108,7 @@ def para(t, extra=''): return f'<p class="ed-body lp-p"{extra}>{t}</p>'
 def stamp(fetched):
     d = brp.pd(fetched) if fetched else TODAY
     return (f'<p class="ed-small lp-src">이 페이지는 하루 한 번 자동으로 다시 만들어져요(마지막 갱신 {TODAY.year}.{TODAY.month:02d}.{TODAY.day:02d} · 대회 데이터 수집 {d.year}.{d.month:02d}.{d.day:02d}). '
-            f'대회 정보는 <a class="ed-link" href="https://www.kormarathon.com" target="_blank" rel="noopener noreferrer">KorMarathon</a>의 공개 정보와 대회 공식 홈페이지에서 확인한 값만 사용해요. '
+            f'대회 정보는 대회 공식 홈페이지에서 확인한 값을 기준으로 하고, 공식 확인 전 항목은 <a class="ed-link" href="https://www.kormarathon.com" target="_blank" rel="noopener noreferrer">KorMarathon</a> 공개 목록 값을 참고용으로 보여 줘요(<a class="ed-link" href="editorial-policy.html">편집·데이터 정책</a>). '
             f'일정·참가비·접수 기간은 바뀔 수 있으니 신청 전에 각 대회 공식 홈페이지를 꼭 확인하세요. 틀린 내용을 발견하면 <a class="ed-link" href="contact.html">문의하기</a>로 알려 주세요.</p>')
 
 
@@ -245,9 +247,12 @@ def build_month(key, allr, fetched, months, regions):
             f'<p class="ed-lede lp-lede">{lede}</p>{nav_block(months, regions, "m" + key)}{"".join(secs)}<div class="lp-end">{stamp(fetched)}</div></div></main>\n')
     ld = ld_for(f'{y}년 {m}월 마라톤·러닝 대회 일정', url, [('대회 달력', SITE + '/')] + ([(f'{y} 마라톤 일정', f'{SITE}/marathon-schedule/{y}.html')] if str(y) in NAVX['years'] else []) + [(f'{y}년 {m}월 대회', url)], L)
     os.makedirs(os.path.join(ROOT, 'month'), exist_ok=True)
-    open(os.path.join(ROOT, 'month', key + '.html'), 'w', encoding='utf8').write(head(title, d, url, ld) + body + tail())
+    page = head(title, d, url, ld) + body + tail()
+    past = key < f'{TODAY.year:04d}-{TODAY.month:02d}' or not live   # 지난 달(또는 남은 대회가 없는 달): noindex + sitemap 제외 + 광고 없음(2026-11-30)
+    if past: page = head_snippets.strip_adsense(page.replace('content="index,follow"', 'content="noindex,follow"'))
+    open(os.path.join(ROOT, 'month', key + '.html'), 'w', encoding='utf8').write(page)
     cf = 'daily' if live else 'yearly'
-    return {'path': f'month/{key}.html', 'url': url, 'indexable': True, 'count': n, 'changefreq': cf, 'priority': '0.8' if live else '0.4', 'lastmod': TODAY.isoformat(), 'hash': list_hash(L)}
+    return {'path': f'month/{key}.html', 'url': url, 'indexable': not past, 'count': n, 'changefreq': cf, 'priority': '0.8' if live else '0.4', 'lastmod': TODAY.isoformat(), 'hash': list_hash(L)}
 
 
 # ── 지역별 ──────────────────────────────────────────────────────

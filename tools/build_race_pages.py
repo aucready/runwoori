@@ -5,7 +5,8 @@
 
 - 입력: data/races.json (수집기 산출물)  +  data/race_archive.json (지금까지 본 대회 누적본, 이 스크립트가 관리)
 - 출력: race/<id>.html (대회마다 1개), data/race_pages.json (sitemap 용 목록), data/race_archive.json
-- 지난 대회: 종료 후 180일까지는 '종료' 표시와 함께 색인 허용, 그 이후(또는 수집 목록에서 7일 넘게 사라진 대회)는 noindex + sitemap 제외.
+- 색인(2026-11-30 AdSense 재심사 준비): 예정 대회 중 공식 확인 + 핵심 항목 빠짐 1개 이하만 index. 종료·미확인·얇은 대회는 noindex + sitemap 제외 + 광고 없음(quality_ok).
+- 목록 노출(listed): 종료 후 180일까지 월별·연도별 목록에 남김. 수집 목록에서 7일 넘게 사라진 대회는 제외.
 - 종료 후 540일이 지난 기록은 archive 와 race/ 파일에서 삭제.
 - 서버 렌더링 내용은 매일 이 스크립트를 돌릴 때 갱신된다(D-day·접수 상태는 생성 시점 기준). tools/daily_publish.sh 참고.
 """
@@ -596,6 +597,30 @@ HEAD = '''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name=
 HUB = {'months': set(), 'regions': set(), 'month_n': {}, 'region_n': {}, 'years': set(), 'dists': set(), 'dist_n': {}, 'open': False}   # main() 에서 채움
 
 
+# ── 색인·광고 기준 (AdSense 재심사 준비, 2026-11-30) ──
+# 종료된 대회, 공식 홈페이지로 확인하지 않은 대회, 핵심 항목이 2개 이상 빠진 대회는
+# noindex + sitemap 제외 + AdSense 스크립트 없음. 공식 확인되고 항목이 채워지면 다음 빌드에서 자동으로 다시 색인된다.
+THIN_MISSING = 2
+
+
+def missing_fields(r):
+    m = []
+    if not r['distances']: m.append('종목')
+    if r['fee_min'] is None and not any(d.get('fee') is not None for d in r['distances']): m.append('참가비')
+    if not r['startTime']: m.append('출발 시각')
+    if not r['organizer']: m.append('주최')
+    if not (r['close'] or r['open']): m.append('접수 기간')
+    return m
+
+
+def quality_ok(r):
+    """색인·광고 대상인지. (ok, 이유)"""
+    if r['st']['key'] == 'ended': return False, 'ended'
+    if not r.get('verified'): return False, 'unverified'
+    if len(missing_fields(r)) >= THIN_MISSING: return False, 'thin'
+    return True, ''
+
+
 def build_page(r, related, rec, indexable, stale, adsense):
     url = f"{SITE}/race/{r['id']}.html"
     official, reg = safe_url(r['official']), safe_url(r['regUrl'])
@@ -824,17 +849,22 @@ def main():
         cand = [x for x in races.values() if x['id'] != rid and x['st']['key'] != 'ended' and x['d'] >= 0 and r['region'] and x['region'] == r['region']
                 and x['id'] in current]
         cand.sort(key=lambda x: (x['date'][:7] != r['date'][:7], abs(x['d'] - r['d'])))
-        page = build_page(r, cand[:4], rec, indexable, stale, adsense)
+        listed = indexable   # 목록(월별·연도별) 노출 기준은 그대로 — build_landing.py 가 'listed' 를 본다
+        q_ok, q_why = quality_ok(r)
+        indexable = listed and q_ok
+        page = build_page(r, cand[:4], rec, indexable, stale, adsense if indexable else '')
         with open(os.path.join(out_dir, rid + '.html'), 'w', encoding='utf8') as f: f.write(page)
         written.add(rid + '.html')
         # 내용 해시: 대회 정보(수집·공식 보정값)와 접수 상태가 바뀔 때만 달라진다 → build_sitemap.py 가 lastmod 를 이 해시가 바뀐 날로 둔다
         h = hashlib.sha1((js(rec) + '|' + r['st']['key'] + '|' + str(indexable) + '|' + str(stale)).encode('utf8')).hexdigest()[:16]
-        pages.append({'id': rid, 'url': f'{SITE}/race/{rid}.html', 'lastmod': last_seen if ended or rid not in current else fetched, 'indexable': indexable, 'ended': ended, 'hash': h})
+        pages.append({'id': rid, 'url': f'{SITE}/race/{rid}.html', 'lastmod': last_seen if ended or rid not in current else fetched, 'indexable': indexable, 'listed': listed, 'noindex_reason': '' if indexable else (q_why or 'stale_or_old'), 'ended': ended, 'hash': h})
     for f in glob.glob(os.path.join(out_dir, '*.html')):
         if os.path.basename(f) not in written: os.remove(f)
     json.dump(archive, open(arch_p, 'w', encoding='utf8'), ensure_ascii=False, indent=0, sort_keys=True)
     json.dump({'generated': TODAY.isoformat(), 'pages': pages}, open(os.path.join(ROOT, 'data', 'race_pages.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=0)
     n_idx = sum(p['indexable'] for p in pages)
+    import collections as _cc
+    print('  noindex 이유:', dict(_cc.Counter(p['noindex_reason'] for p in pages if not p['indexable'])))
     print(f'race pages: {len(pages)}개 (색인 {n_idx} · noindex {len(pages) - n_idx}) → race/<id>.html · 지난 대회 {sum(p["ended"] for p in pages)}개')
 
 

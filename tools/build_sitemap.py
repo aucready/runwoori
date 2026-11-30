@@ -8,7 +8,9 @@ lastmod (SEO P0, 2026-11-22): 매일 오늘 날짜로 바꾸지 않는다. 주�
 - 대회: data/race_pages.json 의 hash(대회 정보·접수 상태), 월별·지역·마감: data/landing_pages.json 의 hash(목록 대회·상태)
 - 메인: data/races.json 대회 목록(이름·날짜·접수 상태), 그 밖의 정적 화면: 파일 내용(정적 메뉴 블록·?v= 제외)
 - 가이드는 글의 dateModified, 해외 대회는 공식 확인일(verified) 그대로."""
-import json, os, re, hashlib, datetime
+import json, os, re, sys, hashlib, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import site_config
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..'))
 BASE=os.environ.get('SITE_URL','https://runwoori.com').rstrip('/')
 today=datetime.date.today().isoformat()
@@ -40,6 +42,10 @@ def home_hash():
 pages=[('', 'daily','1.0'),('overseas.html','daily','0.8'),('my.html','weekly','0.7'),('blog.html','weekly','0.9'),('courses.html','monthly','0.6'),
        ('tools.html','monthly','0.6'),('tools/pace-calculator.html','monthly','0.6'),('crew/','monthly','0.5'),('guide.html','monthly','0.5'),('about.html','monthly','0.4'),('install.html','monthly','0.3'),('contact.html','yearly','0.3'),
        ('privacy.html','yearly','0.3'),('terms.html','yearly','0.3')]
+# noindex 화면(나의 레이스·설치·훈련 도구·러닝 약속)은 사이트맵에서 뺀다 (data/site_config.json noindex_pages)
+_NOIDX=site_config.noindex_pages()
+pages=[x for x in pages if x[0] not in _NOIDX and (x[0]+'index.html') not in _NOIDX]
+pages+=[('editorial-policy.html','monthly','0.4'),('corrections.html','weekly','0.4')]
 urls=[]
 for p,cf,pr in pages:
     loc=BASE+'/'+p
@@ -71,6 +77,7 @@ if os.path.exists(lp):
 p3=os.path.join(ROOT,'data','p3_urls.json')
 if os.path.exists(p3):
     for rel in json.load(open(p3,encoding='utf-8')).get('paths') or []:
+        if site_config.held(rel): continue   # AdSense 재심사 보류(러닝화·복장): noindex 라 사이트맵에서도 뺀다
         loc=BASE+rel if rel.startswith('/') else BASE+'/'+rel
         rel_file='shoes/index.html' if rel.rstrip('/').endswith('shoes') or rel=='/shoes/' else (
             'gear/index.html' if rel.rstrip('/').endswith('gear') or rel=='/gear/' else rel.lstrip('/'))

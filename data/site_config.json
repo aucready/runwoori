@@ -1,0 +1,12 @@
+{
+  "_note": "운영자 필명·연락처·재심사 보류 설정을 한 곳에 둔다. 필명을 바꾸려면 editor_name 만 고치고 daily_publish.sh 를 돌리면 소개·정책·정정 기록·가이드 글 저자 표시가 모두 바뀐다.",
+  "editor_name": "런우리 에디터",
+  "editor_role": "Run우리 운영자의 필명",
+  "contact_email": "runwoori@gmail.com",
+  "review_hold": {
+    "_note": "AdSense 재심사 전까지: 러닝화·복장 페이지는 noindex + sitemap 제외 + AdSense 없음, 쿠팡 파트너스 링크·이미지 끔. 재심사 통과 후 false 로 바꾸면 원래대로.",
+    "affiliate_off": true,
+    "noindex_prefixes": ["/shoes/", "/gear/"]
+  },
+  "noindex_pages": ["my.html", "install.html", "tools.html", "crew/index.html"]
+}

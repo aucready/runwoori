@@ -9,7 +9,9 @@
   blog.html                <!--GUIDELIST--> 블록 갱신 — 목록을 HTML에 미리 넣는다(JS가 다시 그려도 같은 링크)
 daily_publish.sh 가 매일 돌린다. 새 글을 data/blog 에 넣은 뒤 직접 돌려도 된다: python3 tools/build_guides.py
 """
-import json, os, re, glob, html as H
+import json, os, re, sys, glob, html as H
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import site_config
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SITE = os.environ.get('SITE_URL', 'https://runwoori.com').rstrip('/')
@@ -84,7 +86,7 @@ def page(P, prev, nxt, same, snip, target):
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': P['title'], 'description': P['summary'], 'inLanguage': 'ko',
           'articleSection': P['level'], 'datePublished': pub, 'dateModified': mod, 'url': url,
           'mainEntityOfPage': {'@type': 'WebPage', '@id': url}, 'image': f'{SITE}/assets/icons/og-image.png',
-          'author': {'@type': 'Organization', 'name': 'Run우리', 'url': SITE + '/'},
+          'author': {'@type': 'Person', 'name': site_config.editor(), 'url': SITE + '/about.html#s7'},
           'publisher': {'@type': 'Organization', 'name': 'Run우리', 'url': SITE + '/', 'logo': {'@type': 'ImageObject', 'url': f'{SITE}/assets/logo/apple-touch-icon.png'}}}
     crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': 'Run우리', 'item': SITE + '/'},
@@ -104,6 +106,7 @@ def page(P, prev, nxt, same, snip, target):
         <div class="ed-label accent">{lv}{SEP}읽는 시간 {P['minutes']}분{date_html}</div>
         <h1 class="ed-h1 ed-post-title">{esc(P['title'])}</h1>
         <p class="ed-lede">{esc(P['summary'])}</p>
+        <p class="ed-small ed-byline">글 <a class="ed-link" href="about.html#s7">{esc(site_config.editor())}</a>{SEP}AI 글쓰기 도구의 도움을 받아 초안을 쓰고, 인용한 자료와 수치를 대조해 게시했어요{SEP}<a class="ed-link" href="editorial-policy.html#guides">작성 기준</a></p>
       </header>
       <div class="ed-prose">{fix_links(P['html'], pid, target)}</div>
       <p class="ed-note ed-post-note">{NOTE}</p>

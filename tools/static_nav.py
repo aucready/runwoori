@@ -84,11 +84,11 @@ def foot_html(active, upd):
     tab = ''.join(_a(h, l, k, 'races' if active == 'overseas' and k == 'races' else active) for h, l, k in BOTTOM)
     return (f'{F0}<footer class="ed-footer" data-rw-static><div class="ed-wrap"><div class="ed-rule" style="border-color:var(--ink)"></div><p class="ed-small" style="padding-top:14px">'
             f'<img class="ed-foot-logo" src="/assets/logo/runwoori-wordmark-light-small.svg" alt="{SITE_NAME}" width="101" height="24"><br>'
-            f'{SITE_NAME}는 개인 프로젝트입니다. 대회 일정은 <a href="https://www.kormarathon.com" rel="noopener" target="_blank">KorMarathon</a>의 공개 정보를 하루 한 번 수집하고, '
-            f'주요 대회는 공식 홈페이지로 직접 확인해 정리합니다. 일정·참가비·접수 기간은 바뀔 수 있으니 신청 전 반드시 공식 홈페이지에서 확인하세요.<br><span>{upd}</span></p>'
+            f'{SITE_NAME}는 개인이 운영하는 러닝 정보 사이트예요. 대회 정보는 각 대회 공식 홈페이지를 기준으로 정리하고, 공식 확인한 대회에는 확인 날짜와 항목을 적어 둡니다. '
+            f'새 대회는 공개된 대회 목록(<a href="https://www.kormarathon.com" rel="noopener" target="_blank">KorMarathon</a>)을 하루 한 번 참고해 찾고, 공식 확인 전 항목은 참고용이에요. 일정·참가비·접수 기간은 바뀔 수 있으니 신청 전 반드시 공식 홈페이지에서 확인하세요.<br><span>{upd}</span></p>'
             f'<nav class="ed-foot-links ed-foot-hubs" aria-label="대회 모아보기">{"".join(f'<a href="{h}">{l}</a>' for h, l in FOOT_HUBS)}</nav>'
             f'<nav class="ed-foot-links" aria-label="사이트 정보"><a href="/crew/">러닝 약속 잡기</a><a href="/about.html">사이트 소개</a><a href="/privacy.html">개인정보처리방침</a>'
-            f'<a href="/install.html">앱으로 설치</a><a href="/terms.html">이용약관</a><a href="/contact.html">문의하기</a></nav></div></footer>'
+            f'<a href="/editorial-policy.html">편집·데이터 정책</a><a href="/corrections.html">정정 기록</a><a href="/install.html">앱으로 설치</a><a href="/terms.html">이용약관</a><a href="/contact.html">문의하기</a></nav></div></footer>'
             f'<nav class="ed-tabbar" data-rw-static aria-label="하단 메뉴">{tab}</nav>{F1}')
 
 

@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import head_snippets as hs
+import site_config
 
 SITE = os.environ.get('SITE_URL', 'https://runwoori.com').rstrip('/')
 CHECKED_LABEL = '2026.11.22'
@@ -43,6 +44,8 @@ def load():
     global AFF
     data = json.loads((ROOT / 'data/shoes.json').read_text(encoding='utf8'))
     aff = json.loads((ROOT / 'data/affiliate.json').read_text(encoding='utf8'))
+    if site_config.affiliate_off():   # AdSense 재심사 보류: 쿠팡 링크·이미지·고지 모두 끔 (data/site_config.json)
+        aff = {**aff, 'enabled': False, 'images_enabled': False}
     AFF = aff
     return data, aff
 
@@ -212,14 +215,16 @@ def crumbs(trail):
 
 def head(title, desc, path, ld_list, typ='website'):
     url = SITE + path
-    ads = hs.adsense_and_ga4(str(ROOT))
+    hold = site_config.held(path)   # 재심사 보류 경로: noindex + AdSense 없음(GA4만)
+    ads = hs.ga4_block(str(ROOT)) if hold else hs.adsense_and_ga4(str(ROOT))
+    robots = 'noindex,follow' if hold else 'index,follow'
     lds = '\n'.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False, separators=(",", ":"))}</script>' for x in ld_list)
     return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <base href="/">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="theme-color" content="#F6F2EA">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="{robots}">
 <link rel="canonical" href="{esc(url)}"><meta property="og:url" content="{esc(url)}">
 {ads}
 <meta property="og:site_name" content="Run우리"><meta property="og:type" content="{typ}"><meta property="og:locale" content="ko_KR">

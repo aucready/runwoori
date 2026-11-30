@@ -26,6 +26,7 @@ echo "== 2a-3) 러닝 가이드 글별 정적 페이지(guide/<id>.html) + post.
 echo "== 2a-3b) 페이스 계산기 정적 페이지(tools/pace-calculator.html, SEO P1)"; python3 tools/build_pace.py
 echo "== 2a-3c) 러닝화·의류 가이드 (SEO P3, 승인된 미리보기만)"; python3 tools/build_shoes.py; python3 tools/build_gear.py
 echo "== 2a-4) 메인(index.html) 정적 대회 목록·달력·리드 문장·ItemList (SEO P0)"; python3 tools/build_home.py
+echo "== 2a-4b) 신뢰·정책 페이지(편집·데이터 정책, 정정 기록), 필명, noindex 화면, 코스 정적 목록 (AdSense 재심사 준비)"; python3 tools/build_site_pages.py
 echo "== 2a-5) 모든 화면에 정적 메뉴·푸터 + app.js/site.css ?v= (SEO P0)"; python3 tools/static_nav.py
 echo "== 2a-6) 고아 대회 페이지 점검(모든 race/ 가 목록 페이지에서 링크되는지)"; python3 tools/check_links.py || echo "  (고아 페이지 있음 — 위 목록 확인. 배포는 계속)"
 N_GUIDE=$(ls guide/*.html | wc -l); N_POST=$(python3 -c "import json;print(len(json.load(open('data/blog/index.json',encoding='utf8'))['posts']))")
@@ -62,6 +63,7 @@ rm -rf "$DEPLOY/crew" && cp -a crew "$DEPLOY/crew"
 cp data/shoes.json data/affiliate.json data/p3_urls.json "$DEPLOY/data/" 2>/dev/null || true
 rm -rf "$DEPLOY/month" "$DEPLOY/region" "$DEPLOY/marathon-schedule" "$DEPLOY/distance" && cp -a month "$DEPLOY/month" && cp -a region "$DEPLOY/region" && cp -a marathon-schedule "$DEPLOY/marathon-schedule" && cp -a distance "$DEPLOY/distance" && mkdir -p "$DEPLOY/tools" && cp tools/pace-calculator.html "$DEPLOY/tools/" && cp deadline.html "$DEPLOY/deadline.html" && cp data/landing_pages.json "$DEPLOY/data/"
 cp sitemap.xml "$DEPLOY/sitemap.xml"
+cp tools/site_config.py tools/build_site_pages.py "$DEPLOY/tools/" 2>/dev/null || true; cp data/site_config.json data/corrections.json "$DEPLOY/data/" 2>/dev/null || true
 cp tools/build_guides.py tools/build_race_pages.py tools/hubs.py tools/build_pace.py tools/build_shoes.py tools/build_gear.py tools/build_home.py tools/static_nav.py tools/check_links.py tools/head_snippets.py tools/build_overseas.py tools/build_landing.py tools/make_pro_pages.py tools/build_sitemap.py tools/daily_publish.sh tools/weather_lib.py tools/fetch_weather.py tools/geocode_venues.py "$DEPLOY/tools/" 2>/dev/null || true
 
 cd "$DEPLOY"

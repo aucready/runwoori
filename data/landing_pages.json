@@ -5,11 +5,11 @@
 "path": "deadline.html",
 "url": "https://runwoori.com/deadline.html",
 "indexable": true,
-"count": 5,
+"count": 4,
 "changefreq": "daily",
 "priority": "0.9",
 "lastmod": "2026-11-30",
-"hash": "8875be53f03f9369"
+"hash": "d509dad04f36ff3c"
 },
 {
 "path": "month/2026-10.html",
@@ -149,7 +149,7 @@
 "changefreq": "daily",
 "priority": "0.9",
 "lastmod": "2026-11-30",
-"hash": "4390ba3cb807c16d"
+"hash": "c20e31cd01b994fb"
 }
 ]
 }

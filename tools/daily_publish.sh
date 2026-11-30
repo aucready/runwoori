@@ -64,6 +64,7 @@ cp data/shoes.json data/affiliate.json data/p3_urls.json "$DEPLOY/data/" 2>/dev/
 rm -rf "$DEPLOY/month" "$DEPLOY/region" "$DEPLOY/marathon-schedule" "$DEPLOY/distance" && cp -a month "$DEPLOY/month" && cp -a region "$DEPLOY/region" && cp -a marathon-schedule "$DEPLOY/marathon-schedule" && cp -a distance "$DEPLOY/distance" && mkdir -p "$DEPLOY/tools" && cp tools/pace-calculator.html "$DEPLOY/tools/" && cp deadline.html "$DEPLOY/deadline.html" && cp data/landing_pages.json "$DEPLOY/data/"
 cp sitemap.xml "$DEPLOY/sitemap.xml"
 cp tools/site_config.py tools/build_site_pages.py "$DEPLOY/tools/" 2>/dev/null || true; cp data/site_config.json data/corrections.json "$DEPLOY/data/" 2>/dev/null || true
+cp tools/race_details.py "$DEPLOY/tools/" 2>/dev/null || true; cp data/race_details.json data/overseas_details.json "$DEPLOY/data/" 2>/dev/null || true   # 공식 안내 기반 대회별 상세(수집기가 덮어쓰지 않음)
 cp tools/build_guides.py tools/build_race_pages.py tools/hubs.py tools/build_pace.py tools/build_shoes.py tools/build_gear.py tools/build_home.py tools/static_nav.py tools/check_links.py tools/head_snippets.py tools/build_overseas.py tools/build_landing.py tools/make_pro_pages.py tools/build_sitemap.py tools/daily_publish.sh tools/weather_lib.py tools/fetch_weather.py tools/geocode_venues.py "$DEPLOY/tools/" 2>/dev/null || true
 
 cd "$DEPLOY"

@@ -11,6 +11,7 @@ import json, os, re, sys, html, datetime
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import weather_lib   # 대회 날씨 예보 표시 (data/weather.json 이 없으면 아무것도 표시하지 않는다)
+import race_details  # 공식 안내 보강 내용(data/overseas_details.json)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SITE = os.environ.get('SITE_URL', 'https://runwoori.com').rstrip('/')
@@ -215,6 +216,7 @@ def page(r, others):
   <section class="ed-section" style="margin-top:36px"><div class="ed-section-head"><span class="no">04</span><h2 class="ed-h2">종목</h2></div>
     <table class="ed-table"><thead><tr><th scope="col">종목</th><th scope="col">참고</th></tr></thead><tbody>{dist_rows}</tbody></table></section>
   {f'<section class="ed-section" style="margin-top:36px"><div class="ed-section-head"><span class="no">05</span><h2 class="ed-h2">코스와 특징</h2></div>' + (f'<p class="ed-body" style="line-height:1.85">{esc(r["course"])}</p>' if r.get("course") else '') + (f'<p class="ed-body" style="line-height:1.85;margin-top:10px">{esc(r["highlights"])}</p>' if r.get("highlights") else '') + '</section>' if (r.get("course") or r.get("highlights")) else ''}
+  {race_details.section_html(race_details.get(r.get('slug') or '', 'overseas'))}
   <section class="ed-section" style="margin-top:36px"><div class="ed-section-head"><span class="no">06</span><h2 class="ed-h2">정보 기준과 확인 방법</h2></div>
     <p class="ed-small" style="line-height:1.8">이 페이지의 값은 {vtxt}에 각 대회 공식 홈페이지에서 직접 확인한 내용이에요. 접수 기간과 참가비는 현지 시간·현지 통화 기준이고, 대회 측 사정으로 바뀔 수 있으니 신청 전에 <a class="ed-link act" href="{esc(r["official_url"])}" target="_blank" rel="noopener noreferrer">공식 홈페이지</a>에서 한 번 더 확인하세요.</p>
     {unk_html}{caution}

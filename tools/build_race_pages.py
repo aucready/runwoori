@@ -15,6 +15,7 @@ from urllib.parse import quote
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import hubs          # 월별·지역별 목록 페이지 기준(build_landing.py 와 공유) — breadcrumb·허브 링크용
+import race_details  # 공식 안내 보강 내용(data/race_details.json)
 import weather_lib   # 대회 날씨 예보 표시 (data/weather.json 이 없으면 아무것도 표시하지 않는다)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
@@ -616,6 +617,7 @@ def missing_fields(r):
 def quality_ok(r):
     """색인·광고 대상인지. (ok, 이유)"""
     if r['st']['key'] == 'ended': return False, 'ended'
+    if is_cancelled(r): return False, 'cancelled'   # 개최 취소 대회는 정보 가치가 없어 색인하지 않는다
     if not r.get('verified'): return False, 'unverified'
     if len(missing_fields(r)) >= THIN_MISSING: return False, 'thin'
     return True, ''
@@ -735,7 +737,7 @@ def build_page(r, related, rec, indexable, stale, adsense):
       <dl class="ed-dl">{row('상태', f'<span class="ed-status {r["regSt"]["key"]}">{r["regSt"]["label"]}</span>')}{row('접수 기간', esc(reg_period))}{row('안내', esc(reg_text(r)))}</dl>
       {f'<p class="ed-small" style="margin-top:8px">원문 표기: {esc(r["regNote"])}</p>' if r['regNote'] and (r['open'] or r['close']) else ''}</section>
   </div>
-  <section class="ed-section" style="margin-top:36px"><div class="ed-section-head"><span class="no">03</span><h2 class="ed-h2">종목 · 참가비</h2></div>{dists}</section>
+  <section class="ed-section" style="margin-top:36px"><div class="ed-section-head"><span class="no">03</span><h2 class="ed-h2">종목 · 참가비</h2></div>{dists}</section>{race_details.section_html(race_details.get(r['id']))}
   {prep_html}
   <section class="ed-section" style="margin-top:36px"><div class="ed-section-head"><span class="no">{n_src}</span><h2 class="ed-h2">정보 기준과 확인 방법</h2></div>
     <p class="ed-small" style="line-height:1.8">대회 정보의 기준은 {f'<a class="ed-link act" href="{esc(official)}" target="_blank" rel="noopener noreferrer">대회 공식 홈페이지</a>' if official else '대회 공식 안내'}예요. 참가비와 접수 기간, 출발 시각은 주최 측 공지가 우선하고, 이 페이지는 {updated}에 정리한 내용이에요.<br>
@@ -856,7 +858,7 @@ def main():
         with open(os.path.join(out_dir, rid + '.html'), 'w', encoding='utf8') as f: f.write(page)
         written.add(rid + '.html')
         # 내용 해시: 대회 정보(수집·공식 보정값)와 접수 상태가 바뀔 때만 달라진다 → build_sitemap.py 가 lastmod 를 이 해시가 바뀐 날로 둔다
-        h = hashlib.sha1((js(rec) + '|' + r['st']['key'] + '|' + str(indexable) + '|' + str(stale)).encode('utf8')).hexdigest()[:16]
+        h = hashlib.sha1((js(rec) + js(race_details.get(rid) or {}) + '|' + r['st']['key'] + '|' + str(indexable) + '|' + str(stale)).encode('utf8')).hexdigest()[:16]
         pages.append({'id': rid, 'url': f'{SITE}/race/{rid}.html', 'lastmod': last_seen if ended or rid not in current else fetched, 'indexable': indexable, 'listed': listed, 'noindex_reason': '' if indexable else (q_why or 'stale_or_old'), 'ended': ended, 'hash': h})
     for f in glob.glob(os.path.join(out_dir, '*.html')):
         if os.path.basename(f) not in written: os.remove(f)

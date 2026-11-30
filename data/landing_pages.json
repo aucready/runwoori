@@ -9,7 +9,7 @@
 "changefreq": "daily",
 "priority": "0.9",
 "lastmod": "2026-11-30",
-"hash": "cce57374fa72c28d"
+"hash": "8875be53f03f9369"
 },
 {
 "path": "month/2026-10.html",
@@ -45,11 +45,11 @@
 "path": "month/2027-01.html",
 "url": "https://runwoori.com/month/2027-01.html",
 "indexable": true,
-"count": 10,
+"count": 11,
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-11-30",
-"hash": "63b3e787f9a4157f"
+"hash": "f040e563c9fdac14"
 },
 {
 "path": "month/2027-02.html",
@@ -59,27 +59,27 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-11-30",
-"hash": "d0653a62b096c83a"
+"hash": "2c7515be60c958bf"
 },
 {
 "path": "month/2027-03.html",
 "url": "https://runwoori.com/month/2027-03.html",
 "indexable": true,
-"count": 11,
+"count": 14,
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-11-30",
-"hash": "d19a88471a8e40c5"
+"hash": "8cb1190f5cf022d2"
 },
 {
 "path": "region/seoul.html",
 "url": "https://runwoori.com/region/seoul.html",
 "indexable": true,
-"count": 21,
+"count": 23,
 "changefreq": "daily",
 "priority": "0.7",
 "lastmod": "2026-11-30",
-"hash": "a39bc1b9916bc98d"
+"hash": "4b6fc4011b285edf"
 },
 {
 "path": "marathon-schedule/2026.html",
@@ -95,41 +95,41 @@
 "path": "marathon-schedule/2027.html",
 "url": "https://runwoori.com/marathon-schedule/2027.html",
 "indexable": true,
-"count": 40,
+"count": 46,
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-11-30",
-"hash": "35f264458bdf38af"
+"hash": "20861e1a733f8a3a"
 },
 {
 "path": "distance/half.html",
 "url": "https://runwoori.com/distance/half.html",
 "indexable": true,
-"count": 39,
+"count": 41,
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-11-30",
-"hash": "e6b589ff78f129df"
+"hash": "d42dddb6dc8ab828"
 },
 {
 "path": "distance/10k.html",
 "url": "https://runwoori.com/distance/10k.html",
 "indexable": true,
-"count": 63,
+"count": 66,
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-11-30",
-"hash": "4da9d80330bcc06b"
+"hash": "ce3f0df305acd2d3"
 },
 {
 "path": "distance/5k.html",
 "url": "https://runwoori.com/distance/5k.html",
 "indexable": true,
-"count": 50,
+"count": 53,
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-11-30",
-"hash": "866d3f6999bcaf06"
+"hash": "4ec2c27589cda634"
 },
 {
 "path": "distance/full.html",
@@ -145,11 +145,11 @@
 "path": "open.html",
 "url": "https://runwoori.com/open.html",
 "indexable": true,
-"count": 29,
+"count": 31,
 "changefreq": "daily",
 "priority": "0.9",
 "lastmod": "2026-11-30",
-"hash": "9481fa280d3fc411"
+"hash": "4390ba3cb807c16d"
 }
 ]
 }

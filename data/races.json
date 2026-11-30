@@ -5,7 +5,7 @@
   "from": "2026-11-30",
   "to": "2027-05-31"
  },
- "count": 74,
+ "count": 80,
  "sources": [
   {
    "id": "kormarathon",
@@ -22,7 +22,7 @@
   "fee": 61,
   "reg_dates": 58,
   "official_url": 72,
-  "verified": 52,
+  "verified": 59,
   "reg_url": 5,
   "distances": 70,
   "region": 74,
@@ -1683,6 +1683,44 @@
    }
   },
   {
+   "id": "r9ee07475",
+   "name": "2027 거제산타고 P200",
+   "date": "2027-01-01",
+   "end_date": "2027-01-04",
+   "start_time": null,
+   "region": "경남",
+   "venue": null,
+   "organizer": "blue-trail ltd.",
+   "category": "트레일",
+   "distances": [
+    {
+     "label": "200km 트레일(4일 스테이지)",
+     "km": 200.0,
+     "fee": null
+    }
+   ],
+   "dist_tags": [],
+   "fee_min": null,
+   "fee_max": null,
+   "reg_open": null,
+   "reg_close": null,
+   "reg_state": null,
+   "reg_note": "거제 11대 명산 200km 4일 스테이지 트레일(4 DAYS · 11 MOUNTAINS · 200 KM) · 참가비·접수 기간·출발 장소는 공식 페이지 텍스트로 확인하지 못함",
+   "official_url": "https://santago200.creatorlink.net/",
+   "reg_url": null,
+   "sources": {},
+   "conflicts": [],
+   "verified": {
+    "date": "2026-11-30",
+    "url": "https://santago200.creatorlink.net/",
+    "fields": [
+     "대회일",
+     "종목",
+     "주최"
+    ]
+   }
+  },
+  {
    "id": "r4993d29a",
    "name": "2027 새해일출런",
    "date": "2027-01-01",
@@ -1829,10 +1867,17 @@
    "reg_note": "2026.10.28 ~ 2026.12.10(목) 24:00까지 · 선착순 2,000명 종목별 입금자순 · 개회식 09:30, 10km 10:00 / 5km 학생 10:05 / 5km 일반 10:10 출발",
    "official_url": "https://r.dgrunner.co.kr:9023/run/1100.asp?T=3&wgu=1",
    "reg_url": null,
-   "sources": {
-    "kormarathon": "https://www.kormarathon.com/ko/races/19th-national-new-year-shirtless-marathon-092b37aa38f04ab7bec53a1183237bfa"
-   },
-   "conflicts": []
+   "sources": {},
+   "conflicts": [],
+   "verified": {
+    "date": "2026-11-30",
+    "url": "https://r.dgrunner.co.kr:9023/run/9000.asp?T=1",
+    "fields": [
+     "출발 시각",
+     "접수 마감",
+     "접수 기간"
+    ]
+   }
   },
   {
    "id": "rfffaa9a5",
@@ -2904,7 +2949,7 @@
    "fee_max": 60000,
    "reg_open": "2026-11-30",
    "reg_close": "2026-12-17",
-   "reg_state": "upcoming",
+   "reg_state": "open",
    "reg_note": "종목별 순차 접수(매일 09:00~ 선착순): 31km 11.30~12.3 · 21.1km 12.7~12.10 · 10km·5km 12.14~12.17 · 참가비는 종목별 결제 기간에 통장입금 · 집결 07:30 예정 · 출발 시각은 예정(31km 08:45~09:00, 21.1km 09:15, 10km 09:30, 5km 09:45)",
    "official_url": "https://jbrun31.com/",
    "reg_url": null,
@@ -2912,8 +2957,8 @@
    "conflicts": [],
    "locality": "전주시",
    "verified": {
-    "date": "2026-11-23",
-    "url": "https://jbrun31.com/event/registration/",
+    "date": "2026-11-30",
+    "url": "https://jbrun31.com/",
     "fields": [
      "대회일",
      "장소",
@@ -3096,6 +3141,46 @@
     "fields": [
      "접수 마감",
      "접수 상태"
+    ]
+   }
+  },
+  {
+   "id": "r6f2bf053",
+   "name": "제5회 대전트레일 스피드런 with NEDAO",
+   "date": "2027-03-06",
+   "end_date": null,
+   "start_time": null,
+   "region": "대전",
+   "venue": "대전 장동 만남공원",
+   "organizer": null,
+   "category": "트레일",
+   "distances": [
+    {
+     "label": "30km 트레일",
+     "km": 30.0,
+     "fee": 130000,
+     "note": "CP1에서 16K 숏컷 가능"
+    }
+   ],
+   "dist_tags": [],
+   "fee_min": 130000,
+   "fee_max": 130000,
+   "reg_open": null,
+   "reg_close": null,
+   "reg_state": null,
+   "reg_note": "30K 단일 코스(CP1에서 16K 숏컷 가능, 비경쟁 전환) · 참가비는 공식 신청 페이지(srtrail.kr/45) 기준 · 접수 기간은 공식 페이지에 표기 없음",
+   "official_url": "https://srtrail.kr/28",
+   "reg_url": null,
+   "sources": {},
+   "conflicts": [],
+   "verified": {
+    "date": "2026-11-30",
+    "url": "https://srtrail.kr/28",
+    "fields": [
+     "대회일",
+     "장소",
+     "종목",
+     "참가비"
     ]
    }
   },
@@ -3472,6 +3557,109 @@
    "conflicts": []
   },
   {
+   "id": "r0567f03f",
+   "name": "제12회 김대중 평화 마라톤 대회",
+   "date": "2027-03-27",
+   "end_date": null,
+   "start_time": "08:00",
+   "region": "서울",
+   "venue": "뚝섬 한강공원 수변무대",
+   "organizer": null,
+   "category": null,
+   "distances": [
+    {
+     "label": "하프",
+     "km": 21.0975,
+     "fee": 50000
+    },
+    {
+     "label": "10km",
+     "km": 10.0,
+     "fee": 50000
+    },
+    {
+     "label": "5km",
+     "km": 5.0,
+     "fee": 50000
+    }
+   ],
+   "dist_tags": [
+    "5K",
+    "10K",
+    "하프"
+   ],
+   "fee_min": 50000,
+   "fee_max": 50000,
+   "reg_open": null,
+   "reg_close": "2027-03-21",
+   "reg_state": null,
+   "reg_note": "접수 ~2027.3.21(일)까지(시작일은 공식 페이지에 표기 없음) · 전 종목 50,000원",
+   "official_url": "https://kdjrun.kr/",
+   "reg_url": null,
+   "sources": {},
+   "conflicts": [],
+   "verified": {
+    "date": "2026-11-30",
+    "url": "https://kdjrun.kr/",
+    "fields": [
+     "대회일",
+     "출발 시각",
+     "장소",
+     "종목·참가비",
+     "접수 마감"
+    ]
+   }
+  },
+  {
+   "id": "r6c0d3a8f",
+   "name": "제2회 입춘대길 춘천 소양강마라톤대회",
+   "date": "2027-03-27",
+   "end_date": null,
+   "start_time": "09:00",
+   "region": "강원",
+   "venue": "소양강댐 하류 주차장",
+   "organizer": null,
+   "category": null,
+   "distances": [
+    {
+     "label": "10km",
+     "km": 10.0,
+     "fee": 50000
+    },
+    {
+     "label": "5km",
+     "km": 5.0,
+     "fee": 50000
+    }
+   ],
+   "dist_tags": [
+    "5K",
+    "10K"
+   ],
+   "fee_min": 50000,
+   "fee_max": 50000,
+   "reg_open": "2026-12-02",
+   "reg_close": "2027-02-12",
+   "reg_state": "upcoming",
+   "reg_note": "2026.12.2(수) 08:00 ~ 2027.2.12(금) 18:00 선착순(조기 마감 가능) · 홈페이지 정식 오픈이 12.2로 연기됨 · 문의 강원도민일보 대회 사무국 033-260-9351",
+   "official_url": "https://ccpmarathon.kr/spring/",
+   "reg_url": null,
+   "sources": {},
+   "conflicts": [],
+   "locality": "춘천시",
+   "verified": {
+    "date": "2026-11-30",
+    "url": "https://ccpmarathon.kr/spring/",
+    "fields": [
+     "대회일",
+     "출발 시각",
+     "장소",
+     "종목·참가비",
+     "접수 기간"
+    ]
+   }
+  },
+  {
    "id": "re995dc74",
    "name": "2027 제주MBC 국제평화마라톤",
    "date": "2027-03-28",
@@ -3623,6 +3811,68 @@
     "fields": [
      "접수 마감",
      "접수 상태"
+    ]
+   }
+  },
+  {
+   "id": "r7676fdde",
+   "name": "제16회 양천마라톤대회",
+   "date": "2027-04-10",
+   "end_date": null,
+   "start_time": "08:30",
+   "region": "서울",
+   "venue": "안양천 해마루축구장(오목교 아래)",
+   "organizer": null,
+   "category": null,
+   "distances": [
+    {
+     "label": "하프",
+     "km": 21.0975,
+     "fee": 40000
+    },
+    {
+     "label": "10km",
+     "km": 10.0,
+     "fee": 40000
+    },
+    {
+     "label": "5km",
+     "km": 5.0,
+     "fee": 20000
+    },
+    {
+     "label": "5km 패밀리런",
+     "km": 5.0,
+     "fee": 20000,
+     "note": "1인 기준"
+    }
+   ],
+   "dist_tags": [
+    "5K",
+    "10K",
+    "하프"
+   ],
+   "fee_min": 20000,
+   "fee_max": 40000,
+   "reg_open": "2027-01-05",
+   "reg_close": null,
+   "reg_state": "upcoming",
+   "reg_note": "2027.1.5부터 선착순 7,000명(인원 도달 시 조기 마감) · 07:50 집결, 하프 08:30 첫 출발 · 정보수정·환불 2027.2.5 16:00까지 · 패밀리런은 1인 기준",
+   "official_url": "https://www.ycrun.com/",
+   "reg_url": null,
+   "sources": {},
+   "conflicts": [],
+   "locality": "양천구",
+   "verified": {
+    "date": "2026-11-30",
+    "url": "https://www.ycrun.com/page/introduce",
+    "fields": [
+     "대회일",
+     "출발 시각",
+     "장소",
+     "종목·참가비",
+     "접수 시작",
+     "모집 인원"
     ]
    }
   },
@@ -3823,6 +4073,52 @@
    "verified": {
     "date": "2026-11-23",
     "url": "https://soaam.runningdr.co.kr/",
+    "fields": [
+     "대회일",
+     "출발 시각",
+     "장소",
+     "주최",
+     "종목·참가비",
+     "접수 기간"
+    ]
+   }
+  },
+  {
+   "id": "rfa76d38f",
+   "name": "2027 금강울트라마라톤",
+   "date": "2027-05-22",
+   "end_date": null,
+   "start_time": "17:00",
+   "region": "세종",
+   "venue": "금강보행교(이응다리) 남측수변광장",
+   "organizer": "금강울트라마라톤 운영본부",
+   "category": null,
+   "distances": [
+    {
+     "label": "100km",
+     "km": 100.0,
+     "fee": 120000
+    },
+    {
+     "label": "50km",
+     "km": 50.0,
+     "fee": 80000
+    }
+   ],
+   "dist_tags": [],
+   "fee_min": 80000,
+   "fee_max": 120000,
+   "reg_open": "2026-12-01",
+   "reg_close": "2027-04-30",
+   "reg_state": "upcoming",
+   "reg_note": "클럽 단체 선접수 12.1~12.14 · 얼리버드 12.15~1.10 · 일반 1.11~4.30(정원 도달 시 조기 마감) · 100K·50K 17:00 동시 출발 · 제한시간 100K 16시간, 50K 8시간 · (사)대한울트라마라톤연맹 공인",
+   "official_url": "https://gultra100k.kr/",
+   "reg_url": null,
+   "sources": {},
+   "conflicts": [],
+   "verified": {
+    "date": "2026-11-30",
+    "url": "https://gultra100k.kr/",
     "fields": [
      "대회일",
      "출발 시각",

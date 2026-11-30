@@ -48,6 +48,61 @@
 "url": "https://giverun.kr/home/introduce/outline/pageView.ubs"
 }
 },
+"r0567f03f": {
+"_last_seen": "2026-11-30",
+"category": null,
+"conflicts": [],
+"date": "2027-03-27",
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 50000,
+"km": 21.0975,
+"label": "하프"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 50000,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 50000,
+"id": "r0567f03f",
+"name": "제12회 김대중 평화 마라톤 대회",
+"official_url": "https://kdjrun.kr/",
+"organizer": null,
+"reg_close": "2027-03-21",
+"reg_note": "접수 ~2027.3.21(일)까지(시작일은 공식 페이지에 표기 없음) · 전 종목 50,000원",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "서울",
+"sources": {},
+"start_time": "08:00",
+"venue": "뚝섬 한강공원 수변무대",
+"verified": {
+"date": "2026-11-30",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"종목·참가비",
+"접수 마감"
+],
+"url": "https://kdjrun.kr/"
+}
+},
 "r0638ebcd": {
 "_last_seen": "2026-11-08",
 "category": null,
@@ -3962,6 +4017,56 @@
 "start_time": null,
 "venue": "무안낙지공원"
 },
+"r6c0d3a8f": {
+"_last_seen": "2026-11-30",
+"category": null,
+"conflicts": [],
+"date": "2027-03-27",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 50000,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 50000,
+"id": "r6c0d3a8f",
+"locality": "춘천시",
+"name": "제2회 입춘대길 춘천 소양강마라톤대회",
+"official_url": "https://ccpmarathon.kr/spring/",
+"organizer": null,
+"reg_close": "2027-02-12",
+"reg_note": "2026.12.2(수) 08:00 ~ 2027.2.12(금) 18:00 선착순(조기 마감 가능) · 홈페이지 정식 오픈이 12.2로 연기됨 · 문의 강원도민일보 대회 사무국 033-260-9351",
+"reg_open": "2026-12-02",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "강원",
+"sources": {},
+"start_time": "09:00",
+"venue": "소양강댐 하류 주차장",
+"verified": {
+"date": "2026-11-30",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"종목·참가비",
+"접수 기간"
+],
+"url": "https://ccpmarathon.kr/spring/"
+}
+},
 "r6db5e1f6": {
 "_last_seen": "2026-11-08",
 "category": null,
@@ -4047,6 +4152,47 @@
 },
 "start_time": null,
 "venue": "서초구 반포한강공원 달빛광장"
+},
+"r6f2bf053": {
+"_last_seen": "2026-11-30",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-03-06",
+"dist_tags": [],
+"distances": [
+{
+"fee": 130000,
+"km": 30.0,
+"label": "30km 트레일",
+"note": "CP1에서 16K 숏컷 가능"
+}
+],
+"end_date": null,
+"fee_max": 130000,
+"fee_min": 130000,
+"id": "r6f2bf053",
+"name": "제5회 대전트레일 스피드런 with NEDAO",
+"official_url": "https://srtrail.kr/28",
+"organizer": null,
+"reg_close": null,
+"reg_note": "30K 단일 코스(CP1에서 16K 숏컷 가능, 비경쟁 전환) · 참가비는 공식 신청 페이지(srtrail.kr/45) 기준 · 접수 기간은 공식 페이지에 표기 없음",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "대전",
+"sources": {},
+"start_time": null,
+"venue": "대전 장동 만남공원",
+"verified": {
+"date": "2026-11-30",
+"fields": [
+"대회일",
+"장소",
+"종목",
+"참가비"
+],
+"url": "https://srtrail.kr/28"
+}
 },
 "r6f546f92": {
 "_last_seen": "2026-11-15",
@@ -4279,6 +4425,69 @@
 },
 "start_time": null,
 "venue": "대구혁신도시 신서중앙공원"
+},
+"r7676fdde": {
+"_last_seen": "2026-11-30",
+"category": null,
+"conflicts": [],
+"date": "2027-04-10",
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 40000,
+"km": 21.0975,
+"label": "하프"
+},
+{
+"fee": 40000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 20000,
+"km": 5.0,
+"label": "5km"
+},
+{
+"fee": 20000,
+"km": 5.0,
+"label": "5km 패밀리런",
+"note": "1인 기준"
+}
+],
+"end_date": null,
+"fee_max": 40000,
+"fee_min": 20000,
+"id": "r7676fdde",
+"locality": "양천구",
+"name": "제16회 양천마라톤대회",
+"official_url": "https://www.ycrun.com/",
+"organizer": null,
+"reg_close": null,
+"reg_note": "2027.1.5부터 선착순 7,000명(인원 도달 시 조기 마감) · 07:50 집결, 하프 08:30 첫 출발 · 정보수정·환불 2027.2.5 16:00까지 · 패밀리런은 1인 기준",
+"reg_open": "2027-01-05",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "서울",
+"sources": {},
+"start_time": "08:30",
+"venue": "안양천 해마루축구장(오목교 아래)",
+"verified": {
+"date": "2026-11-30",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"종목·참가비",
+"접수 시작",
+"모집 인원"
+],
+"url": "https://www.ycrun.com/page/introduce"
+}
 },
 "r77577fd6": {
 "_last_seen": "2026-11-01",
@@ -4601,14 +4810,14 @@
 "reg_close": "2026-12-17",
 "reg_note": "종목별 순차 접수(매일 09:00~ 선착순): 31km 11.30~12.3 · 21.1km 12.7~12.10 · 10km·5km 12.14~12.17 · 참가비는 종목별 결제 기간에 통장입금 · 집결 07:30 예정 · 출발 시각은 예정(31km 08:45~09:00, 21.1km 09:15, 10km 09:30, 5km 09:45)",
 "reg_open": "2026-11-30",
-"reg_state": "upcoming",
+"reg_state": "open",
 "reg_url": null,
 "region": "전북",
 "sources": {},
 "start_time": null,
 "venue": "전주월드컵경기장",
 "verified": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "fields": [
 "대회일",
 "장소",
@@ -4616,7 +4825,7 @@
 "종목·참가비",
 "접수 기간"
 ],
-"url": "https://jbrun31.com/event/registration/"
+"url": "https://jbrun31.com/"
 }
 },
 "r8019c636": {
@@ -6086,6 +6295,45 @@
 "접수 상태"
 ],
 "url": "https://mara1080.com/event/92394e8e-a27c-4c3a-b286-7233340a9e7a"
+}
+},
+"r9ee07475": {
+"_last_seen": "2026-11-30",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-01-01",
+"dist_tags": [],
+"distances": [
+{
+"fee": null,
+"km": 200.0,
+"label": "200km 트레일(4일 스테이지)"
+}
+],
+"end_date": "2027-01-04",
+"fee_max": null,
+"fee_min": null,
+"id": "r9ee07475",
+"name": "2027 거제산타고 P200",
+"official_url": "https://santago200.creatorlink.net/",
+"organizer": "blue-trail ltd.",
+"reg_close": null,
+"reg_note": "거제 11대 명산 200km 4일 스테이지 트레일(4 DAYS · 11 MOUNTAINS · 200 KM) · 참가비·접수 기간·출발 장소는 공식 페이지 텍스트로 확인하지 못함",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "경남",
+"sources": {},
+"start_time": null,
+"venue": null,
+"verified": {
+"date": "2026-11-30",
+"fields": [
+"대회일",
+"종목",
+"주최"
+],
+"url": "https://santago200.creatorlink.net/"
 }
 },
 "ra0dc2ae0": {
@@ -8222,11 +8470,18 @@
 "reg_state": "open",
 "reg_url": null,
 "region": "대구",
-"sources": {
-"kormarathon": "https://www.kormarathon.com/ko/races/19th-national-new-year-shirtless-marathon-092b37aa38f04ab7bec53a1183237bfa"
-},
+"sources": {},
 "start_time": "10:00",
-"venue": "대구육상진흥센터 앞 (대구 수성구 미술관로88)"
+"venue": "대구육상진흥센터 앞 (대구 수성구 미술관로88)",
+"verified": {
+"date": "2026-11-30",
+"fields": [
+"출발 시각",
+"접수 마감",
+"접수 기간"
+],
+"url": "https://r.dgrunner.co.kr:9023/run/9000.asp?T=1"
+}
 },
 "rda49b29f": {
 "_last_seen": "2026-11-14",
@@ -9204,6 +9459,53 @@
 },
 "start_time": null,
 "venue": "금산 인삼골 오토캠핑장"
+},
+"rfa76d38f": {
+"_last_seen": "2026-11-30",
+"category": null,
+"conflicts": [],
+"date": "2027-05-22",
+"dist_tags": [],
+"distances": [
+{
+"fee": 120000,
+"km": 100.0,
+"label": "100km"
+},
+{
+"fee": 80000,
+"km": 50.0,
+"label": "50km"
+}
+],
+"end_date": null,
+"fee_max": 120000,
+"fee_min": 80000,
+"id": "rfa76d38f",
+"name": "2027 금강울트라마라톤",
+"official_url": "https://gultra100k.kr/",
+"organizer": "금강울트라마라톤 운영본부",
+"reg_close": "2027-04-30",
+"reg_note": "클럽 단체 선접수 12.1~12.14 · 얼리버드 12.15~1.10 · 일반 1.11~4.30(정원 도달 시 조기 마감) · 100K·50K 17:00 동시 출발 · 제한시간 100K 16시간, 50K 8시간 · (사)대한울트라마라톤연맹 공인",
+"reg_open": "2026-12-01",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "세종",
+"sources": {},
+"start_time": "17:00",
+"venue": "금강보행교(이응다리) 남측수변광장",
+"verified": {
+"date": "2026-11-30",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목·참가비",
+"접수 기간"
+],
+"url": "https://gultra100k.kr/"
+}
 },
 "rfd1c33f3": {
 "_last_seen": "2026-11-30",

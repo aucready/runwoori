@@ -100,7 +100,7 @@ def main():
     import collections
     bm = collections.Counter(r['start'][:7] for r in live)
     peak = bm.most_common(1)[0] if bm else None
-    lede = (f'{t.month}월 {t.day}일({WD[jsdow(t)]}) 기준으로 앞으로 열리는 전국 마라톤·러닝 대회는 <b>{len(live)}개</b>예요. '
+    lede = (f'{t.month}월 {t.day}일({WD[jsdow(t)]}) 기준으로 앞으로 열리는 전국 마라톤 대회 일정은 <b>{len(live)}개</b>예요. '
             f'지금 접수 중인 대회가 {n_open}개이고, 그중 {cnt["urgent"]}개는 접수 마감이 10일 안으로 다가왔어요. '
             + (f'오늘부터 7일 안의 토·일요일에 열리는 대회는 {wk}개이고, ' if wk else '')
             + (f'대회가 가장 많은 달은 {int(peak[0][:4])}년 {int(peak[0][5:])}월({peak[1]}개)이에요. ' if peak else '')
@@ -113,7 +113,8 @@ def main():
            'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/logo/icon-any-512.png', 'width': 512, 'height': 512},
            'description': '전국 마라톤·러닝 대회 일정을 한곳에서 확인하고 러닝 가이드를 읽는 개인 프로젝트예요.'}
     website = {'@context': 'https://schema.org', '@type': 'WebSite', '@id': SITE + '/#website', 'name': 'Run우리', 'url': SITE + '/',
-               'inLanguage': 'ko-KR', 'description': '날짜·지역·거리·접수 상태로 전국 마라톤 대회를 찾고, 마음에 드는 대회는 저장해 두세요. 참가비와 접수 기간, 공식 홈페이지 링크를 한눈에.',
+               'inLanguage': 'ko-KR', 'alternateName': ['Run우리 마라톤 대회 일정', '런우리'],
+               'description': '전국 마라톤 대회 일정을 날짜·지역·거리·접수 상태로 찾아보세요. 접수 중인 대회와 참가비, 접수 기간, 공식 홈페이지 링크를 한눈에 보고 마음에 드는 대회는 저장해 두세요.',
                'publisher': {'@id': SITE + '/#organization'}}
     pre['ld'] = (f'<script type="application/ld+json">{brp.js(org)}</script>\n'
                  f'<script type="application/ld+json">{brp.js(website)}</script>\n'

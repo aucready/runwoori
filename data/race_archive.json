@@ -470,8 +470,8 @@
 "name": "2026 이순신 런 페스타",
 "official_url": "https://yssmarathon.com/",
 "organizer": "(사)이순신백의종군길마라톤",
-"reg_close": "2026-12-02",
-"reg_note": "신청 후 입금 확인 시 참가 확정 · 07:30 집결 · 제한시간 1시간",
+"reg_close": "2026-12-06",
+"reg_note": "접수 12/2까지, 12/6까지 추가접수 · 신청 후 입금 확인 시 참가 확정 · 07:30 집결 · 제한시간 1시간",
 "reg_open": "2026-11-03",
 "reg_state": "open",
 "reg_url": null,
@@ -480,7 +480,7 @@
 "start_time": "08:30",
 "venue": "아산 신정호 국민관광지 야외음악당",
 "verified": {
-"date": "2026-11-09",
+"date": "2026-12-03",
 "fields": [
 "대회일",
 "출발 시각",
@@ -2785,25 +2785,25 @@
 ],
 "distances": [
 {
-"fee": null,
+"fee": 50000,
 "km": 10.0,
 "label": "10km"
 },
 {
-"fee": null,
+"fee": 40000,
 "km": 3.5,
 "label": "3.5km 건강달리기"
 }
 ],
 "end_date": null,
-"fee_max": null,
-"fee_min": null,
+"fee_max": 50000,
+"fee_min": 40000,
 "id": "r545adea2",
 "name": "2027 부천국제 10km 로드레이스",
 "official_url": "https://www.bskrun.co.kr/",
 "organizer": "부천시체육회, 한국실업육상연맹, 경기일보",
 "reg_close": "2027-01-06",
-"reg_note": "대회일·출발 시각은 공식 홈페이지 예정 표기 · 접수 11/10 14:00 오픈 · 선착순 10,000명 · 참가비·마감일은 공식 홈페이지에 아직 없음",
+"reg_note": "대회일·출발 시각은 공식 홈페이지 예정 표기 · 접수 11/10 14:00 오픈 ~ 2027.1.6(수) 16:00 · 선착순 10,000명 · 환불은 1/8 16:00까지 · 10km 참가자는 기록증 제출 필요(미제출 시 하위 그룹)",
 "reg_open": "2026-11-10",
 "reg_state": "open",
 "reg_url": null,
@@ -2812,14 +2812,14 @@
 "start_time": "08:00",
 "venue": "부천중앙공원 ~ 심곡천 일원",
 "verified": {
-"date": "2026-11-09",
+"date": "2026-12-03",
 "fields": [
 "대회일(예정)",
 "출발 시각(예정)",
 "장소",
 "주최",
-"종목",
-"접수 시작"
+"종목·참가비",
+"접수 기간"
 ],
 "url": "https://www.bskrun.co.kr/"
 }
@@ -3150,44 +3150,56 @@
 "conflicts": [],
 "date": "2027-02-28",
 "dist_tags": [
+"5K",
 "10K",
 "풀"
 ],
 "distances": [
 {
-"fee": null,
-"km": 10.0,
-"label": "10km"
+"fee": 90000,
+"km": 42.195,
+"label": "풀코스",
+"note": "제한 6시간"
 },
 {
-"fee": null,
-"km": 42.195,
-"label": "Full"
+"fee": 60000,
+"km": 10.0,
+"label": "10km",
+"note": "제한 1시간 30분"
+},
+{
+"fee": 30000,
+"km": 5.0,
+"label": "건강달리기 5km",
+"note": "제한 1시간"
 }
 ],
 "end_date": null,
-"fee_max": null,
-"fee_min": null,
+"fee_max": 90000,
+"fee_min": 30000,
 "id": "r5a4760e3",
 "locality": "중구",
 "name": "2027 대구마라톤",
 "official_url": "https://daegumarathon.daegu.go.kr/",
 "organizer": null,
 "reg_close": "2026-12-01",
-"reg_note": "풀코스 2차 접수 11.23(월) 10:00~11.24(화) 23:59 · 10km·건강달리기 2차 접수 11.30(월) 10:00~12.1(화) 23:59",
+"reg_note": "2차 접수 마감(풀코스 11.23~11.24 · 10km·건강달리기 11.30~12.1 23:59) · 2차 결제 풀코스 11.25~11.27, 10km·건강달리기 12.2~12.4 · 취소 12.10 23:59까지 · 추가 접수는 공식 공지 확인 · 정원 32,000명(풀 15,000·10km 13,000·건강달리기 4,000) 선착순",
 "reg_open": "2026-11-23",
-"reg_state": "upcoming",
+"reg_state": "closed",
 "reg_url": null,
 "region": "대구",
 "sources": {},
-"start_time": null,
+"start_time": "08:00",
 "venue": "국채보상공원",
 "verified": {
-"date": "2026-11-02",
+"date": "2026-12-03",
 "fields": [
+"대회일",
+"출발 시각",
+"종목·참가비",
 "접수 일정"
 ],
-"url": "https://daegumarathon.daegu.go.kr/"
+"url": "https://daegumarathon.daegu.go.kr/kor/index.do?menu_id=00001809"
 }
 },
 "r5d0604a7": {
@@ -4047,16 +4059,16 @@
 "official_url": "https://ccpmarathon.kr/spring/",
 "organizer": null,
 "reg_close": "2027-02-12",
-"reg_note": "2026.12.2(수) 08:00 ~ 2027.2.12(금) 18:00 선착순(조기 마감 가능) · 홈페이지 정식 오픈이 12.2로 연기됨 · 문의 강원도민일보 대회 사무국 033-260-9351",
+"reg_note": "2026.12.2(수) 08:00 ~ 2027.2.12(금) 18:00 선착순(조기 마감 가능) · 홈페이지 정식 오픈이 12.2로 연기됨(접수 12/2 시작) · 문의 강원도민일보 대회 사무국 033-260-9351",
 "reg_open": "2026-12-02",
-"reg_state": "upcoming",
+"reg_state": "open",
 "reg_url": null,
 "region": "강원",
 "sources": {},
 "start_time": "09:00",
 "venue": "소양강댐 하류 주차장",
 "verified": {
-"date": "2026-11-30",
+"date": "2026-12-03",
 "fields": [
 "대회일",
 "출발 시각",
@@ -6357,17 +6369,20 @@
 {
 "fee": 20000,
 "km": 5.0,
-"label": "5km"
+"label": "5km",
+"note": "기록칩 미사용"
 },
 {
 "fee": 30000,
 "km": 10.0,
-"label": "10km"
+"label": "10km",
+"note": "기록칩 사용"
 },
 {
 "fee": 40000,
 "km": 21.0975,
-"label": "Half"
+"label": "Half",
+"note": "기록칩 사용"
 }
 ],
 "end_date": null,
@@ -6378,16 +6393,25 @@
 "official_url": "https://www.miryangmarathon.com/home.php",
 "organizer": "밀양시",
 "reg_close": "2027-01-10",
-"reg_note": "2026.11.02 ~ 2027.01.10",
+"reg_note": "2026.11.02 ~ 2027.01.10 · 10,000명 선착순(조기 마감 가능) · 출발 하프 10:00 · 10km 10:15 · 5km 10:30 · 결제는 11/5 09:00부터",
 "reg_open": "2026-11-02",
 "reg_state": "open",
 "reg_url": null,
 "region": "경남",
-"sources": {
-"kormarathon": "https://www.kormarathon.com/ko/races/23rd-miryang-arirang-marathon-b52dfaee00764f3fb29bf70f808ec49a"
-},
-"start_time": null,
-"venue": "밀양종합운동장"
+"sources": {},
+"start_time": "10:00",
+"venue": "밀양종합운동장",
+"verified": {
+"date": "2026-12-03",
+"fields": [
+"대회일",
+"출발 시각",
+"종목·참가비",
+"접수 기간",
+"주최"
+],
+"url": "https://www.miryangmarathon.com/info/summary.php"
+}
 },
 "ra3e02684": {
 "_last_seen": "2026-12-03",

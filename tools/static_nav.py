@@ -25,7 +25,7 @@ NAV = [('/', '대회 달력', 'races'), ('/overseas.html', '해외 대회', 'ove
        ('/shoes/', '러닝화', 'shoes'), ('/gear/', '러닝 복장', 'gear'),
        ('/courses.html', '러닝 코스', 'courses'), ('/tools.html', '훈련 · 페이스', 'tools'), ('/crew/', '러닝 약속 잡기', 'crew'), ('/saved.html', '저장', 'saved')]
 BOTTOM = [('/', '대회', 'races'), ('/my.html', '나의 레이스', 'home'), ('/blog.html', '가이드', 'blog'), ('/saved.html', '저장', 'saved')]
-SUBDIRS = ('race', 'month', 'region', 'overseas', 'guide', 'marathon-schedule', 'distance', 'tools', 'shoes', 'shoes/best', 'shoes/compare', 'gear')
+SUBDIRS = ('race', 'month', 'region', 'overseas', 'guide', 'marathon-schedule', 'distance', 'registration', 'tools', 'shoes', 'shoes/best', 'shoes/compare', 'gear')
 SKIP = {'home.html', 'races.html', 'offline.html'}
 # 푸터 '대회 모아보기' — landing_pages.json 의 색인 허브 + 도구 링크. app.js FOOT_HUBS 도 같은 목록으로 맞춘다.
 FOOT_HUBS_FALLBACK = [('/marathon-schedule/2026.html', '2026 마라톤 일정'), ('/marathon-schedule/2027.html', '2027 마라톤 일정'), ('/open.html', '접수 중인 대회'), ('/distance/half.html', '하프'),

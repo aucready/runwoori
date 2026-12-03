@@ -5,11 +5,12 @@
 "path": "deadline.html",
 "url": "https://runwoori.com/deadline.html",
 "indexable": true,
-"count": 5,
+"count": 6,
 "changefreq": "daily",
 "priority": "0.9",
 "lastmod": "2026-12-03",
-"hash": "3f7271958f67d424"
+"hash": "3a18c1bcbf372224",
+"chars": 1807
 },
 {
 "path": "month/2026-10.html",
@@ -19,7 +20,8 @@
 "changefreq": "yearly",
 "priority": "0.4",
 "lastmod": "2026-12-03",
-"hash": "9947a5c9dea4c593"
+"hash": "9947a5c9dea4c593",
+"chars": 1763
 },
 {
 "path": "month/2026-11.html",
@@ -29,7 +31,8 @@
 "changefreq": "yearly",
 "priority": "0.4",
 "lastmod": "2026-12-03",
-"hash": "aeb4209aa00ef799"
+"hash": "aeb4209aa00ef799",
+"chars": 8504
 },
 {
 "path": "month/2026-12.html",
@@ -39,7 +42,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-03",
-"hash": "5c6e9cc25fa3d54c"
+"hash": "3389cacf1f3592ef",
+"chars": 3587
 },
 {
 "path": "month/2027-01.html",
@@ -49,7 +53,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-03",
-"hash": "f040e563c9fdac14"
+"hash": "f040e563c9fdac14",
+"chars": 2276
 },
 {
 "path": "month/2027-02.html",
@@ -59,7 +64,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-03",
-"hash": "2a994ec4b308dea3"
+"hash": "2a994ec4b308dea3",
+"chars": 2668
 },
 {
 "path": "month/2027-03.html",
@@ -69,7 +75,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-03",
-"hash": "8cb1190f5cf022d2"
+"hash": "091e70359209ab53",
+"chars": 3049
 },
 {
 "path": "region/seoul.html",
@@ -79,7 +86,118 @@
 "changefreq": "daily",
 "priority": "0.7",
 "lastmod": "2026-12-03",
-"hash": "4b6fc4011b285edf"
+"hash": "4b6fc4011b285edf",
+"chars": 3221
+},
+{
+"path": "region/gyeonggi.html",
+"url": "https://runwoori.com/region/gyeonggi.html",
+"indexable": true,
+"count": 7,
+"changefreq": "daily",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "b846046ea17a864e",
+"chars": 2139
+},
+{
+"path": "region/chungnam.html",
+"url": "https://runwoori.com/region/chungnam.html",
+"indexable": true,
+"count": 6,
+"changefreq": "daily",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "c2c31b6d026a5249",
+"chars": 2087
+},
+{
+"path": "region/jeonbuk.html",
+"url": "https://runwoori.com/region/jeonbuk.html",
+"indexable": true,
+"count": 5,
+"changefreq": "daily",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "02898a564c54aaed",
+"chars": 2164
+},
+{
+"path": "region/jeonnam.html",
+"url": "https://runwoori.com/region/jeonnam.html",
+"indexable": true,
+"count": 5,
+"changefreq": "daily",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "35ff62d25fb413fb",
+"chars": 2097
+},
+{
+"path": "region/gyeongnam.html",
+"url": "https://runwoori.com/region/gyeongnam.html",
+"indexable": true,
+"count": 5,
+"changefreq": "daily",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "13a8201382dc9ff9",
+"chars": 2068
+},
+{
+"path": "region/gangwon.html",
+"url": "https://runwoori.com/region/gangwon.html",
+"indexable": true,
+"count": 4,
+"changefreq": "daily",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "51bd06dfe71e8009",
+"chars": 1752
+},
+{
+"path": "region/busan.html",
+"url": "https://runwoori.com/region/busan.html",
+"indexable": true,
+"count": 4,
+"changefreq": "daily",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "d5609556025c198d",
+"chars": 1960
+},
+{
+"path": "region/incheon.html",
+"url": "https://runwoori.com/region/incheon.html",
+"indexable": true,
+"count": 4,
+"changefreq": "daily",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "d89136fe484da3d5",
+"chars": 1875
+},
+{
+"path": "region/jeju.html",
+"url": "https://runwoori.com/region/jeju.html",
+"indexable": true,
+"count": 4,
+"changefreq": "daily",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "0cbebccee044f679",
+"chars": 1684
+},
+{
+"path": "region/chungbuk.html",
+"url": "https://runwoori.com/region/chungbuk.html",
+"indexable": true,
+"count": 4,
+"changefreq": "daily",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "59a3ff41541eca2f",
+"chars": 2039
 },
 {
 "path": "marathon-schedule/2026.html",
@@ -89,7 +207,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-03",
-"hash": "bb82fb6042e1b1fb"
+"hash": "b530840950652c46",
+"chars": 5779
 },
 {
 "path": "marathon-schedule/2027.html",
@@ -99,7 +218,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-03",
-"hash": "59b3187f986c3a36"
+"hash": "b903d5f23a80bcc9",
+"chars": 2375
 },
 {
 "path": "distance/half.html",
@@ -109,7 +229,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-03",
-"hash": "4ac3d0beb53181a6"
+"hash": "4ac3d0beb53181a6",
+"chars": 4085
 },
 {
 "path": "distance/10k.html",
@@ -119,17 +240,19 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-03",
-"hash": "5e49677d7852e677"
+"hash": "8c112d540624cb34",
+"chars": 5487
 },
 {
 "path": "distance/5k.html",
 "url": "https://runwoori.com/distance/5k.html",
 "indexable": true,
-"count": 53,
+"count": 54,
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-03",
-"hash": "c0d11d5955611062"
+"hash": "6d9c62f02dc4905b",
+"chars": 4904
 },
 {
 "path": "distance/full.html",
@@ -139,17 +262,74 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-03",
-"hash": "96ab916247439c2e"
+"hash": "96ab916247439c2e",
+"chars": 2028
 },
 {
 "path": "open.html",
 "url": "https://runwoori.com/open.html",
 "indexable": true,
-"count": 29,
+"count": 31,
 "changefreq": "daily",
 "priority": "0.9",
 "lastmod": "2026-12-03",
-"hash": "6af3aaa9910ee190"
+"hash": "cd8851a7f61de859",
+"chars": 3823
+},
+{
+"path": "registration/half.html",
+"url": "https://runwoori.com/registration/half.html",
+"indexable": true,
+"count": 20,
+"changefreq": "daily",
+"priority": "0.8",
+"lastmod": "2026-12-03",
+"hash": "464305eda7b0c5ee",
+"chars": 3528
+},
+{
+"path": "registration/10k.html",
+"url": "https://runwoori.com/registration/10k.html",
+"indexable": true,
+"count": 29,
+"changefreq": "daily",
+"priority": "0.8",
+"lastmod": "2026-12-03",
+"hash": "fec122811b1429cf",
+"chars": 4163
+},
+{
+"path": "registration/5k.html",
+"url": "https://runwoori.com/registration/5k.html",
+"indexable": true,
+"count": 26,
+"changefreq": "daily",
+"priority": "0.8",
+"lastmod": "2026-12-03",
+"hash": "acd3e6c37e70581b",
+"chars": 3882
+},
+{
+"path": "marathon-fee.html",
+"url": "https://runwoori.com/marathon-fee.html",
+"indexable": true,
+"count": 77,
+"changefreq": "daily",
+"priority": "0.8",
+"lastmod": "2026-12-03",
+"hash": "0cd0d7cefa400a9c158",
+"chars": 3199
+},
+{
+"path": "marathon-diary.html",
+"url": "https://runwoori.com/marathon-diary.html",
+"indexable": true,
+"count": 31,
+"changefreq": "weekly",
+"priority": "0.7",
+"lastmod": "2026-12-03",
+"hash": "diary316",
+"chars": 1927
 }
 ]
 }

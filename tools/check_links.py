@@ -8,7 +8,7 @@
 import glob, json, os, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 hubs = [os.path.join(ROOT, 'index.html'), os.path.join(ROOT, 'deadline.html')] + glob.glob(os.path.join(ROOT, 'month', '*.html')) + glob.glob(os.path.join(ROOT, 'region', '*.html')) \
-    + glob.glob(os.path.join(ROOT, 'marathon-schedule', '*.html')) + glob.glob(os.path.join(ROOT, 'distance', '*.html')) + [os.path.join(ROOT, 'open.html')]
+    + glob.glob(os.path.join(ROOT, 'marathon-schedule', '*.html')) + glob.glob(os.path.join(ROOT, 'distance', '*.html')) + glob.glob(os.path.join(ROOT, 'registration', '*.html')) + [os.path.join(ROOT, 'open.html'), os.path.join(ROOT, 'marathon-fee.html')]
 linked = set()
 for h in hubs:
     linked |= set(re.findall(r'href="/?race/([A-Za-z0-9_-]+)\.html"', open(h, encoding='utf8').read()))

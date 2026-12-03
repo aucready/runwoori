@@ -15,6 +15,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import build_race_pages as brp
 import build_overseas as bo
 import head_snippets
+import longtail
 from hubs import MIN_MONTH, MIN_REGION, MIN_HUB, REGIONS, DISTS, months_of, month_keys, region_keys, year_keys, dist_indexable   # 허브 기준은 hubs.py 한 곳에서
 
 ROOT = brp.ROOT; SITE = brp.SITE; TODAY = brp.TODAY
@@ -112,7 +113,7 @@ def stamp(fetched):
             f'일정·참가비·접수 기간은 바뀔 수 있으니 신청 전에 각 대회 공식 홈페이지를 꼭 확인하세요. 틀린 내용을 발견하면 <a class="ed-link" href="contact.html">문의하기</a>로 알려 주세요.</p>')
 
 
-NAVX = {'years': [], 'dists': [], 'open': False}   # main() 에서 채움: 색인되는 연도·거리·접수 중 허브
+NAVX = {'years': [], 'dists': [], 'open': False, 'reg': [], 'fee': False, 'diary': True}   # main() 에서 채움: 색인되는 연도·거리·접수 중 허브
 
 
 def nav_block(months, regions, here):
@@ -129,6 +130,10 @@ def nav_block(months, regions, here):
     if ml: out += f'<div class="lp-links-row"><span class="ed-label">월별</span>{ml}</div>'
     if rl: out += f'<div class="lp-links-row"><span class="ed-label">지역별</span>{rl}</div>'
     if NAVX['dists']: out += '<div class="lp-links-row"><span class="ed-label">거리별</span>' + ''.join(a(f'distance/{sl}.html', lab, 'd' + sl) for sl, lab in NAVX['dists']) + '</div>'
+    more = ''.join(a(f'registration/{sl}.html', f'접수 중 {lab}', 'reg' + sl) for sl, lab in NAVX['reg'])
+    if NAVX['fee']: more += a('marathon-fee.html', '참가비 비교', 'fee')
+    if NAVX['diary']: more += a('marathon-diary.html', '마라톤 다이어리', 'diary')
+    if more: out += f'<div class="lp-links-row"><span class="ed-label">더보기</span>{more}</div>'
     return f'<nav class="lp-links" aria-label="대회 모아보기">{out}</nav>'
 
 
@@ -169,6 +174,7 @@ def build_deadline(cur, fetched, months, regions):
         ('단체·기념품', '단체 접수나 기념품 선택에 별도 일정이 있는지는 공식 안내의 세부 일정을 확인하세요.'),
         ('일정 미공지 대회', f'접수 일정이 아직 공개되지 않은 대회는 {len(unk)}개예요. 이런 대회는 공식 홈페이지 공지를 확인해 주세요.'),
     ])
+    for t_, h_ in longtail.window_extra([r for r in cur.values() if r['st']['key'] in ('open', 'urgent')], soon, unk, 'deadline'): secs.append(section(n, t_, h_)); n += 1
     secs.append(section(n, '마감이 임박한 대회, 신청 전에 이것만 확인하세요', f'<dl class="ed-dl ov-dl ov-ways">{guide}</dl>')); n += 1
     body = (f'<main class="ed-wrap" id="main"><div id="view">{crumbs_html([("대회 달력", "/"), ("마감 임박 대회", "deadline.html")])}'
             f'<div class="landing-title"><h1 class="ed-h1">이번 주 접수 마감 대회</h1><p class="ed-small ed-tab-num"><b style="color:var(--ink)">{len(wk)}</b>개 · 마감일 순</p></div>'
@@ -241,6 +247,7 @@ def build_month(key, allr, fetched, months, regions):
     for xk in extra_months(key, allr, months):
         xl = sorted([r for r in allr.values() if month_overlap(r, xk) and not any(k in months for k in months_of(r))], key=lambda r: (r['start'], r['name']))
         if xl: secs.append(section(no, f'{int(xk[:4])}년 {int(xk[5:])}월 대회 ({len(xl)}개)', para('아직 대회가 적어서 이 달은 따로 모아보기 페이지를 만들지 않았어요. 대회가 늘면 월별 페이지가 생겨요.') + f'<div class="ed-list" style="border-top:0">{rows(xl)}</div>')); no += 1
+    for t_, h_ in longtail.month_extra(key, L): secs.append(section(no, t_, h_)); no += 1
     secs.append(section(no, '다른 달·지역 모아보기', f'<div class="lp-pills">{other}<a href="deadline.html">마감 임박</a>{reglinks}</div>')); no += 1
     body = (f'<main class="ed-wrap" id="main"><div id="view">{crumbs_html([("대회 달력", "/")] + ([(f"{y} 마라톤 일정", f"marathon-schedule/{y}.html")] if str(y) in NAVX['years'] else []) + [(f"{y}년 {m}월 대회", f"month/{key}.html")])}'
             f'<div class="landing-title"><h1 class="ed-h1">{y}년 {m}월 마라톤·러닝 대회 일정</h1><p class="ed-small ed-tab-num"><b style="color:var(--ink)">{n}</b>개 · 날짜 순</p></div>'
@@ -284,6 +291,7 @@ def build_region(g, cur, fetched, months, regions):
     if running: secs.append(section(no, '지금 진행 중인 대회', f'<div class="ed-list" style="border-top:0">{rows(running)}</div>')); no += 1
     if openn: secs.append(section(no, '지금 접수 중인 대회', f'<div class="ed-list" style="border-top:0">{rows(openn)}</div>')); no += 1
     if rest: secs.append(section(no, '접수 예정·일정 미공지·마감된 대회', f'<div class="ed-list" style="border-top:0">{rows(rest)}</div>')); no += 1
+    for t_, h_ in longtail.region_extra(g, L): secs.append(section(no, t_, h_)); no += 1
     others = ''.join(f'<a href="region/{REGIONS[x]}.html">{x}</a>' for x in regions if x != g)
     ml = ''.join(f'<a href="month/{k}.html">{int(k[:4])}년 {int(k[5:])}월</a>' for k in months)
     secs.append(section(no, '다른 지역·월 모아보기', f'<div class="lp-pills">{others}{ml}<a href="deadline.html">마감 임박</a></div>')); no += 1
@@ -422,6 +430,7 @@ def build_dist(slug, tag, label, km, cur, fetched, months, regions, indexable):
     trs = ''.join(f'<tr><td>' + (f'<a class="ed-link" href="month/{k}.html">{int(k[:4])}년 {int(k[5:])}월</a>' if k in months else f'{int(k[:4])}년 {int(k[5:])}월') + f'</td><td>{bm[k]}개</td></tr>' for k in sorted(bm))
     secs.append(section(no, '월별 대회 수', f'<table class="ed-table"><thead><tr><th scope="col">월</th><th scope="col">대회 수</th></tr></thead><tbody>{trs}</tbody></table>')); no += 1
     secs.append(section(no, f'{label} 대회 전체 (날짜 순)', sched_table(L))); no += 1
+    for t_, h_ in longtail.dist_extra(slug, tag, label, L, openn): secs.append(section(no, t_, h_)); no += 1
     secs.append(section(no, '다른 모아보기', f'<div class="lp-pills">{other_hubs("d" + slug)}<a href="deadline.html">마감 임박</a></div>')); no += 1
     trail = [("대회 달력", "/"), (f"{label} 대회", f"distance/{slug}.html")]
     body = (f'<main class="ed-wrap" id="main"><div id="view">{crumbs_html(trail)}'
@@ -452,6 +461,7 @@ def build_open(cur, fetched, months, regions):
     secs = []; no = 1
     secs.append(section(no, f'접수 중인 대회 ({n}개, 마감일 순)', f'<div class="ed-list" style="border-top:0">{rows(L)}</div>' if L else para('지금 접수 중인 대회가 없어요.'), major=True)); no += 1
     if soon: secs.append(section(no, f'곧 접수가 열리는 대회 ({len(soon)}개)', para('접수 시작일과 시각은 공식 홈페이지 공지를 확인하세요.') + f'<div class="ed-list" style="border-top:0">{rows(soon)}</div>')); no += 1
+    for t_, h_ in longtail.window_extra(L, soon, [r for r in cur.values() if r['st']['key'] == 'info'], 'open'): secs.append(section(no, t_, h_)); no += 1
     secs.append(section(no, '다른 모아보기', f'<div class="lp-pills">{other_hubs("open")}<a href="deadline.html">이번 주 마감</a></div>')); no += 1
     trail = [("대회 달력", "/"), ("접수 중인 대회", "open.html")]
     body = (f'<main class="ed-wrap" id="main"><div id="view">{crumbs_html(trail)}'
@@ -474,6 +484,27 @@ def inject_index(months, regions):
     open(p, 'w', encoding='utf8').write(s)
 
 
+def page_chars(path):
+    """본문(<main>) 글자 수(공백 제외) — 얇은 페이지 판별용."""
+    t = open(os.path.join(ROOT, path), encoding='utf8').read()
+    m = re.search(r'<main.*?</main>', t, re.S)
+    t = re.sub(r'<script.*?</script>|<style.*?</style>', '', m.group(0) if m else t, flags=re.S)
+    return len(re.sub(r'\s+', '', re.sub(r'<[^>]+>', '', t)))
+
+
+def thin_guard(pages):
+    """색인 대상인데 본문이 longtail.MIN_CHARS 자 미만이면 noindex + 광고 없음 + sitemap 제외로 돌린다(얇은 페이지 방지)."""
+    for pg in pages:
+        pg['chars'] = page_chars(pg['path'])
+        if pg['indexable'] and pg['chars'] < longtail.MIN_CHARS:
+            fp = os.path.join(ROOT, pg['path'])
+            h = open(fp, encoding='utf8').read().replace('content="index,follow"', 'content="noindex,follow"')
+            open(fp, 'w', encoding='utf8').write(head_snippets.strip_adsense(h))
+            pg['indexable'] = False
+            print(f"  [thin] {pg['path']} {pg['chars']}자 < {longtail.MIN_CHARS} → noindex")
+    return pages
+
+
 def main():
     cur, allr, fetched = read_races()
     months = month_keys(allr); regions = region_keys(cur)
@@ -481,7 +512,10 @@ def main():
     di = dist_indexable(cur)
     NAVX['dists'] = [(sl, lab) for sl, t, lab, _ in DISTS if t in di]
     NAVX['open'] = sum(1 for r in cur.values() if r['st']['key'] in ('open', 'urgent')) >= MIN_HUB
-    for sub in ('month', 'region', 'marathon-schedule', 'distance'):
+    longtail.bind(sys.modules[__name__])
+    NAVX['reg'] = [(sl, longtail.TAGLONG[t]) for sl, t in longtail.REG_TAGS if sum(1 for r in cur.values() if r['st']['key'] in ('open', 'urgent') and t in r['distTags']) >= longtail.MIN_OPEN]
+    NAVX['fee'] = sum(1 for t in ('5K', '10K', '하프', '풀') if longtail.fee_stats([r for r in cur.values() if r['st']['key'] != 'ended'], t)) >= 2
+    for sub in ('month', 'region', 'marathon-schedule', 'distance', 'registration'):
         os.makedirs(os.path.join(ROOT, sub), exist_ok=True)
         for f in os.listdir(os.path.join(ROOT, sub)):
             if f.endswith('.html'): os.remove(os.path.join(ROOT, sub, f))
@@ -491,9 +525,11 @@ def main():
     out += [build_year(y, allr, cur, fetched, months, regions) for y in NAVX['years']]
     out += [build_dist(sl, t, lab, km, cur, fetched, months, regions, t in di) for sl, t, lab, km in DISTS if any(t in r['distTags'] for r in cur.values() if r['st']['key'] != 'ended')]
     out.append(build_open(cur, fetched, months, regions))
+    out += longtail.build_all(cur, allr, fetched, months, regions)
+    out = thin_guard(out)
     inject_index(months, regions)
     json.dump({'generated': TODAY.isoformat(), 'pages': out}, open(os.path.join(ROOT, 'data', 'landing_pages.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=0)
-    print('landing pages:', len(out), [(p['path'], p['count'], 'idx' if p['indexable'] else 'noindex') for p in out])
+    print('landing pages:', len(out), [(p['path'], p['count'], p.get('chars'), 'idx' if p['indexable'] else 'noindex') for p in out])
 
 
 if __name__ == '__main__': main()

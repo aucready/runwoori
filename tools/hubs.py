@@ -3,7 +3,7 @@ build_landing.py(월별·지역별 페이지 생성)가 같은 기준을 쓰도�
 import collections
 
 MIN_MONTH = 8         # 월별 페이지: 색인 허용 대회 수 최소 (15 → 8, 2026-11-22 SEO P0: 고아 대회 페이지 해소)
-MIN_REGION = 8        # 지역별 페이지: 예정 대회 수 최소 (15 → 8, SEO P1 2026-11-22: 서울·경기·충남)
+MIN_REGION = 4        # 지역별 페이지: 예정 대회 수 최소 (15 → 8 → 4: 2026-12-03 롱테일. 4곳 이상 지역은 build_landing.thin_guard 가 본문 1,500자 미만이면 noindex)
 REGIONS = {'서울': 'seoul', '경기': 'gyeonggi', '인천': 'incheon', '강원': 'gangwon', '충북': 'chungbuk', '충남': 'chungnam', '대전': 'daejeon', '세종': 'sejong',
            '전북': 'jeonbuk', '전남': 'jeonnam', '광주': 'gwangju', '경북': 'gyeongbuk', '경남': 'gyeongnam', '대구': 'daegu', '울산': 'ulsan', '부산': 'busan', '제주': 'jeju'}
 
@@ -106,6 +106,14 @@ def footer_hubs(pages, today):
         path = f'distance/{slug}.html'
         if path in by:
             add(path, lab)
+    for slug, lab in (('half', '접수 중 하프'), ('10k', '접수 중 10km'), ('5k', '접수 중 5km')):
+        path = f'registration/{slug}.html'
+        if path in by:
+            add(path, lab)
+    if 'marathon-fee.html' in by:
+        add('marathon-fee.html', '마라톤 참가비')
+    if 'marathon-diary.html' in by:
+        add('marathon-diary.html', '마라톤 다이어리')
     # 도구·가이드 허브는 랜딩 json 과 무관하게 유지
     for path, lab in (('tools/pace-calculator.html', '페이스 계산기'), ('shoes/', '러닝화'), ('gear/', '러닝 복장')):
         if path not in {h.lstrip('/') for h, _ in out}:

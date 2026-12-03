@@ -1499,7 +1499,7 @@
 "listed": true,
 "noindex_reason": "",
 "ended": false,
-"hash": "c6510a4a8d3e615f"
+"hash": "5158834086acbe11"
 },
 {
 "id": "r77f43033",
@@ -1735,11 +1735,11 @@
 "id": "ra0dc2ae0",
 "url": "https://runwoori.com/race/ra0dc2ae0.html",
 "lastmod": "2026-12-03",
-"indexable": false,
+"indexable": true,
 "listed": true,
-"noindex_reason": "unverified",
+"noindex_reason": "",
 "ended": false,
-"hash": "8921e4ae82e7c668"
+"hash": "b5751af33d666c04"
 },
 {
 "id": "rbff21584",
@@ -1785,11 +1785,11 @@
 "id": "r5a4760e3",
 "url": "https://runwoori.com/race/r5a4760e3.html",
 "lastmod": "2026-12-03",
-"indexable": false,
+"indexable": true,
 "listed": true,
-"noindex_reason": "thin",
+"noindex_reason": "",
 "ended": false,
-"hash": "0f86c891d3851470"
+"hash": "e63592d0c9ebe450"
 },
 {
 "id": "r7ecfd143",
@@ -1859,7 +1859,7 @@
 "listed": true,
 "noindex_reason": "",
 "ended": false,
-"hash": "832d6f22f8b3b123"
+"hash": "38b25bd2a2b83d05"
 },
 {
 "id": "rc5d1af20",
@@ -1939,7 +1939,7 @@
 "listed": true,
 "noindex_reason": "",
 "ended": false,
-"hash": "7ae03257d371521e"
+"hash": "a9fc4e19d9e19f67"
 },
 {
 "id": "r9be770e4",

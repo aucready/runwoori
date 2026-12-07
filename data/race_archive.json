@@ -49,7 +49,7 @@
 }
 },
 "r0567f03f": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-27",
@@ -81,11 +81,11 @@
 "id": "r0567f03f",
 "name": "제12회 김대중 평화 마라톤 대회",
 "official_url": "https://kdjrun.kr/",
-"organizer": null,
+"organizer": "김대중재단 (주최), 김대중평화마라톤대회 조직위원회 (주관)",
 "reg_close": "2027-03-21",
 "reg_note": "접수 ~2027.3.21(일)까지(시작일은 공식 페이지에 표기 없음) · 전 종목 50,000원",
 "reg_open": null,
-"reg_state": null,
+"reg_state": "upcoming",
 "reg_url": null,
 "region": "서울",
 "sources": {},
@@ -198,7 +198,7 @@
 "venue": "원주종합운동장"
 },
 "r0909d56f": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-11-07",
@@ -247,15 +247,22 @@
 }
 },
 "r0b1bdfde": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-01-10",
 "dist_tags": [],
-"distances": [],
+"distances": [
+{
+"fee": 40000,
+"km": 7.0,
+"label": "7km",
+"note": "7km"
+}
+],
 "end_date": null,
-"fee_max": null,
-"fee_min": null,
+"fee_max": 40000,
+"fee_min": 40000,
 "id": "r0b1bdfde",
 "name": "제19회 제천의림지삼한초록길알몸마라톤대회",
 "official_url": "http://jcaaf.com/",
@@ -263,7 +270,7 @@
 "reg_close": "2026-12-31",
 "reg_note": "공지사항 기준 접수 2026.11.10 ~ 12.31 (홈 화면에는 11.14 ~ 12.31로 적혀 있음) · 종목·참가비는 공식 홈페이지에서 확인하지 못함",
 "reg_open": "2026-11-10",
-"reg_state": null,
+"reg_state": "open",
 "reg_url": null,
 "region": "충북",
 "sources": {},
@@ -451,7 +458,7 @@
 "venue": "남해공설운동장 (경남 남해군 남해읍 망운로9번길 42-17)"
 },
 "r0ec21263": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-13",
@@ -491,6 +498,48 @@
 ],
 "url": "https://yssmarathon.com/"
 }
+},
+"r13e771f7": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-02-27",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": 45000,
+"km": 5.0,
+"label": "5km",
+"note": "5km"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km",
+"note": "10km"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 45000,
+"id": "r13e771f7",
+"name": "JUST RUN10 세종 상반기",
+"official_url": "https://runten.co.kr/competitions/a6d83a00-01d5-44f2-8bca-9449612e5c90?tab=register",
+"organizer": "(주)러닝브레이커 / 전국러닝협회",
+"reg_close": "2027-01-31",
+"reg_note": "2026.11.24 ~ 2027.01.31",
+"reg_open": "2026-11-24",
+"reg_state": "open",
+"reg_url": null,
+"region": "세종",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/just-run10-sejong-2027-5322b99312f042e786b0fb70faa81a4f"
+},
+"start_time": null,
+"venue": "세종마루공원 밑 금강변 인근"
 },
 "r143cac41": {
 "_last_seen": "2026-12-05",
@@ -579,6 +628,105 @@
 },
 "start_time": null,
 "venue": "경기도 하남시 미사경정공원"
+},
+"r17afae1e": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-03-14",
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 50000,
+"km": 5.0,
+"label": "5km",
+"note": "5km"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km",
+"note": "10km"
+},
+{
+"fee": 50000,
+"km": 21.0975,
+"label": "Half",
+"note": "하프"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 50000,
+"id": "r17afae1e",
+"name": "제2회 청춘레이스",
+"official_url": "https://youngrace.kr/join/register.asp",
+"organizer": "행복한가게",
+"reg_close": "2027-03-07",
+"reg_note": "2026.11.24 ~ 2027.03.07",
+"reg_open": "2026-11-24",
+"reg_state": "open",
+"reg_url": null,
+"region": "서울",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/2nd-young-race-59b1af3bc0384d90b59bc7392ce2384e"
+},
+"start_time": null,
+"venue": "우이천 다목적광장"
+},
+"r1aae5d2d": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2026-12-19",
+"dist_tags": [
+"10K",
+"풀"
+],
+"distances": [
+{
+"fee": 5000,
+"km": 4.0,
+"label": "4km"
+},
+{
+"fee": 5000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 5000,
+"km": 20.0,
+"label": "20km"
+},
+{
+"fee": 5000,
+"km": 42.195,
+"label": "Full"
+}
+],
+"end_date": null,
+"fee_max": 5000,
+"fee_min": 5000,
+"id": "r1aae5d2d",
+"name": "2026 금산 송년 무료 초청 마라톤 축제",
+"official_url": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
+"organizer": "전국마라톤협회, 금산육상연맹",
+"reg_close": null,
+"reg_note": null,
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "충남",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/2026-geumsan-year-end-free-invitation-marathon-festival-faf1374eedfa4c61b6f11f8d49586150"
+},
+"start_time": null,
+"venue": "금산인삼엑스포주차장"
 },
 "r1abea08b": {
 "_last_seen": "2026-11-01",
@@ -675,7 +823,7 @@
 "venue": "서울 월드컵공원 평화의 광장"
 },
 "r1e67b5bc": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-07",
@@ -731,7 +879,7 @@
 }
 },
 "r1f8ed5c5": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-12",
@@ -850,6 +998,83 @@
 "start_time": null,
 "venue": "상암동 평화의공원 평화광장"
 },
+"r20ec854f": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-05-16",
+"dist_tags": [
+"하프"
+],
+"distances": [
+{
+"fee": 100000,
+"km": 21.0,
+"label": "21km(개별 이동)",
+"note": "21km (개별 이동)"
+},
+{
+"fee": 180000,
+"km": 21.0,
+"label": "21km(서울 방면 버스)",
+"note": "21km (서울 방면 버스)"
+},
+{
+"fee": 100000,
+"km": 34.0,
+"label": "34km(개별 이동)",
+"note": "34km (개별 이동)"
+},
+{
+"fee": 180000,
+"km": 34.0,
+"label": "34km(서울 방면 버스)",
+"note": "34km (서울 방면 버스)"
+},
+{
+"fee": 100000,
+"km": 40.0,
+"label": "40km(개별 이동)",
+"note": "40km (개별 이동)"
+},
+{
+"fee": 180000,
+"km": 40.0,
+"label": "40km(서울 방면 버스)",
+"note": "40km (서울 방면 버스)"
+},
+{
+"fee": 100000,
+"km": 48.0,
+"label": "48km(개별 이동)",
+"note": "48km (개별 이동)"
+},
+{
+"fee": 180000,
+"km": 48.0,
+"label": "48km(서울 방면 버스)",
+"note": "48km (서울 방면 버스)"
+}
+],
+"end_date": null,
+"fee_max": 180000,
+"fee_min": 100000,
+"id": "r20ec854f",
+"name": "제39회 지리산 UTMB INDEX/ITRA 인증 대회",
+"official_url": "https://trail0948.mycafe24.com/home/main.php?link=event&einc=eapp&opp=20260512131700&csno=20150930092416",
+"organizer": "사단법인 한국산악마라톤연맹",
+"reg_close": "2027-04-30",
+"reg_note": "2026.05.25 ~ 2027.04.30",
+"reg_open": "2026-05-25",
+"reg_state": "open",
+"reg_url": null,
+"region": "전남",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/39th-jirisan-traverse-utmb-index-itra-2a67a1239f1e43f2956da907fce15f43"
+},
+"start_time": null,
+"venue": "구례 화엄사·성삼재, 산청 중산리"
+},
 "r21ba6435": {
 "_last_seen": "2026-11-15",
 "category": null,
@@ -941,7 +1166,7 @@
 "venue": "청양군 청양목재문화자연사체험관 및 칠갑저수지 일원"
 },
 "r24bb6b9a": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": "트레일",
 "conflicts": [],
 "date": "2026-12-12",
@@ -1004,7 +1229,7 @@
 }
 },
 "r253ace2c": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-19",
@@ -1269,7 +1494,7 @@
 }
 },
 "r2c33e945": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-27",
@@ -1653,12 +1878,28 @@
 "venue": "청주 무심천체육공원"
 },
 "r31e746d8": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-20",
-"dist_tags": [],
-"distances": [],
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": null,
+"km": 5.0,
+"label": "5km(일반)",
+"note": "일반 (2026년 기준)"
+},
+{
+"fee": null,
+"km": 10.0,
+"label": "10km",
+"note": "2026년 기준"
+}
+],
 "end_date": null,
 "fee_max": null,
 "fee_min": null,
@@ -1666,7 +1907,7 @@
 "locality": "포항시",
 "name": "2027 제11회 포항철강마라톤",
 "official_url": "https://phsteelrun.com/",
-"organizer": null,
+"organizer": "경상북도·포항시 (주최), 경북매일신문 (주관)",
 "reg_close": null,
 "reg_note": "공식 홈페이지: 신청기간·참가종목 추후 안내 예정 · 08:00 집결, 09:00 출발 · 문의 1600-3949",
 "reg_open": null,
@@ -1687,7 +1928,7 @@
 }
 },
 "r3675a963": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-11-08",
@@ -1896,7 +2137,7 @@
 "venue": "밀양시 일원"
 },
 "r3c4247fd": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-28",
@@ -1963,7 +2204,7 @@
 "venue": "수원종합운동장"
 },
 "r3ccf6f97": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-14",
@@ -2002,9 +2243,9 @@
 "name": "제28회 이천 도자기 마라톤대회",
 "official_url": "https://mara1080.com/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa23",
 "organizer": "이천시체육회 (주관 이천시육상연맹·전국마라톤협회)",
-"reg_close": null,
+"reg_close": "2027-02-28",
 "reg_note": "선착순 6,000명 도달 시 즉시 마감(공식 공지) · 집결 07:30 · 10km·하프 기념품은 기능성 티·고글·도자기 머그컵 세트 중 택1",
-"reg_open": null,
+"reg_open": "2026-12-07",
 "reg_state": "open",
 "reg_url": null,
 "region": "경기",
@@ -2169,7 +2410,7 @@
 "venue": "상암 평화의공원 평화광장"
 },
 "r4085cd4e": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-20",
@@ -2256,8 +2497,67 @@
 "start_time": null,
 "venue": "구덕운동장 → 남포동·부산역·서면 → 부산학생교육문화회관"
 },
+"r42d30f75": {
+"_last_seen": "2026-12-08",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-01-30",
+"dist_tags": [
+"5K"
+],
+"distances": [
+{
+"fee": 30000,
+"km": 0.6,
+"label": "0.6km",
+"note": "키즈런 영유아부"
+},
+{
+"fee": 30000,
+"km": 1.2,
+"label": "1.2km",
+"note": "키즈런 초등부"
+},
+{
+"fee": 50000,
+"km": 5.0,
+"label": "5km",
+"note": "스노우트레일런 5K (실측 5.1km)"
+},
+{
+"fee": 30000,
+"km": 10.7,
+"label": "10.7km(선자령 트레킹)",
+"note": "선자령 트레킹"
+},
+{
+"fee": 80000,
+"km": 10.7,
+"label": "10.7km(스노우트레일런 11K)",
+"note": "스노우트레일런 11K"
+}
+],
+"end_date": null,
+"fee_max": 80000,
+"fee_min": 30000,
+"id": "r42d30f75",
+"name": "2027 대관령 시리즈 겨울편 in 하늘목장 트레일런&트레킹",
+"official_url": "https://order.doortoout.com/5/47/93",
+"organizer": "국대레포츠",
+"reg_close": "2027-01-08",
+"reg_note": "2026.11.23 ~ 2027.01.08",
+"reg_open": "2026-11-23",
+"reg_state": "open",
+"reg_url": null,
+"region": "강원",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/2027-daegwallyeong-series-winter-trail-run-trekking-at-sky-ranch-1281612390b148cf9a4f96a1cac3a23b"
+},
+"start_time": null,
+"venue": "대관령 하늘목장 일대"
+},
 "r453a834e": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-05-15",
@@ -2337,7 +2637,7 @@
 "venue": "미정"
 },
 "r4607c04a": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-21",
@@ -2482,7 +2782,7 @@
 }
 },
 "r4993d29a": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "address": "서울특별시 영등포구 영등포로2길 62 (문래동5가 31, 신정교 하부)",
 "category": null,
 "conflicts": [],
@@ -2607,7 +2907,7 @@
 }
 },
 "r4ab5eed3": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-12",
@@ -2866,7 +3166,7 @@
 "venue": "갑천 러닝성지"
 },
 "r545adea2": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-07",
@@ -3129,7 +3429,7 @@
 "venue": "부여 구드래 나루터 선착장"
 },
 "r58ae6b29": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-20",
@@ -3179,7 +3479,7 @@
 }
 },
 "r590dd5f4": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-13",
@@ -3234,7 +3534,7 @@
 }
 },
 "r5a4760e3": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "address": "대구광역시 중구 국채보상로 670 (국채보상운동기념공원)",
 "category": null,
 "conflicts": [],
@@ -3293,7 +3593,7 @@
 }
 },
 "r5d0604a7": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-01-01",
@@ -3381,7 +3681,7 @@
 "venue": "광려천 공원 일원 (창원시 마산회원구 내서읍 신감리)"
 },
 "r5e7cc4b8": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-05-16",
@@ -3577,7 +3877,7 @@
 }
 },
 "r5fbf8382": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-01",
@@ -3632,7 +3932,7 @@
 }
 },
 "r61c0c291": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-14",
@@ -3674,7 +3974,7 @@
 "venue": "신정교하부육상트랙구장"
 },
 "r6297098d": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": "트레일",
 "conflicts": [],
 "date": "2026-11-07",
@@ -3751,7 +4051,7 @@
 }
 },
 "r644b8021": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-04-04",
@@ -3837,7 +4137,7 @@
 "venue": "대구스타디움 (대구 수성구 유니버시아드로 180)"
 },
 "r651cbf94": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-13",
@@ -3871,10 +4171,10 @@
 "name": "제21회 창녕부곡온천마라톤대회",
 "official_url": "https://cngmarathon.co.kr/ko/",
 "organizer": "창녕군체육회 (주관 경남신문)",
-"reg_close": null,
+"reg_close": "2026-12-07",
 "reg_note": "2026.12.7(월) 10:00부터 선착순 6,000명 마감 · 09:00 집결, 09:30 출발 · 5km 학생부 15,000원 · 문의 055-210-6104",
 "reg_open": "2026-12-07",
-"reg_state": null,
+"reg_state": "open",
 "reg_url": null,
 "region": "경남",
 "sources": {},
@@ -3894,7 +4194,7 @@
 }
 },
 "r65df87b7": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "address": "서울특별시 영등포구 영등포로2길 62 (문래동5가 31, 신정교 하부)",
 "category": null,
 "conflicts": [],
@@ -3953,7 +4253,7 @@
 }
 },
 "r65ed36cf": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-13",
@@ -4014,12 +4314,41 @@
 }
 },
 "r66a02eec": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-14",
-"dist_tags": [],
-"distances": [],
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": null,
+"km": 5.0,
+"label": "5km",
+"note": "전년도와 동일 예정 · 변경 가능"
+},
+{
+"fee": null,
+"km": 10.0,
+"label": "10km",
+"note": "전년도와 동일 예정 · 변경 가능"
+},
+{
+"fee": null,
+"km": 21.0975,
+"label": "Half",
+"note": "전년도와 동일 예정 · 변경 가능"
+},
+{
+"fee": null,
+"km": 30.0,
+"label": "30km",
+"note": "전년도와 동일 예정 · 변경 가능"
+}
+],
 "end_date": null,
 "fee_max": null,
 "fee_min": null,
@@ -4036,7 +4365,7 @@
 "region": "경북",
 "sources": {},
 "start_time": "09:00",
-"venue": null,
+"venue": "성주별고을체육공원",
 "verified": {
 "date": "2026-12-07",
 "fields": [
@@ -4087,7 +4416,7 @@
 "venue": "창원종합운동장 보조경기장"
 },
 "r688ac3f6": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-26",
@@ -4140,7 +4469,7 @@
 }
 },
 "r690a98d2": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "address": "서울특별시 영등포구 영등포로2길 62 (문래동5가 31, 신정교 하부)",
 "category": null,
 "conflicts": [],
@@ -4198,6 +4527,45 @@
 "url": "https://polarbearrun.kr/"
 }
 },
+"r698175ca": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-04-18",
+"dist_tags": [],
+"distances": [
+{
+"fee": 120000,
+"km": 38.0,
+"label": "38km",
+"note": "38km"
+},
+{
+"fee": 140000,
+"km": 90.0,
+"label": "90km",
+"note": "90km"
+}
+],
+"end_date": null,
+"fee_max": 140000,
+"fee_min": 120000,
+"id": "r698175ca",
+"name": "제6회 UTMB INDEX 17산 90KM 산불조심",
+"official_url": "https://trail0948.mycafe24.com/home/main.php?link=event&einc=eapp&opp=20260317091239&csno=0317084044",
+"organizer": "사단법인 한국산악마라톤연맹",
+"reg_close": "2027-02-28",
+"reg_note": "2026.03.17 ~ 2027.02.28",
+"reg_open": "2026-03-17",
+"reg_state": "open",
+"reg_url": null,
+"region": "서울",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/6th-seoul-ultra-trail-17-summits-utmb-index-4370b0b75ea64331930dac5ed1decd9a"
+},
+"start_time": null,
+"venue": "수서역 6번 출구 광장"
+},
 "r69b9cf3c": {
 "_last_seen": "2026-11-01",
 "category": "걷기",
@@ -4243,8 +4611,79 @@
 "start_time": null,
 "venue": "무안낙지공원"
 },
+"r6a79dce0": {
+"_last_seen": "2026-12-08",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-04-03",
+"dist_tags": [
+"5K"
+],
+"distances": [
+{
+"fee": 20000,
+"km": 0.3,
+"label": "0.3km",
+"note": "JTR KIDS 300m"
+},
+{
+"fee": 20000,
+"km": 0.65,
+"label": "0.65km",
+"note": "JTR KIDS 650m"
+},
+{
+"fee": 20000,
+"km": 0.85,
+"label": "0.85km",
+"note": "JTR KIDS 850m"
+},
+{
+"fee": 60000,
+"km": 5.0,
+"label": "5km",
+"note": "JTR 5"
+},
+{
+"fee": 120000,
+"km": 20.1,
+"label": "20.1km",
+"note": "JTR 20"
+},
+{
+"fee": 150000,
+"km": 38.7,
+"label": "38.7km",
+"note": "JTR 38P"
+},
+{
+"fee": 220000,
+"km": 70.0,
+"label": "70km",
+"note": "JTR 70"
+}
+],
+"end_date": null,
+"fee_max": 220000,
+"fee_min": 20000,
+"id": "r6a79dce0",
+"name": "2027 장수트레일레이스 Spring with 노스페이스",
+"official_url": "https://rocknrun.kr/JTR_registration",
+"organizer": "주식회사 락앤런",
+"reg_close": null,
+"reg_note": "2026.12.02 ~ 미정",
+"reg_open": "2026-12-02",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "전북",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/2027-jangsu-trail-race-spring-with-the-north-face-494a561d6bc2486c8fc3e3bfc029c6e6"
+},
+"start_time": null,
+"venue": "장수종합경기장"
+},
 "r6c0d3a8f": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-27",
@@ -4380,7 +4819,7 @@
 "venue": "서초구 반포한강공원 달빛광장"
 },
 "r6f2bf053": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": "트레일",
 "conflicts": [],
 "date": "2027-03-06",
@@ -4653,7 +5092,7 @@
 "venue": "대구혁신도시 신서중앙공원"
 },
 "r7676fdde": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-04-10",
@@ -4715,6 +5154,45 @@
 "url": "https://www.ycrun.com/page/introduce"
 }
 },
+"r76f0acd8": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-03-14",
+"dist_tags": [],
+"distances": [
+{
+"fee": 60000,
+"km": 8.0,
+"label": "8km",
+"note": "8km"
+},
+{
+"fee": 60000,
+"km": 15.0,
+"label": "15km",
+"note": "15km"
+}
+],
+"end_date": null,
+"fee_max": 60000,
+"fee_min": 60000,
+"id": "r76f0acd8",
+"name": "제15회 산불예방 남산 우정마라톤대회",
+"official_url": "https://trail0948.mycafe24.com/home/main.php?link=event&einc=eapp&opp=20260326180029&csno=20220129141659",
+"organizer": "한국트레일러너연맹",
+"reg_close": "2027-03-10",
+"reg_note": "2026.03.22 ~ 2027.03.10",
+"reg_open": "2026-03-22",
+"reg_state": "open",
+"reg_url": null,
+"region": "서울",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/15th-namsan-friendship-marathon-for-wildfire-prevention-b6377352d460438794045f26192a4616"
+},
+"start_time": null,
+"venue": "동대입구역 6번 출구(파출소 앞)"
+},
 "r77577fd6": {
 "_last_seen": "2026-11-01",
 "category": null,
@@ -4756,7 +5234,7 @@
 "venue": "영월 강변저류지 수변공원 (신아아파트 앞)"
 },
 "r77f43033": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "address": "서울특별시 영등포구 영등포로2길 62 (문래동5가 31, 신정교 하부)",
 "category": null,
 "conflicts": [],
@@ -4797,7 +5275,7 @@
 "venue": "안양천 신정교 하부 육상트랙구장"
 },
 "r787d4a84": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-12",
@@ -4994,7 +5472,7 @@
 }
 },
 "r7ecfd143": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-28",
@@ -5175,7 +5653,7 @@
 }
 },
 "r825b4645": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-12",
@@ -5472,7 +5950,7 @@
 "venue": "천안 독립기념관 겨레의큰마당"
 },
 "r89a53dd8": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-14",
@@ -5594,7 +6072,7 @@
 "venue": "오크밸리"
 },
 "r8a4e9167": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-01-24",
@@ -5780,7 +6258,7 @@
 }
 },
 "r8badf7fe": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-01-10",
@@ -5818,11 +6296,11 @@
 "id": "r8badf7fe",
 "name": "제21회 여수해양마라톤대회",
 "official_url": "http://ysmarathon.co.kr/",
-"organizer": null,
+"organizer": "여수마라톤대회 추진위원회",
 "reg_close": null,
 "reg_note": "선착순 마감(풀·하프·10km 각 1,500명, 5km 1,000명) · 접수 후 7일 이내 미입금 시 취소 · 환불 기한 2026.12.18(금) 자정 · 출발 풀 09:30·하프 09:40·10km 09:50·5km 10:00 · 접수 시작일은 공식 홈페이지에서 확인하지 못함",
 "reg_open": null,
-"reg_state": null,
+"reg_state": "closed",
 "reg_url": null,
 "region": "전남",
 "sources": {},
@@ -6464,7 +6942,7 @@
 "venue": "서울 올림픽공원 피크닉장 (송파구 올림픽로 424)"
 },
 "r9be770e4": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-28",
@@ -6525,7 +7003,7 @@
 }
 },
 "r9ee07475": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": "트레일",
 "conflicts": [],
 "date": "2027-01-01",
@@ -6564,7 +7042,7 @@
 }
 },
 "ra0dc2ae0": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-20",
@@ -6627,8 +7105,41 @@
 "url": "https://www.miryangmarathon.com/info/summary.php"
 }
 },
+"ra1e02cbd": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-04-24",
+"dist_tags": [],
+"distances": [
+{
+"fee": null,
+"km": 11.0,
+"label": "11km(개인)",
+"note": "11km 개인"
+}
+],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "ra1e02cbd",
+"name": "2027 강릉 옥계헌화로11k RUN",
+"official_url": "https://www.xn--11k-9o7l940cuub9v9gd5a.com/",
+"organizer": "(주)강원도민일보",
+"reg_close": null,
+"reg_note": "2027.01.11 ~ 미정",
+"reg_open": "2027-01-11",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "강원",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/2027-gangneung-okgye-heonhwaro-11k-run-7e104be6d15041dd914fda59fc31cee1"
+},
+"start_time": null,
+"venue": "강릉시 옥계면 금진솔밭길 104-29 (옥계해변)"
+},
 "ra3e02684": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-12",
@@ -6680,7 +7191,7 @@
 }
 },
 "ra4a2d83c": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-13",
@@ -6741,6 +7252,64 @@
 "url": "https://www.jinma.co.kr/ko/"
 }
 },
+"ra578e978": {
+"_last_seen": "2026-12-08",
+"address": "강원특별자치도 평창군 대관령면 대관령로 135-9",
+"category": null,
+"conflicts": [],
+"date": "2027-01-31",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": 50000,
+"km": 5.0,
+"label": "5km"
+},
+{
+"fee": 55000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 55000,
+"km": 10.0,
+"label": "10km 짝꿍런",
+"note": "남녀 2인 1조 · 단체 신청"
+}
+],
+"end_date": null,
+"fee_max": 55000,
+"fee_min": 50000,
+"id": "ra578e978",
+"locality": "평창군",
+"name": "2027 대관령 알몸 마라톤대회",
+"official_url": "https://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437cf8",
+"organizer": "대관령면체육회 (주관 전국마라톤협회)",
+"reg_close": null,
+"reg_note": "전국마라톤협회 접수 시스템에서 접수 중(선착순) · 10km 짝꿍런(남녀 2인 1조)은 단체로 신청 후 선택 · 기념품 폴라폴리스 자켓+비니",
+"reg_open": null,
+"reg_state": "open",
+"reg_url": null,
+"region": "강원",
+"sources": {},
+"start_time": "10:30",
+"venue": "대관령눈꽃축제장 (평창군 대관령면 대관령로 135-9)",
+"verified": {
+"date": "2026-11-23",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목·참가비",
+"접수 상태"
+],
+"url": "https://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437cf8"
+}
+},
 "ra689d1ed": {
 "_last_seen": "2026-11-22",
 "category": null,
@@ -6784,7 +7353,7 @@
 "venue": "하남 미사경정공원 일원"
 },
 "ra6ab5e7a": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-01-22",
@@ -6956,7 +7525,7 @@
 "venue": "대치유수지 체육공원"
 },
 "raadb6373": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-28",
@@ -7058,7 +7627,7 @@
 "venue": "올림픽공원 88잔디마당"
 },
 "rb06fdfbb": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-13",
@@ -7224,8 +7793,57 @@
 "url": "https://seoultongilrun.imweb.me/25"
 }
 },
+"rb398f661": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-05-23",
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 50000,
+"km": 5.0,
+"label": "5km",
+"note": "5km"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km",
+"note": "10km"
+},
+{
+"fee": 50000,
+"km": 21.0975,
+"label": "Half",
+"note": "하프"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 50000,
+"id": "rb398f661",
+"name": "제4회 마스터즈 하프 마라톤",
+"official_url": "https://mastershalf.kr/join/register.asp",
+"organizer": "(사)사회안전예방중앙회",
+"reg_close": null,
+"reg_note": null,
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "서울",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/4th-masters-half-marathon-f2f709e11a6a4f97ad361dcd2971f70a"
+},
+"start_time": null,
+"venue": "뚝섬한강공원 수변무대"
+},
 "rb5a1faf4": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-13",
@@ -7302,7 +7920,7 @@
 }
 },
 "rb7d9439c": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-21",
@@ -7376,7 +7994,7 @@
 "venue": "청주 무심천 롤러스케이트장"
 },
 "rb849c7c2": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-04-18",
@@ -7424,7 +8042,7 @@
 "venue": "부산 오시리아 일원"
 },
 "rb9292232": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-13",
@@ -7497,8 +8115,53 @@
 "start_time": null,
 "venue": "구미 낙동강체육공원 일대"
 },
+"rba533f59": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-01-30",
+"dist_tags": [
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 60000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 60000,
+"km": 21.0975,
+"label": "Half"
+},
+{
+"fee": 60000,
+"km": 32.0,
+"label": "32km"
+}
+],
+"end_date": null,
+"fee_max": 60000,
+"fee_min": 60000,
+"id": "rba533f59",
+"name": "2027 화성 궁평항 동계 훈련마라톤대회",
+"official_url": "https://kihogprun.co.kr/apply",
+"organizer": "기호일보, 로드스포츠",
+"reg_close": null,
+"reg_note": null,
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "경기",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/2027-hwaseong-gungpyeonghang-winter-training-marathon-d98b7e35700c44f68bd99a384dd2730c"
+},
+"start_time": null,
+"venue": "궁평항 에코팜 테마파크"
+},
 "rbb561813": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-12",
@@ -7552,7 +8215,7 @@
 }
 },
 "rbb762585": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-28",
@@ -7882,8 +8545,56 @@
 "start_time": null,
 "venue": "렛츠런파크 (과천시 경마공원대로 107)"
 },
+"rbf70239b": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-04-18",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": 45000,
+"km": 5.0,
+"label": "5km",
+"note": "5km"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km",
+"note": "10km"
+},
+{
+"fee": 60000,
+"km": 15.0,
+"label": "15km",
+"note": "15km · 만 18세 이상"
+}
+],
+"end_date": null,
+"fee_max": 60000,
+"fee_min": 45000,
+"id": "rbf70239b",
+"name": "2027 나눔 레이스 인 용인",
+"official_url": "https://nanumrun.or.kr/sub/register.php",
+"organizer": "민주평화통일자문회의 경기 용인특례시협회·(사)한국장애인문화협회 용인시지부 (주최), ㈜제로빅엔터테인먼트·(사)대한직장인육상협회 (주관)",
+"reg_close": null,
+"reg_note": null,
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "경기",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/2027-nanum-race-in-yongin-8059516c4c7e4aa288a06adedaea42be"
+},
+"start_time": null,
+"venue": "세리박 위드 용인 정문 앞 도로"
+},
 "rbff21584": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-20",
@@ -8028,6 +8739,45 @@
 "url": "https://busanmarathon.com"
 }
 },
+"rc1ece975": {
+"_last_seen": "2026-12-08",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-01-24",
+"dist_tags": [],
+"distances": [
+{
+"fee": 70000,
+"km": 17.0,
+"label": "17km",
+"note": "17K 트레일"
+},
+{
+"fee": 85000,
+"km": 30.0,
+"label": "30km",
+"note": "30K 트레일"
+}
+],
+"end_date": null,
+"fee_max": 85000,
+"fee_min": 70000,
+"id": "rc1ece975",
+"name": "스노우 트레일 런 태백 2027",
+"official_url": "https://forms.gle/Y7Z9zrYG2tky2zki6",
+"organizer": "태백시철인3종협회",
+"reg_close": null,
+"reg_note": "2026.11.25 ~ 미정",
+"reg_open": "2026-11-25",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "강원",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/snow-trail-run-taebaek-2027-3b50e4e585fe43d2b95a36995abae76e"
+},
+"start_time": null,
+"venue": "태백고원체육관"
+},
 "rc28e7295": {
 "_last_seen": "2026-11-15",
 "category": null,
@@ -8107,7 +8857,7 @@
 "venue": "진해공설운동장 및 해군 영내 일원"
 },
 "rc5d1af20": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-07",
@@ -8317,7 +9067,7 @@
 "venue": "태화강 둔치"
 },
 "rcf581c7d": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-21",
@@ -8457,7 +9207,7 @@
 "venue": "경인아라뱃길 여객터미널 아라타워 일원"
 },
 "rd6665e53": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-02-14",
@@ -8615,7 +9365,7 @@
 }
 },
 "rd7d8776f": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-28",
@@ -8654,7 +9404,7 @@
 "name": "제26회 합천벚꽃마라톤대회",
 "official_url": "https://hcmrt.or.kr/",
 "organizer": "경상남도 합천군 (주관 합천군체육회)",
-"reg_close": null,
+"reg_close": "2026-12-02",
 "reg_note": "선착순 10,000명 · 풀·하프 12.1(화) 10:00, 10km·5km 12.2(수) 10:00 접수 시작 → 2026-12-07 공식 홈페이지 「참가신청 접수가 종료되었습니다!」 · 단체대항전 12.7(월) 10:00 별도(20팀) · 참가비 환불 2026.12.31까지 · 집결 08:30 · 대한육상연맹 공인코스",
 "reg_open": "2026-12-01",
 "reg_state": "closed",
@@ -8679,7 +9429,7 @@
 }
 },
 "rd9643408": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-01-03",
@@ -8807,7 +9557,7 @@
 "venue": "여의도공원 문화의마당"
 },
 "rddb9752f": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-04-03",
@@ -8960,7 +9710,7 @@
 "venue": "고창공설운동장"
 },
 "rdf87fbc9": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2026-12-05",
@@ -9138,6 +9888,62 @@
 "start_time": null,
 "venue": "안양천 신정교하부육상트랙구장"
 },
+"re614f3d3": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-04-04",
+"dist_tags": [
+"5K",
+"10K",
+"하프",
+"풀"
+],
+"distances": [
+{
+"fee": 30000,
+"km": 5.0,
+"label": "5km",
+"note": "5km"
+},
+{
+"fee": 40000,
+"km": 10.0,
+"label": "10km",
+"note": "10km"
+},
+{
+"fee": 50000,
+"km": 21.0975,
+"label": "Half",
+"note": "하프코스"
+},
+{
+"fee": 60000,
+"km": 42.195,
+"label": "Full",
+"note": "풀코스"
+}
+],
+"end_date": null,
+"fee_max": 60000,
+"fee_min": 30000,
+"id": "re614f3d3",
+"name": "2027 영주소백산마라톤대회",
+"official_url": "https://www.sobaekmarathon.go.kr/yeongju/text/join",
+"organizer": "영주시 · 매일신문사",
+"reg_close": null,
+"reg_note": null,
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "경북",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/2027-yeongju-sobaeksan-marathon-d369b07e7057479e98388c1058c1381a"
+},
+"start_time": null,
+"venue": "영주시민운동장 및 영주시내 일원"
+},
 "re8953c5e": {
 "_last_seen": "2026-11-08",
 "category": null,
@@ -9184,7 +9990,7 @@
 "venue": "안산호수공원 중앙무대 일대"
 },
 "re995dc74": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-28",
@@ -9218,7 +10024,7 @@
 }
 },
 "reeb82e1b": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-04-11",
@@ -9469,20 +10275,50 @@
 }
 },
 "rf1551be7": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-27",
-"dist_tags": [],
-"distances": [],
+"dist_tags": [
+"5K",
+"10K",
+"하프",
+"풀"
+],
+"distances": [
+{
+"fee": 20000,
+"km": 5.0,
+"label": "5km",
+"note": "5km"
+},
+{
+"fee": 40000,
+"km": 10.0,
+"label": "10km",
+"note": "10km"
+},
+{
+"fee": 40000,
+"km": 21.0975,
+"label": "Half",
+"note": "하프코스"
+},
+{
+"fee": 45000,
+"km": 42.195,
+"label": "Full",
+"note": "풀코스"
+}
+],
 "end_date": null,
-"fee_max": null,
-"fee_min": null,
+"fee_max": 45000,
+"fee_min": 20000,
 "id": "rf1551be7",
 "name": "제24회 태화강 국제마라톤대회",
 "official_url": "https://www.ulsanmaeilmara.com/",
-"organizer": null,
-"reg_close": null,
+"organizer": "울산매일신문사 (주최·주관)",
+"reg_close": "2027-02-21",
 "reg_note": "2026-12-03 공식 공지: 2027.1.1(금) 접수 시작 예정(별도 접수 홈페이지 예정) · 환불 기간 2027.2.1~2.10 · 종목·참가비는 아직 공지 전 · 세부 안내는 울산매일 인스타그램 @ulsanmaeil",
 "reg_open": "2027-01-01",
 "reg_state": "upcoming",
@@ -9500,6 +10336,61 @@
 ],
 "url": "https://www.ulsanmaeilmara.com/bbs/board.php?bo_table=notice&wr_id=114"
 }
+},
+"rf1e85a68": {
+"_last_seen": "2026-12-08",
+"category": null,
+"conflicts": [],
+"date": "2027-02-28",
+"dist_tags": [
+"5K",
+"10K",
+"풀"
+],
+"distances": [
+{
+"fee": 35000,
+"km": 5.0,
+"label": "5km",
+"note": "5km"
+},
+{
+"fee": 45000,
+"km": 10.0,
+"label": "10km",
+"note": "10km"
+},
+{
+"fee": 50000,
+"km": 30.0,
+"label": "30km",
+"note": "30km"
+},
+{
+"fee": 50000,
+"km": 42.195,
+"label": "Full",
+"note": "풀코스"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 35000,
+"id": "rf1e85a68",
+"name": "2027 정읍동학마라톤대회",
+"official_url": "http://jp.myrunup.kr/home/entry/participate/agree.ubs",
+"organizer": "정읍시체육회 / 정읍시육상연맹",
+"reg_close": "2027-01-20",
+"reg_note": "2026.11.17 ~ 2027.01.20",
+"reg_open": "2026-11-17",
+"reg_state": "open",
+"reg_url": null,
+"region": "전북",
+"sources": {
+"kormarathon": "https://www.kormarathon.com/ko/races/2027-jeongeup-donghak-marathon-952f62d1a3474c5f9af2d7a3978770ad"
+},
+"start_time": null,
+"venue": "정읍체육트레이닝센터"
 },
 "rf41e3b3f": {
 "_last_seen": "2026-11-21",
@@ -9703,7 +10594,7 @@
 "venue": "여의도 한강공원 너른들판"
 },
 "rf85a3d62": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-03-07",
@@ -9798,7 +10689,7 @@
 "venue": "금산 인삼골 오토캠핑장"
 },
 "rfa76d38f": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-05-22",
@@ -9999,7 +10890,7 @@
 "venue": "경주 보문 보덕동 행정복지센터 옆 헬기장"
 },
 "rfffaa9a5": {
-"_last_seen": "2026-12-07",
+"_last_seen": "2026-12-08",
 "category": null,
 "conflicts": [],
 "date": "2027-01-10",

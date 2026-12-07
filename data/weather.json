@@ -7,7 +7,7 @@
   "o-honolulu": {
    "cat": "cloud",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "city",
    "label": "흐림",
    "pop": 17,
@@ -22,7 +22,7 @@
   "o-taipei": {
    "cat": "rain",
    "date": "2026-12-20",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "city",
    "label": "약한 이슬비",
    "pop": 27,
@@ -37,7 +37,7 @@
   "r0ec21263": {
    "cat": "cloud",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "venue",
    "label": "흐림",
    "pop": 8,
@@ -52,52 +52,52 @@
   "r1f8ed5c5": {
    "cat": "cloud",
    "date": "2026-12-12",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "venue",
    "label": "흐림",
    "pop": 2,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": null,
-   "tmax": 8.9,
-   "tmin": -0.1,
+   "tmax": 8.6,
+   "tmin": 0.1,
    "tstart": null,
-   "wind": 2.66
+   "wind": 2.34
   },
   "r24bb6b9a": {
    "cat": "cloud",
    "date": "2026-12-12",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "venue",
    "label": "흐림",
    "pop": 2,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": null,
-   "tmax": 8.7,
-   "tmin": 0.8,
+   "tmax": 8.5,
+   "tmin": 1.6,
    "tstart": null,
-   "wind": 2.33
+   "wind": 1.99
   },
   "r4ab5eed3": {
    "cat": "cloud",
    "date": "2026-12-12",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "venue",
    "label": "흐림",
    "pop": 24,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": null,
-   "tmax": 11.6,
-   "tmin": 8.2,
+   "tmax": 11.7,
+   "tmin": 8.9,
    "tstart": null,
-   "wind": 7.45
+   "wind": 7.91
   },
   "r77f43033": {
    "cat": "cloud",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "city",
    "label": "흐림",
    "pop": 0,
@@ -112,22 +112,22 @@
   "r787d4a84": {
    "cat": "cloud",
    "date": "2026-12-12",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "venue",
    "label": "흐림",
    "pop": 2,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "08:30",
-   "tmax": 8.2,
-   "tmin": -0.7,
-   "tstart": 0.4,
-   "wind": 2.74
+   "tmax": 8.3,
+   "tmin": -0.1,
+   "tstart": 1.0,
+   "wind": 2.53
   },
   "rb06fdfbb": {
    "cat": "cloud",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "city",
    "label": "흐림",
    "pop": 1,
@@ -142,7 +142,7 @@
   "rb5a1faf4": {
    "cat": "cloud",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "venue",
    "label": "흐림",
    "pop": 0,
@@ -157,7 +157,7 @@
   "rb9292232": {
    "cat": "rain",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T09:00:50+09:00",
+   "fetched": "2026-12-07T10:06:57+09:00",
    "geo": "city",
    "label": "이슬비",
    "pop": 17,
@@ -473,5 +473,5 @@
   "no_coords": 27,
   "pending": 58
  },
- "updated": "2026-12-07T09:00:50+09:00"
+ "updated": "2026-12-07T10:06:57+09:00"
 }

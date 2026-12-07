@@ -674,6 +674,62 @@
 "start_time": null,
 "venue": "서울 월드컵공원 평화의 광장"
 },
+"r1e67b5bc": {
+"_last_seen": "2026-12-07",
+"category": null,
+"conflicts": [],
+"date": "2027-03-07",
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 50000,
+"km": 21.0975,
+"label": "하프"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 50000,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 50000,
+"id": "r1e67b5bc",
+"name": "제15회 안중근 평화 마라톤 대회",
+"official_url": "https://ajgrun.kr/",
+"organizer": "안중근청년아카데미, 안중근평화재단, 안중근정신찾기 중국본부",
+"reg_close": "2027-02-28",
+"reg_note": "접수 ~2027.2.28(일)까지(시작일은 공식 페이지에 표기 없음) · 전 종목 50,000원",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "서울",
+"sources": {},
+"start_time": "08:00",
+"venue": "여의도한강공원 물빛광장",
+"verified": {
+"date": "2026-12-07",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"종목·참가비",
+"접수 마감",
+"주최"
+],
+"url": "https://ajgrun.kr/"
+}
+},
 "r1f8ed5c5": {
 "_last_seen": "2026-12-07",
 "category": null,
@@ -1595,6 +1651,40 @@
 },
 "start_time": null,
 "venue": "청주 무심천체육공원"
+},
+"r31e746d8": {
+"_last_seen": "2026-12-07",
+"category": null,
+"conflicts": [],
+"date": "2027-03-20",
+"dist_tags": [],
+"distances": [],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "r31e746d8",
+"locality": "포항시",
+"name": "2027 제11회 포항철강마라톤",
+"official_url": "https://phsteelrun.com/",
+"organizer": null,
+"reg_close": null,
+"reg_note": "공식 홈페이지: 신청기간·참가종목 추후 안내 예정 · 08:00 집결, 09:00 출발 · 문의 1600-3949",
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "경북",
+"sources": {},
+"start_time": "09:00",
+"venue": "송도해수욕장 일원",
+"verified": {
+"date": "2026-12-07",
+"fields": [
+"대회일",
+"출발 시각",
+"장소"
+],
+"url": "https://phsteelrun.com/home/main.ubs"
+}
 },
 "r3675a963": {
 "_last_seen": "2026-12-07",
@@ -3660,6 +3750,39 @@
 "url": "https://energyrun.kr"
 }
 },
+"r644b8021": {
+"_last_seen": "2026-12-07",
+"category": null,
+"conflicts": [],
+"date": "2027-04-04",
+"dist_tags": [],
+"distances": [],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "r644b8021",
+"locality": "군산시",
+"name": "2027 군산새만금마라톤대회",
+"official_url": "https://gunsanmarathon.com/",
+"organizer": null,
+"reg_close": null,
+"reg_note": "공식 홈페이지 안내: 참가접수 2027년 1월 중 온라인 오픈 예정 · 대회 세부 일정·종목·참가비는 추후 홈페이지 안내",
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "전북",
+"sources": {},
+"start_time": null,
+"venue": null,
+"verified": {
+"date": "2026-12-07",
+"fields": [
+"대회일",
+"접수 시작(예정)"
+],
+"url": "https://gunsanmarathon.com/"
+}
+},
 "r6453aed9": {
 "_last_seen": "2026-11-22",
 "category": null,
@@ -3712,6 +3835,63 @@
 },
 "start_time": null,
 "venue": "대구스타디움 (대구 수성구 유니버시아드로 180)"
+},
+"r651cbf94": {
+"_last_seen": "2026-12-07",
+"category": null,
+"conflicts": [],
+"date": "2027-03-13",
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 40000,
+"km": 21.0975,
+"label": "하프"
+},
+{
+"fee": 35000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 25000,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": 40000,
+"fee_min": 25000,
+"id": "r651cbf94",
+"locality": "창녕군",
+"name": "제21회 창녕부곡온천마라톤대회",
+"official_url": "https://cngmarathon.co.kr/ko/",
+"organizer": "창녕군체육회 (주관 경남신문)",
+"reg_close": null,
+"reg_note": "2026.12.7(월) 10:00부터 선착순 6,000명 마감 · 09:00 집결, 09:30 출발 · 5km 학생부 15,000원 · 문의 055-210-6104",
+"reg_open": "2026-12-07",
+"reg_state": null,
+"reg_url": null,
+"region": "경남",
+"sources": {},
+"start_time": "09:30",
+"venue": "창녕스포츠파크(창녕군 부곡면 일원)",
+"verified": {
+"date": "2026-12-07",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"종목·참가비",
+"접수 시작",
+"주최"
+],
+"url": "https://cngmarathon.co.kr/ko/sub1_2.html"
+}
 },
 "r65df87b7": {
 "_last_seen": "2026-12-07",
@@ -3831,6 +4011,40 @@
 "접수 마감"
 ],
 "url": "https://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f29"
+}
+},
+"r66a02eec": {
+"_last_seen": "2026-12-07",
+"category": null,
+"conflicts": [],
+"date": "2027-03-14",
+"dist_tags": [],
+"distances": [],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "r66a02eec",
+"locality": "성주군",
+"name": "2027 성주 참외 전국 마라톤 대회",
+"official_url": "https://sjmelon.kr/",
+"organizer": "성주군체육회 (주관 성주군체육회·매일신문·성주군육상연맹)",
+"reg_close": null,
+"reg_note": "공식 홈페이지: 신청기간 '12월 중'(정확한 날짜 미공지) · 참가종목 '전년과 동일(추후 변동 가능)' · 문의 054-931-1414(성주군체육회)",
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "경북",
+"sources": {},
+"start_time": "09:00",
+"venue": null,
+"verified": {
+"date": "2026-12-07",
+"fields": [
+"대회일",
+"출발 시각",
+"주최"
+],
+"url": "https://sjmelon.kr/"
 }
 },
 "r67f45c41": {
@@ -4480,7 +4694,7 @@
 "official_url": "https://www.ycrun.com/",
 "organizer": null,
 "reg_close": null,
-"reg_note": "2027.1.5부터 선착순 7,000명(인원 도달 시 조기 마감) · 07:50 집결, 하프 08:30 첫 출발 · 정보수정·환불 2027.2.5 16:00까지 · 패밀리런은 1인 기준",
+"reg_note": "2027.1.5부터 선착순 7,000명(인원 도달 시 조기 마감) · 07:50 집결, 하프 08:30 첫 출발 · 정보수정·환불 마감 2027.1.31 16:00(공식 홈페이지, 이전 표기 2.5에서 바뀜) · 패밀리런은 1인 기준",
 "reg_open": "2027-01-05",
 "reg_state": "upcoming",
 "reg_url": null,
@@ -4489,7 +4703,7 @@
 "start_time": "08:30",
 "venue": "안양천 해마루축구장(오목교 아래)",
 "verified": {
-"date": "2026-11-30",
+"date": "2026-12-07",
 "fields": [
 "대회일",
 "출발 시각",
@@ -8106,7 +8320,7 @@
 "_last_seen": "2026-12-07",
 "category": null,
 "conflicts": [],
-"date": "2027-02-28",
+"date": "2027-02-21",
 "dist_tags": [
 "10K",
 "하프",
@@ -8138,20 +8352,29 @@
 "fee_max": null,
 "fee_min": null,
 "id": "rcf581c7d",
-"name": "2027 고구려 마라톤",
-"official_url": null,
-"organizer": null,
+"name": "2027 고구려마라톤",
+"official_url": "https://runable.me/comp/21523",
+"organizer": "러너블 (협찬 젝시믹스)",
 "reg_close": null,
-"reg_note": null,
-"reg_open": null,
+"reg_note": "러너블 공식 대회 페이지: 2026.12.8(화) 14:00 접수 시작 · 참가비 50,000원부터(종목별 금액·접수 마감일은 공식 페이지에서 확인 못 함) · 2026 입상자 등록·티셔츠 사이즈 변경 2027.1.22(금) 17:00까지 · 컷오프 풀 5시간·32km 4시간·하프 3시간·10km 1시간 30분",
+"reg_open": "2026-12-08",
 "reg_state": "upcoming",
-"reg_url": null,
+"reg_url": "https://runable.me/product/22062?comp=21523",
 "region": "서울",
-"sources": {
-"kormarathon": "https://www.kormarathon.com/ko/races/2027-goguryeo-marathon-d4d6ac9dde7049cba33f280735bbcaad"
-},
-"start_time": null,
-"venue": "한강시민공원 뚝섬유원지 수변마당"
+"sources": {},
+"start_time": "09:00",
+"venue": "성북구 우이천 다목적광장 (서울시 성북구 석관동 3)",
+"verified": {
+"date": "2026-12-07",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"접수 시작",
+"주최"
+],
+"url": "https://runable.me/comp/21523"
+}
 },
 "rd5288d23": {
 "_last_seen": "2026-11-21",
@@ -8432,16 +8655,16 @@
 "official_url": "https://hcmrt.or.kr/",
 "organizer": "경상남도 합천군 (주관 합천군체육회)",
 "reg_close": null,
-"reg_note": "선착순 10,000명 · 풀·하프 12.1(화) 10:00, 10km·5km 12.2(수) 10:00, 단체대항전 12.7(월) 10:00 접수 시작 · 집결 08:30 · 대한육상연맹 공인코스",
+"reg_note": "선착순 10,000명 · 풀·하프 12.1(화) 10:00, 10km·5km 12.2(수) 10:00 접수 시작 → 2026-12-07 공식 홈페이지 「참가신청 접수가 종료되었습니다!」 · 단체대항전 12.7(월) 10:00 별도(20팀) · 참가비 환불 2026.12.31까지 · 집결 08:30 · 대한육상연맹 공인코스",
 "reg_open": "2026-12-01",
-"reg_state": "upcoming",
+"reg_state": "closed",
 "reg_url": null,
 "region": "경남",
 "sources": {},
 "start_time": "09:00",
 "venue": "합천 100리 벚꽃마라톤코스 일원 (집결: 합천공설운동장)",
 "verified": {
-"date": "2026-11-16",
+"date": "2026-12-07",
 "fields": [
 "대회일",
 "출발 시각",
@@ -8449,9 +8672,10 @@
 "주최",
 "종목·참가비",
 "정원",
-"접수 시작"
+"접수 시작",
+"접수 상태"
 ],
-"url": "https://hcmrt.or.kr/ko/sub1_2.html"
+"url": "https://hcmrt.or.kr/ko/"
 }
 },
 "rd9643408": {
@@ -8581,6 +8805,61 @@
 },
 "start_time": null,
 "venue": "여의도공원 문화의마당"
+},
+"rddb9752f": {
+"_last_seen": "2026-12-07",
+"category": null,
+"conflicts": [],
+"date": "2027-04-03",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 47500,
+"km": 7.0,
+"label": "7km"
+},
+{
+"fee": 45000,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 45000,
+"id": "rddb9752f",
+"name": "버닝런 2027",
+"official_url": "https://www.burningrun.co.kr/",
+"organizer": "비즈한국(일요신문사)",
+"reg_close": "2027-03-02",
+"reg_note": "2027.1.4(월) 10:00 ~ 3.2(화) 14:00 선착순 마감 · 08:00 집결, 08:30 출발(10km→7km→5km) · 10km·7km 기록칩 제공, 5km 미제공",
+"reg_open": "2027-01-04",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "서울",
+"sources": {},
+"start_time": "08:30",
+"venue": "여의도 한강공원 너른들판 (출발·도착 물빛무대 앞 광장)",
+"verified": {
+"date": "2026-12-07",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"종목·참가비",
+"접수 기간",
+"주최"
+],
+"url": "https://www.burningrun.co.kr/"
+}
 },
 "rde35f1e6": {
 "_last_seen": "2026-11-28",
@@ -9189,6 +9468,39 @@
 "url": "https://seoulrun.com"
 }
 },
+"rf1551be7": {
+"_last_seen": "2026-12-07",
+"category": null,
+"conflicts": [],
+"date": "2027-03-27",
+"dist_tags": [],
+"distances": [],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "rf1551be7",
+"name": "제24회 태화강 국제마라톤대회",
+"official_url": "https://www.ulsanmaeilmara.com/",
+"organizer": null,
+"reg_close": null,
+"reg_note": "2026-12-03 공식 공지: 2027.1.1(금) 접수 시작 예정(별도 접수 홈페이지 예정) · 환불 기간 2027.2.1~2.10 · 종목·참가비는 아직 공지 전 · 세부 안내는 울산매일 인스타그램 @ulsanmaeil",
+"reg_open": "2027-01-01",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "울산",
+"sources": {},
+"start_time": null,
+"venue": "태화강국가정원 야외공연장",
+"verified": {
+"date": "2026-12-07",
+"fields": [
+"대회일(예정)",
+"장소",
+"접수 시작(예정)"
+],
+"url": "https://www.ulsanmaeilmara.com/bbs/board.php?bo_table=notice&wr_id=114"
+}
+},
 "rf41e3b3f": {
 "_last_seen": "2026-11-21",
 "category": null,
@@ -9510,17 +9822,17 @@
 "name": "2027 금강울트라마라톤",
 "official_url": "https://gultra100k.kr/",
 "organizer": "금강울트라마라톤 운영본부",
-"reg_close": "2027-04-30",
-"reg_note": "클럽 단체 선접수 12.1~12.14 · 얼리버드 12.15~1.10 · 일반 1.11~4.30(정원 도달 시 조기 마감) · 100K·50K 17:00 동시 출발 · 제한시간 100K 16시간, 50K 8시간 · (사)대한울트라마라톤연맹 공인",
+"reg_close": "2027-03-31",
+"reg_note": "클럽 단체 선접수 12.1~12.14(진행 중) · 얼리버드 12.15~1.10 · 일반 1.11~3.31(정원 도달 시 조기 마감) · 취소·환불 ~3.31 · 배번 공지 4.10 · 100K·50K 17:00 동시 출발 · 제한시간 100K 16시간, 50K 8시간 · (사)대한울트라마라톤연맹 공인",
 "reg_open": "2026-12-01",
-"reg_state": "upcoming",
+"reg_state": "open",
 "reg_url": null,
 "region": "세종",
 "sources": {},
 "start_time": "17:00",
 "venue": "금강보행교(이응다리) 남측수변광장",
 "verified": {
-"date": "2026-11-30",
+"date": "2026-12-07",
 "fields": [
 "대회일",
 "출발 시각",

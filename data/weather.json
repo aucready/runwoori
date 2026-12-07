@@ -7,7 +7,7 @@
   "o-honolulu": {
    "cat": "cloud",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "city",
    "label": "흐림",
    "pop": 17,
@@ -20,12 +20,12 @@
    "wind": 5.68
   },
   "o-taipei": {
-   "cat": "cloud",
+   "cat": "rain",
    "date": "2026-12-20",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "city",
-   "label": "흐림",
-   "pop": 19,
+   "label": "약한 이슬비",
+   "pop": 27,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "06:30",
@@ -37,10 +37,10 @@
   "r0ec21263": {
    "cat": "cloud",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 6,
+   "pop": 8,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "08:30",
@@ -52,7 +52,7 @@
   "r1f8ed5c5": {
    "cat": "cloud",
    "date": "2026-12-12",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "venue",
    "label": "흐림",
    "pop": 2,
@@ -67,10 +67,10 @@
   "r24bb6b9a": {
    "cat": "cloud",
    "date": "2026-12-12",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 4,
+   "pop": 2,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": null,
@@ -82,10 +82,10 @@
   "r4ab5eed3": {
    "cat": "cloud",
    "date": "2026-12-12",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 34,
+   "pop": 24,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": null,
@@ -97,10 +97,10 @@
   "r77f43033": {
    "cat": "cloud",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "city",
    "label": "흐림",
-   "pop": 2,
+   "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": null,
@@ -112,7 +112,7 @@
   "r787d4a84": {
    "cat": "cloud",
    "date": "2026-12-12",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "venue",
    "label": "흐림",
    "pop": 2,
@@ -127,10 +127,10 @@
   "rb06fdfbb": {
    "cat": "cloud",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "city",
    "label": "흐림",
-   "pop": 2,
+   "pop": 1,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
@@ -142,10 +142,10 @@
   "rb5a1faf4": {
    "cat": "cloud",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 2,
+   "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "08:00",
@@ -157,10 +157,10 @@
   "rb9292232": {
    "cat": "rain",
    "date": "2026-12-13",
-   "fetched": "2026-12-07T05:36:58+09:00",
+   "fetched": "2026-12-07T09:00:50+09:00",
    "geo": "city",
    "label": "이슬비",
-   "pop": 7,
+   "pop": 17,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": null,
@@ -291,10 +291,20 @@
    "geo": "venue",
    "show_from": "2026-12-31"
   },
+  "r1e67b5bc": {
+   "date": "2027-03-07",
+   "geo": "city",
+   "show_from": "2027-02-25"
+  },
   "r2c33e945": {
    "date": "2027-02-27",
    "geo": "venue",
    "show_from": "2027-02-17"
+  },
+  "r31e746d8": {
+   "date": "2027-03-20",
+   "geo": "venue",
+   "show_from": "2027-03-10"
   },
   "r3c4247fd": {
    "date": "2027-02-28",
@@ -407,9 +417,9 @@
    "show_from": "2027-02-10"
   },
   "rcf581c7d": {
-   "date": "2027-02-28",
-   "geo": "city",
-   "show_from": "2027-02-18"
+   "date": "2027-02-21",
+   "geo": "venue",
+   "show_from": "2027-02-11"
   },
   "rd6665e53": {
    "date": "2027-02-14",
@@ -421,6 +431,11 @@
    "geo": "venue",
    "show_from": "2026-12-24"
   },
+  "rddb9752f": {
+   "date": "2027-04-03",
+   "geo": "city",
+   "show_from": "2027-03-24"
+  },
   "re995dc74": {
    "date": "2027-03-28",
    "geo": "venue",
@@ -430,6 +445,11 @@
    "date": "2027-04-11",
    "geo": "venue",
    "show_from": "2027-04-01"
+  },
+  "rf1551be7": {
+   "date": "2027-03-27",
+   "geo": "city",
+   "show_from": "2027-03-17"
   },
   "rf85a3d62": {
    "date": "2027-03-07",
@@ -450,8 +470,8 @@
  "stats": {
   "failed_requests": 0,
   "forecast": 11,
-  "no_coords": 24,
-  "pending": 54
+  "no_coords": 27,
+  "pending": 58
  },
- "updated": "2026-12-07T05:36:58+09:00"
+ "updated": "2026-12-07T09:00:50+09:00"
 }

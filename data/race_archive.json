@@ -7135,17 +7135,17 @@
 "name": "제23회 밀양아리랑 마라톤대회",
 "official_url": "https://www.miryangmarathon.com/home.php",
 "organizer": "밀양시",
-"reg_close": "2027-01-10",
-"reg_note": "2026.11.02 ~ 2027.01.10 · 10,000명 선착순(조기 마감 가능) · 출발 하프 10:00 · 10km 10:15 · 5km 10:30 · 결제는 11/5 09:00부터",
+"reg_close": "2026-12-18",
+"reg_note": "2026.11.02 ~ 2026.12.18 18시(선착순 10,000명) · 12/7 공지: 조기 마감, 미입금자는 12월 18일 18시까지 입금하지 않으면 자동 취소 · 출발 하프 10:00 · 10km 10:15 · 5km 10:30 · 결제는 11/5 09:00부터",
 "reg_open": "2026-11-02",
-"reg_state": "open",
+"reg_state": "full",
 "reg_url": null,
 "region": "경남",
 "sources": {},
 "start_time": "10:00",
 "venue": "밀양종합운동장",
 "verified": {
-"date": "2026-12-03",
+"date": "2026-12-09",
 "fields": [
 "대회일",
 "출발 시각",
@@ -7153,7 +7153,7 @@
 "접수 기간",
 "주최"
 ],
-"url": "https://www.miryangmarathon.com/info/summary.php"
+"url": "https://www.miryangmarathon.com/join/info.php"
 }
 },
 "ra1e02cbd": {
@@ -8669,17 +8669,22 @@
 "fee": 50000,
 "km": 21.0975,
 "label": "하프"
+},
+{
+"fee": 50000,
+"km": 32.0,
+"label": "32km"
 }
 ],
 "end_date": null,
 "fee_max": 50000,
 "fee_min": 50000,
 "id": "rbff21584",
-"name": "2027 희망 청춘 런",
+"name": "2027 낭만러너 마라톤",
 "official_url": "https://hope-young.kr/",
 "organizer": "(사)중소자영업총연합회",
-"reg_close": "2027-02-11",
-"reg_note": "접수 마감 2027.2.11(목) · 환불 마감 2027.1.31(일) · 집결 08:00 · 접수 시작일은 공식 홈페이지에 없음",
+"reg_close": "2027-02-14",
+"reg_note": "접수 마감 2027.2.14(일)(조기 마감될 수 있음) · 환불 마감 2027.1.31(일) · 집결 08:00 · 접수 시작일은 공식 홈페이지에 없음 · 이전 명칭 2027 희망 청춘 런",
 "reg_open": "2026-11-01",
 "reg_state": "open",
 "reg_url": "https://hope-young.kr/join/",
@@ -8688,7 +8693,7 @@
 "start_time": "09:00",
 "venue": "신정교 하부 영롱이억새구장 (서울 영등포구 문래동5가 31)",
 "verified": {
-"date": "2026-11-16",
+"date": "2026-12-09",
 "fields": [
 "대회일",
 "출발 시각",

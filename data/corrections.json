@@ -2,6 +2,18 @@
  "_note": "정정 기록(corrections.html) 원본. 공식 출처로 확인해 고친 내용만 적는다. 새 항목은 맨 위에 추가.",
  "entries": [
   {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "race_id": "o-paris",
+     "name": "ASICS 마라톤 드 파리 2027",
+     "change": "공식 홈페이지에 공식 재판매 플랫폼이 12월 15일에 열린다고 안내돼 있어, 코스와 특징 문구의 '12월 1일에 열릴 예정'을 '12월 15일에 열려요'로 변경",
+     "source": "공식 홈페이지",
+     "url": "https://www.asicsmarathondeparis.com/en"
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "items": [
     {

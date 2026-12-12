@@ -1555,11 +1555,11 @@
 "id": "r1aae5d2d",
 "url": "https://runwoori.com/race/r1aae5d2d.html",
 "lastmod": "2026-12-12",
-"indexable": false,
+"indexable": true,
 "listed": true,
-"noindex_reason": "unverified",
+"noindex_reason": "",
 "ended": false,
-"hash": "cf0509e6f29c213d"
+"hash": "b5cae780e01f53f5"
 },
 {
 "id": "r253ace2c",
@@ -1707,9 +1707,9 @@
 "lastmod": "2026-12-12",
 "indexable": false,
 "listed": true,
-"noindex_reason": "unverified",
+"noindex_reason": "thin",
 "ended": false,
-"hash": "56a29e429a5d7e23"
+"hash": "72a1ff052798f61b"
 },
 {
 "id": "r2590415c",

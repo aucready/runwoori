@@ -767,17 +767,23 @@
 "name": "2026 금산 송년 무료 초청 마라톤 축제",
 "official_url": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
 "organizer": "전국마라톤협회, 금산육상연맹",
-"reg_close": null,
-"reg_note": null,
+"reg_close": "2026-12-11",
+"reg_note": "전국마라톤협회 접수 시스템: 접수 마감(FINAL_CLOSED) · 마감 표시 2026.12.11 06:00",
 "reg_open": null,
-"reg_state": "upcoming",
+"reg_state": "closed",
 "reg_url": null,
 "region": "충남",
-"sources": {
-"kormarathon": "https://www.kormarathon.com/ko/races/2026-geumsan-year-end-free-invitation-marathon-festival-faf1374eedfa4c61b6f11f8d49586150"
-},
+"sources": {},
 "start_time": null,
-"venue": "금산인삼엑스포주차장"
+"venue": "금산인삼엑스포주차장",
+"verified": {
+"date": "2026-12-12",
+"fields": [
+"접수 상태",
+"접수 마감"
+],
+"url": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478"
+}
 },
 "r1abea08b": {
 "_last_seen": "2026-11-01",
@@ -8200,16 +8206,22 @@
 "official_url": "https://kihogprun.co.kr/apply",
 "organizer": "기호일보, 로드스포츠",
 "reg_close": null,
-"reg_note": null,
+"reg_note": "공식 대회요강: 선착순 3,000명 결제완료자순 마감 · 환불 2027.1.15(금) 15시까지 · 개인 참가신청 열림 확인(2026.12.12)",
 "reg_open": null,
-"reg_state": "upcoming",
+"reg_state": "open",
 "reg_url": null,
 "region": "경기",
-"sources": {
-"kormarathon": "https://www.kormarathon.com/ko/races/2027-hwaseong-gungpyeonghang-winter-training-marathon-d98b7e35700c44f68bd99a384dd2730c"
-},
+"sources": {},
 "start_time": null,
-"venue": "궁평항 에코팜 테마파크"
+"venue": "궁평항 에코팜 테마파크",
+"verified": {
+"date": "2026-12-12",
+"fields": [
+"접수 상태",
+"접수 기간"
+],
+"url": "https://kihogprun.co.kr/info/rally"
+}
 },
 "rbb561813": {
 "_last_seen": "2026-12-12",

@@ -7,7 +7,7 @@
   "o-taipei": {
    "cat": "rain",
    "date": "2026-12-20",
-   "fetched": "2026-12-14T09:06:38+09:00",
+   "fetched": "2026-12-14T09:07:19+09:00",
    "geo": "city",
    "label": "이슬비",
    "pop": 100,
@@ -356,11 +356,6 @@
    "geo": "venue",
    "show_from": "2027-02-10"
   },
-  "rd5839821": {
-   "date": "2027-04-10",
-   "geo": "venue",
-   "show_from": "2027-03-31"
-  },
   "rd6665e53": {
    "date": "2027-02-14",
    "geo": "venue",
@@ -420,8 +415,8 @@
  "stats": {
   "failed_requests": 0,
   "forecast": 1,
-  "no_coords": 31,
-  "pending": 78
+  "no_coords": 32,
+  "pending": 77
  },
- "updated": "2026-12-14T09:06:38+09:00"
+ "updated": "2026-12-14T09:07:19+09:00"
 }

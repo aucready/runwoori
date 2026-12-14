@@ -415,6 +415,56 @@
 "start_time": null,
 "venue": "정읍천변 어린이전용축구장 (정읍시 벚꽃로 401)"
 },
+"r0ca9f407": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-04-10",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": null,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": null,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "r0ca9f407",
+"locality": "성남시",
+"name": "2027 성남 런 페스티벌",
+"official_url": "https://snrun.co.kr/",
+"organizer": "성남런페스티벌 조직위원회 (주관 러너킹)",
+"reg_close": null,
+"reg_note": "2026-12-10 공식 공지: 4.10(토)은 개최 예정일(최종 확정 전), 개인·단체 접수 일정 미확정, 현재 접수 받지 않음 · 07:00 집결, 08:00 출발 · 5km·10km · 참가비는 공식 페이지에서 확인하지 못함",
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "경기",
+"sources": {},
+"start_time": "08:00",
+"venue": "탄천종합운동장(경기도 성남시 분당구 탄천로 215)",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일(예정)",
+"출발 시각",
+"장소",
+"종목",
+"접수 상태"
+],
+"url": "https://snrun.co.kr/notice/?bmode=view&idx=176936228&t=board"
+}
+},
 "r0dc6f6b9": {
 "_last_seen": "2026-11-21",
 "category": "트레일",
@@ -497,6 +547,55 @@
 "접수 기간"
 ],
 "url": "https://yssmarathon.com/"
+}
+},
+"r107f3c08": {
+"_last_seen": "2026-12-14",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-04-10",
+"dist_tags": [],
+"distances": [
+{
+"fee": 120000,
+"km": 40.0,
+"label": "40km 트레일"
+},
+{
+"fee": 90000,
+"km": 20.0,
+"label": "20km 트레일"
+}
+],
+"end_date": null,
+"fee_max": 120000,
+"fee_min": 90000,
+"id": "r107f3c08",
+"locality": "김제시",
+"name": "제2회 김제트레일레이스",
+"official_url": "https://srtrail.kr/75",
+"organizer": "SRTrail(에스알트레일)",
+"reg_close": null,
+"reg_note": "40K·20K(숏컷 가능, 7K 비경쟁 전환) · 참가비는 공식 신청 페이지(srtrail.kr/45) 기준 · 전야제 4.9(금) 19시 · 환불 1.31까지 전액, 2.1~3.16 50%, 3.17 이후 불가 · 접수 기간은 공식 페이지에 표기 없음",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "전북",
+"sources": {},
+"start_time": "08:00",
+"venue": "김제 카페선암리(김제 금구면 선암5길 109)",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목",
+"참가비(srtrail.kr/45)",
+"환불 규정"
+],
+"url": "https://srtrail.kr/75"
 }
 },
 "r123dd537": {
@@ -1804,6 +1903,62 @@
 "url": "https://marathon.ihalla.com/"
 }
 },
+"r2dbb4388": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-05-22",
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 50000,
+"km": 21.0975,
+"label": "하프"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 50000,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 50000,
+"id": "r2dbb4388",
+"name": "제2회 안양천 장미꽃 축제 마라톤",
+"official_url": "https://roserun.kr/",
+"organizer": "(사)행복한가게",
+"reg_close": "2027-05-16",
+"reg_note": "접수 ~2027.5.16(일)까지, 조기 마감될 수 있음(시작일은 공식 페이지에 표기 없음) · 전 종목 50,000원",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "서울",
+"sources": {},
+"start_time": "09:00",
+"venue": "안양천 영롱이억새구장",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목·참가비",
+"접수 마감"
+],
+"url": "https://roserun.kr/"
+}
+},
 "r2f2c85cf": {
 "_last_seen": "2026-11-15",
 "category": null,
@@ -2613,6 +2768,56 @@
 "start_time": null,
 "venue": "대관령 하늘목장 일대"
 },
+"r44e9fb51": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-04-25",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": 20000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 20000,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": 20000,
+"fee_min": 20000,
+"id": "r44e9fb51",
+"name": "제25회 울산커플마라톤대회",
+"official_url": "http://run.ksilbo.co.kr/",
+"organizer": "경상일보",
+"reg_close": null,
+"reg_note": "2인 1팀 커플 참가(개인 참가 가능) · 약 3,000명 선착순 · 08:00 집결, 08:30 개회식, 09:00 출발(10km·5km 순차) · 1인 20,000원 · 접수 기간은 공식 페이지에 표기 없음",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "울산",
+"sources": {},
+"start_time": "09:00",
+"venue": "울산대공원 남문광장",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목·참가비",
+"정원"
+],
+"url": "http://run.ksilbo.co.kr/intro_01.html"
+}
+},
 "r453a834e": {
 "_last_seen": "2026-12-14",
 "category": null,
@@ -2836,6 +3041,62 @@
 "접수 마감"
 ],
 "url": "https://gimhaemarathon.imweb.me/"
+}
+},
+"r491a9ae2": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-04-11",
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 50000,
+"km": 21.0975,
+"label": "하프"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 50000,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 50000,
+"id": "r491a9ae2",
+"name": "제2회 안양천 벚꽃 마라톤",
+"official_url": "https://flowerrun.kr/",
+"organizer": "(사)대한생활체육연맹",
+"reg_close": "2027-04-04",
+"reg_note": "접수 ~2027.4.4(일)까지(시작일은 공식 페이지에 표기 없음) · 전 종목 50,000원 · 하프·10km·5km 칩 기록 측정",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "서울",
+"sources": {},
+"start_time": "09:00",
+"venue": "안양천 영롱이 억새구장",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목·참가비",
+"접수 마감"
+],
+"url": "https://flowerrun.kr/info/"
 }
 },
 "r4993d29a": {
@@ -5472,6 +5733,58 @@
 "start_time": null,
 "venue": "장선마을회관 앞"
 },
+"r7bf2d16e": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-01-02",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": 40000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 25000,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": 40000,
+"fee_min": 25000,
+"id": "r7bf2d16e",
+"locality": "강진군",
+"name": "2027 반반 강진 러닝페스타",
+"official_url": "https://2027banbanrun.gangjinsports.co.kr/",
+"organizer": "강진군체육회·강진군문화관광재단",
+"reg_close": "2026-12-23",
+"reg_note": "2026.12.7 ~ 12.23(수) 18:00 네이버폼 접수 · 종목별 선착순 400명 · 당일 현장접수 없음 · 09:00 집결, 10km 10:00·5km 10:15 출발 · 제한시간 10km 2시간, 5km 1시간",
+"reg_open": "2026-12-07",
+"reg_state": "open",
+"reg_url": null,
+"region": "전남",
+"sources": {},
+"start_time": "10:00",
+"venue": "강진만생태공원",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목·참가비",
+"접수 기간",
+"정원"
+],
+"url": "https://2027banbanrun.gangjinsports.co.kr/"
+}
+},
 "r7e857862": {
 "_last_seen": "2026-11-22",
 "category": null,
@@ -6041,8 +6354,8 @@
 "name": "2027 부산 다대포 마라톤 대회",
 "official_url": "https://dadaeporun.kr/",
 "organizer": "부산다대포마라톤 조직위원회·(사)미디어 부산·아이디자인닷컴 (주관 부산광역시 직장인체육회·아이스포츠닷컴·부산경제방송)",
-"reg_close": "2026-12-04",
-"reg_note": "2026.11.17(화) ~ 12.04(금) 선착순 마감 · 집결 08:00 · 하프는 만 18세 이상 · 30인 이상 단체 텐트 제공",
+"reg_close": null,
+"reg_note": "정규 접수 2026.11.17(화) ~ 12.04(금) 선착순 마감 · 공식 공지: 미입금·취소분 추가접수 2026.12.7(월) 15시부터(마감일 미표기, 추가접수 기간 취소·환불 불가, 코스 변경 불가) · 집결 08:00 · 하프는 만 18세 이상 · 30인 이상 단체 텐트 제공",
 "reg_open": "2026-11-17",
 "reg_state": "open",
 "reg_url": null,
@@ -6051,15 +6364,16 @@
 "start_time": null,
 "venue": "부산 다대포해수욕장 일원",
 "verified": {
-"date": "2026-11-23",
+"date": "2026-12-14",
 "fields": [
 "대회일",
 "장소",
 "주최",
 "종목·참가비",
-"접수 기간"
+"접수 기간",
+"접수 상태"
 ],
-"url": "https://dadaeporun.kr/sub02/sub01_01.php"
+"url": "https://dadaeporun.kr/bbs/board.php?bo_table=id_noticeNew2027&wr_id=14"
 }
 },
 "r8a109760": {
@@ -7545,6 +7859,57 @@
 "start_time": null,
 "venue": "여의도공원 문화의마당"
 },
+"ra8d5d022": {
+"_last_seen": "2026-12-14",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-04-18",
+"dist_tags": [],
+"distances": [
+{
+"fee": 90000,
+"km": null,
+"label": "힐링코스"
+},
+{
+"fee": 120000,
+"km": null,
+"label": "챌린지코스"
+},
+{
+"fee": 150000,
+"km": null,
+"label": "마스터코스"
+}
+],
+"end_date": null,
+"fee_max": 150000,
+"fee_min": 90000,
+"id": "ra8d5d022",
+"name": "제4회 무등산 더블하트 국제 트레일런",
+"official_url": "https://www.cuk-sports.com/",
+"organizer": "CUK스포츠·한국백혈병소아암협회·화순체육회",
+"reg_close": "2027-03-30",
+"reg_note": "접수 2026.12.4 ~ 2027.3.30 · 얼리버드 12.4~12.28 · UTMB/ITRA 포인트 인증 · 코스별 거리는 공식 텍스트로 확인하지 못함 · 접수는 myPB",
+"reg_open": "2026-12-04",
+"reg_state": "open",
+"reg_url": null,
+"region": "광주",
+"sources": {},
+"start_time": null,
+"venue": "조선대학교 대운동장(무등산 일대)",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"장소",
+"주최",
+"코스·참가비",
+"접수 기간"
+],
+"url": "https://www.cuk-sports.com/%EB%AC%B4%EB%93%B1%EC%82%B0-%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%B0-%EA%B0%9C%EC%9A%94"
+}
+},
 "ra94faf1c": {
 "_last_seen": "2026-11-08",
 "address": "서울특별시 강남구 역삼로107길 20-30 (대치유수지체육공원)",
@@ -7580,6 +7945,49 @@
 },
 "start_time": null,
 "venue": "대치유수지 체육공원"
+},
+"raa9f2625": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-03-14",
+"dist_tags": [
+"10K"
+],
+"distances": [
+{
+"fee": 70000,
+"km": 10.0,
+"label": "10km"
+}
+],
+"end_date": null,
+"fee_max": 70000,
+"fee_min": 70000,
+"id": "raa9f2625",
+"name": "2027 나눔레이스 in 부산",
+"official_url": "https://k-player.or.kr/busan2027",
+"organizer": "나눔레이스 조직위원회",
+"reg_close": null,
+"reg_note": "공식 대회개요: 접수 기간 추후 공지, 선착순 마감 · 10km 단일 종목(국내외 누구나) · 참가비는 K-PLAYER 대회 선택 화면(k-player.or.kr) 표기",
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "부산",
+"sources": {},
+"start_time": "08:00",
+"venue": "벡스코 제2전시장 앞 도로 출발(예정) → 부산시립미술관 앞 도로 도착",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"출발 시각",
+"장소(예정)",
+"종목·참가비",
+"접수 상태"
+],
+"url": "https://k-player.or.kr/busan2027/about"
+}
 },
 "raadb6373": {
 "_last_seen": "2026-12-14",
@@ -7682,6 +8090,62 @@
 },
 "start_time": null,
 "venue": "올림픽공원 88잔디마당"
+},
+"rae36a3dd": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-03-21",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": 45000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 45000,
+"km": 5.0,
+"label": "5km"
+},
+{
+"fee": 21000,
+"km": 2.5,
+"label": "걷기(2.5km)"
+}
+],
+"end_date": null,
+"fee_max": 45000,
+"fee_min": 21000,
+"id": "rae36a3dd",
+"locality": "아산시",
+"name": "2027 아산희망나눔마라톤대회",
+"official_url": "https://asanhope2027.imweb.me/",
+"organizer": "초록우산 (주관 이봉주 장학회·사랑의열매나눔봉사단·(주)구공스테이·(주)오소컴퍼니)",
+"reg_close": "2027-03-20",
+"reg_note": "공식 참가비안내: 접수 기간 2026.12.4 14:00 ~ 2027.3.20 18:00 · 그러나 홈페이지 참가신청 화면은 '현재 접수 전으로 신청·결제를 진행할 수 없습니다'(12.14 확인) · 참가 규모 5,000명 · 2027.2.26까지 취소 시 전액 환불 · 출발 시간 추후 안내",
+"reg_open": "2026-12-04",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "충남",
+"sources": {},
+"start_time": null,
+"venue": "아산은행나무길(집결·출발 지점 추후 안내)",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"장소",
+"주최",
+"종목·참가비",
+"접수 기간",
+"정원"
+],
+"url": "https://asanhope2027.imweb.me/"
+}
 },
 "rb06fdfbb": {
 "_last_seen": "2026-12-13",
@@ -7899,6 +8363,62 @@
 "start_time": null,
 "venue": "뚝섬한강공원 수변무대"
 },
+"rb4afaefb": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-03-06",
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 50000,
+"km": 21.0975,
+"label": "하프"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 50000,
+"km": 5.0,
+"label": "5km"
+}
+],
+"end_date": null,
+"fee_max": 50000,
+"fee_min": 50000,
+"id": "rb4afaefb",
+"name": "2027 안양천 새봄맞이 마라톤",
+"official_url": "https://new-spring.kr/",
+"organizer": "(사)국민성공시대",
+"reg_close": "2027-02-28",
+"reg_note": "접수 ~2027.2.28(일)까지, 조기 마감될 수 있음(시작일은 공식 페이지에 표기 없음) · 전 종목 50,000원",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "서울",
+"sources": {},
+"start_time": "09:00",
+"venue": "신정교 하부 영롱이 억새구장",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목·참가비",
+"접수 마감"
+],
+"url": "https://new-spring.kr/"
+}
+},
 "rb5a1faf4": {
 "_last_seen": "2026-12-13",
 "category": null,
@@ -8086,17 +8606,24 @@
 "name": "제9회 오션뷰 기장바다마라톤",
 "official_url": "https://www.badarun.co.kr",
 "organizer": "오션뷰기장바다마라톤조직위원회",
-"reg_close": "2027-01-31",
-"reg_note": "2026.11.01 ~ 2027.01.31",
+"reg_close": null,
+"reg_note": "2026-11-04 공식 공지: 9,500명 선착순 모집 완료(정원 마감) · 참가 취소자 발생 시 추가모집 예정 · 접수 시작 2026.11.1 10:00 · 07:30 출발",
 "reg_open": "2026-11-01",
-"reg_state": "open",
+"reg_state": "full",
 "reg_url": null,
 "region": "부산",
-"sources": {
-"kormarathon": "https://www.kormarathon.com/ko/races/9th-ocean-view-gijang-sea-marathon-cae5abe02a6546479380104382cf9d18"
-},
-"start_time": null,
-"venue": "부산 오시리아 일원"
+"sources": {},
+"start_time": "07:30",
+"venue": "부산 오시리아 일원",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"접수 상태",
+"출발 시각",
+"접수 시작"
+],
+"url": "https://www.badarun.co.kr/bbs/board.php?bo_table=notice&wr_id=59"
+}
 },
 "rb9292232": {
 "_last_seen": "2026-12-13",
@@ -9214,6 +9741,73 @@
 "start_time": null,
 "venue": "여의도 공원"
 },
+"rd5839821": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-04-10",
+"dist_tags": [
+"10K",
+"하프",
+"풀"
+],
+"distances": [
+{
+"fee": 55000,
+"km": 42.195,
+"label": "Full"
+},
+{
+"fee": 50000,
+"km": 21.0975,
+"label": "Half"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 50000,
+"km": 10.0,
+"label": "10km(짝꿍런)"
+},
+{
+"fee": 35000,
+"km": 4.0,
+"label": "4km"
+}
+],
+"end_date": null,
+"fee_max": 55000,
+"fee_min": 35000,
+"id": "rd5839821",
+"locality": "금산군",
+"name": "2027 월드런 마라톤 페스타",
+"official_url": "https://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a",
+"organizer": "전국마라톤협회",
+"reg_close": "2027-03-31",
+"reg_note": "공식 접수 페이지(전국마라톤협회 mara1080): 접수 중, 마감 2027.3.31 · 정원 3,500명 · 러닝화+고글 패키지는 전 종목 149,000원 · 접수 시작일·출발 시각은 공식 화면에서 확인하지 못함",
+"reg_open": null,
+"reg_state": "open",
+"reg_url": null,
+"region": "충남",
+"sources": {},
+"start_time": null,
+"venue": "금산 인삼 엑스포 광장",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"장소",
+"종목·참가비",
+"접수 마감",
+"접수 상태",
+"정원"
+],
+"url": "https://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a"
+}
+},
 "rd5fa86ee": {
 "_last_seen": "2026-12-06",
 "category": null,
@@ -9936,6 +10530,82 @@
 "start_time": null,
 "venue": "안양천 신정교하부육상트랙구장"
 },
+"re473f3c4": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-04-25",
+"dist_tags": [],
+"distances": [],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "re473f3c4",
+"locality": "음성군",
+"name": "제21회 반기문마라톤대회",
+"official_url": "https://bankimoonmarathon.kr/",
+"organizer": null,
+"reg_close": null,
+"reg_note": "2026-12-07 공식 공지: 대회일 2027.4.25(일) 확정 · 코스·종목·참가 접수 일정은 추후 공지 · 문의 1566-1936",
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "충북",
+"sources": {},
+"start_time": null,
+"venue": null,
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일"
+],
+"url": "https://bankimoonmarathon.kr/bbs/board.php?bo_table=board01_8044&wr_id=89"
+}
+},
+"re47ffa16": {
+"_last_seen": "2026-12-14",
+"category": null,
+"conflicts": [],
+"date": "2027-04-10",
+"dist_tags": [],
+"distances": [
+{
+"fee": 100000,
+"km": 100.0,
+"label": "100km"
+}
+],
+"end_date": null,
+"fee_max": 100000,
+"fee_min": 100000,
+"id": "re47ffa16",
+"locality": "청주시",
+"name": "제23회 청남대 울트라마라톤대회",
+"official_url": "https://cndu.kr/",
+"organizer": "청남대 울트라마라톤 조직위원회",
+"reg_close": "2027-02-28",
+"reg_note": "접수 2027.1.1 00:00 ~ 2.28 12:59, 입금순 선착순 900명 마감 · 신청 후 5일 내 미입금 시 자동 취소 · 3.1부터 환불 불가 · 15:00 출발 ~ 다음날 07:00(제한 16시간)",
+"reg_open": "2027-01-01",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "충북",
+"sources": {},
+"start_time": "15:00",
+"venue": "청남대(충북 청주시 상당구 문의면 청남대길 646)",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목·참가비",
+"접수 기간",
+"정원"
+],
+"url": "https://cndu.kr/page/cndu/guideline.php"
+}
+},
 "re614f3d3": {
 "_last_seen": "2026-12-14",
 "category": null,
@@ -10105,21 +10775,22 @@
 "name": "2027 인천 K-마라톤대회",
 "official_url": "https://k-player.or.kr/incheon2027",
 "organizer": null,
-"reg_close": "2026-11-12",
-"reg_note": "2026.10.22 ~ 2026.11.12",
+"reg_close": null,
+"reg_note": "정규 접수 2026.10.22 ~ 11.12 마감 · 2026-11-13 공식 공지: 참가취소·미입금분 추가 접수 11.14(토) 13시부터 선착순(마감일 미표기) · 추가 접수자는 환불 불가, 개인/단체·종목 변경 불가 · 공식 홈 '추가 접수 진행중'(12.14 확인)",
 "reg_open": "2026-10-22",
-"reg_state": "closed",
+"reg_state": "open",
 "reg_url": null,
 "region": "인천",
 "sources": {},
 "start_time": "08:00",
 "venue": "인천아시아드주경기장 (예정)",
 "verified": {
-"date": "2026-10-31",
+"date": "2026-12-14",
 "fields": [
 "대회일",
 "출발 시각",
-"종목"
+"종목",
+"접수 상태"
 ],
 "url": "https://k-player.or.kr/incheon2027"
 }
@@ -10335,28 +11006,24 @@
 ],
 "distances": [
 {
-"fee": 20000,
-"km": 5.0,
-"label": "5km",
-"note": "5km"
-},
-{
-"fee": 40000,
-"km": 10.0,
-"label": "10km",
-"note": "10km"
+"fee": 45000,
+"km": 42.195,
+"label": "풀"
 },
 {
 "fee": 40000,
 "km": 21.0975,
-"label": "Half",
-"note": "하프코스"
+"label": "하프"
 },
 {
-"fee": 45000,
-"km": 42.195,
-"label": "Full",
-"note": "풀코스"
+"fee": 40000,
+"km": 10.0,
+"label": "10km"
+},
+{
+"fee": 20000,
+"km": 5.0,
+"label": "5km"
 }
 ],
 "end_date": null,
@@ -10367,22 +11034,25 @@
 "official_url": "https://www.ulsanmaeilmara.com/",
 "organizer": "울산매일신문사 (주최·주관)",
 "reg_close": "2027-02-21",
-"reg_note": "2026-12-03 공식 공지: 2027.1.1(금) 접수 시작 예정(별도 접수 홈페이지 예정) · 환불 기간 2027.2.1~2.10 · 종목·참가비는 아직 공지 전 · 세부 안내는 울산매일 인스타그램 @ulsanmaeil",
+"reg_note": "공식 대회요강: 접수 2027.1.1 ~ 2.21 (1.1 09시 접수 시작 예정, 별도 접수 홈페이지) · 환불 2.1~2.10 · 08:00 개막식, 풀 08:20·하프 08:30·10km 08:40·5km 08:50 출발 · 주최·주관 울산매일신문사",
 "reg_open": "2027-01-01",
 "reg_state": "upcoming",
 "reg_url": null,
 "region": "울산",
 "sources": {},
-"start_time": null,
+"start_time": "08:00",
 "venue": "태화강국가정원 야외공연장",
 "verified": {
-"date": "2026-12-07",
+"date": "2026-12-14",
 "fields": [
 "대회일(예정)",
 "장소",
-"접수 시작(예정)"
+"접수 시작(예정)",
+"종목·참가비",
+"출발 시각",
+"접수 기간"
 ],
-"url": "https://www.ulsanmaeilmara.com/bbs/board.php?bo_table=notice&wr_id=114"
+"url": "https://www.ulsanmaeilmara.com/html/01_introduce/summary.php"
 }
 },
 "rf1e85a68": {
@@ -10936,6 +11606,42 @@
 },
 "start_time": null,
 "venue": "경주 보문 보덕동 행정복지센터 옆 헬기장"
+},
+"rfff091fd": {
+"_last_seen": "2026-12-14",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-05-22",
+"dist_tags": [],
+"distances": [],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "rfff091fd",
+"locality": "거제시",
+"name": "제14회 파노라마 거제100K 트레일러닝대회",
+"official_url": "https://www.geoje100k.kr/",
+"organizer": "블루트레일 (파트너 스피드에이전시)",
+"reg_close": null,
+"reg_note": "P100·P64·P37·P27·P15·P5 6개 종목 · P100·P64는 ITRA/UTMB Index 참가 자격(2027.4.30까지 증빙) · 전액 환불 2027.3.20까지, 4.1 이후 환불 불가 · 참가비·접수 기간은 공식 페이지 텍스트로 확인하지 못함",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "경남",
+"sources": {},
+"start_time": null,
+"venue": "거제시 동부면 거제 파노라마케이블카 일원",
+"verified": {
+"date": "2026-12-14",
+"fields": [
+"대회일",
+"장소",
+"주최",
+"종목",
+"환불 규정"
+],
+"url": "https://www.geoje100k.kr/"
+}
 },
 "rfffaa9a5": {
 "_last_seen": "2026-12-14",

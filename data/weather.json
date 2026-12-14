@@ -7,10 +7,10 @@
   "o-taipei": {
    "cat": "rain",
    "date": "2026-12-20",
-   "fetched": "2026-12-14T05:32:20+09:00",
+   "fetched": "2026-12-14T09:06:38+09:00",
    "geo": "city",
    "label": "이슬비",
-   "pop": 96,
+   "pop": 100,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "06:30",
@@ -141,6 +141,11 @@
    "geo": "venue",
    "show_from": "2026-12-31"
   },
+  "r0ca9f407": {
+   "date": "2027-04-10",
+   "geo": "venue",
+   "show_from": "2027-03-31"
+  },
   "r123dd537": {
    "date": "2027-02-21",
    "geo": "venue",
@@ -171,6 +176,11 @@
    "geo": "venue",
    "show_from": "2027-02-17"
   },
+  "r2dbb4388": {
+   "date": "2027-05-22",
+   "geo": "city",
+   "show_from": "2027-05-12"
+  },
   "r31e746d8": {
    "date": "2027-03-20",
    "geo": "venue",
@@ -191,10 +201,20 @@
    "geo": "venue",
    "show_from": "2027-02-10"
   },
+  "r44e9fb51": {
+   "date": "2027-04-25",
+   "geo": "city",
+   "show_from": "2027-04-15"
+  },
   "r4607c04a": {
    "date": "2027-03-21",
    "geo": "city",
    "show_from": "2027-03-11"
+  },
+  "r491a9ae2": {
+   "date": "2027-04-11",
+   "geo": "venue",
+   "show_from": "2027-04-01"
   },
   "r4993d29a": {
    "date": "2027-01-01",
@@ -266,6 +286,11 @@
    "geo": "venue",
    "show_from": "2027-03-04"
   },
+  "r7bf2d16e": {
+   "date": "2027-01-02",
+   "geo": "venue",
+   "show_from": "2026-12-23"
+  },
   "r7ecfd143": {
    "date": "2027-02-28",
    "geo": "venue",
@@ -291,6 +316,16 @@
    "geo": "venue",
    "show_from": "2027-01-12"
   },
+  "ra8d5d022": {
+   "date": "2027-04-18",
+   "geo": "city",
+   "show_from": "2027-04-08"
+  },
+  "raa9f2625": {
+   "date": "2027-03-14",
+   "geo": "venue",
+   "show_from": "2027-03-04"
+  },
   "raadb6373": {
    "date": "2027-02-28",
    "geo": "city",
@@ -300,6 +335,11 @@
    "date": "2027-05-23",
    "geo": "city",
    "show_from": "2027-05-13"
+  },
+  "rb4afaefb": {
+   "date": "2027-03-06",
+   "geo": "venue",
+   "show_from": "2027-02-24"
   },
   "rb7d9439c": {
    "date": "2027-02-21",
@@ -316,6 +356,11 @@
    "geo": "venue",
    "show_from": "2027-02-10"
   },
+  "rd5839821": {
+   "date": "2027-04-10",
+   "geo": "venue",
+   "show_from": "2027-03-31"
+  },
   "rd6665e53": {
    "date": "2027-02-14",
    "geo": "venue",
@@ -330,6 +375,11 @@
    "date": "2027-04-03",
    "geo": "city",
    "show_from": "2027-03-24"
+  },
+  "re47ffa16": {
+   "date": "2027-04-10",
+   "geo": "venue",
+   "show_from": "2027-03-31"
   },
   "re995dc74": {
    "date": "2027-03-28",
@@ -355,6 +405,11 @@
    "date": "2027-05-22",
    "geo": "city",
    "show_from": "2027-05-12"
+  },
+  "rfff091fd": {
+   "date": "2027-05-22",
+   "geo": "venue",
+   "show_from": "2027-05-12"
   }
  },
  "routes": {
@@ -365,8 +420,8 @@
  "stats": {
   "failed_requests": 0,
   "forecast": 1,
-  "no_coords": 28,
-  "pending": 67
+  "no_coords": 31,
+  "pending": 78
  },
- "updated": "2026-12-14T05:32:20+09:00"
+ "updated": "2026-12-14T09:06:38+09:00"
 }

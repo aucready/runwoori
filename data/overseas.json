@@ -384,7 +384,6 @@
   },
   {
    "id": "o-newyork",
-   "status_hint": "soon",
    "slug": "new-york",
    "name": "TCS 뉴욕 시티 마라톤 2027",
    "name_en": "TCS New York City Marathon 2027",
@@ -402,18 +401,42 @@
    "entry": [
     {
      "type": "추첨",
-     "text": "보장 엔트리가 없는 사람을 위한 비보장 추첨이 있어요. 2027년 신청 기간은 아직 공지되지 않았어요."
+     "text": "보장 엔트리가 없는 러너는 비보장 일반 추첨에 신청할 수 있어요. 신청 기간은 2027년 2월 3일~24일이고, 추첨은 2027년 3월 3일에 해요. NYRR 회원은 일반 추첨에 신청하면 회원 전용 2차 추첨에도 자동으로 들어가요."
     },
     {
      "type": "기록 기준",
-     "text": "2026년 1월 1일~12월 31일 사이의 순 기록(칩 타임)이 기준 안이면 보장 엔트리를 신청할 수 있어요. NYRR 대회 기록은 보장, 그 밖의 공인 풀코스 기록은 제한된 인원 안에서 심사해요."
+     "text": "2026년 1월 1일~12월 31일 사이의 순 기록(칩 타임)이 기준 안이면 보장 엔트리를 신청할 수 있어요. NYRR 대회 기록으로 자격을 얻은 러너의 보장 엔트리 신청 기간은 2027년 2월 3일~24일이고, NYRR 밖의 공인 풀코스 기록은 제한된 인원 안에서 심사하며 신청 기간은 2027년 2월 3일~10일이에요."
+    },
+    {
+     "type": "보장 엔트리",
+     "text": "9+1 프로그램, 2026 버추얼 뉴욕 시티 마라톤 보장 엔트리, 15회 이상 완주 등으로 보장 엔트리를 받은 러너는 2027년 2월 3일~24일에 신청해요."
     },
     {
      "type": "자선",
      "text": "공식 채리티 파트너는 2027년 봄에 발표될 예정이에요."
     }
    ],
-   "periods": [],
+   "periods": [
+    {
+     "label": "비보장 일반 추첨 신청",
+     "start": "2027-02-03",
+     "end": "2027-02-24",
+     "note": "추첨은 2027.03.03",
+     "primary": true
+    },
+    {
+     "label": "보장 엔트리 신청",
+     "start": "2027-02-03",
+     "end": "2027-02-24",
+     "note": "9+1, NYRR 대회 기록 기준, 15회 이상 완주 등"
+    },
+    {
+     "label": "NYRR 밖 기록 기준 신청",
+     "start": "2027-02-03",
+     "end": "2027-02-10",
+     "note": "기준 기록을 내도 참가가 보장되지는 않아요"
+    }
+   ],
    "fee": "",
    "capacity": "",
    "limit": "",
@@ -423,20 +446,22 @@
    "official_url": "https://www.nyrr.org/tcsnycmarathon",
    "entry_url": "https://www.nyrr.org/tcsnycmarathon/runners/entry/2027",
    "sources": [
-    "https://www.nyrr.org/tcsnycmarathon/runners/entry/2027",
+    "https://www.nyrr.org/tcsnycmarathon/run-in-2027",
     "https://www.nyrr.org/tcsnycmarathon/runners/marathon-time-qualifiers"
    ],
    "checked": [
     "엔트리 방식",
+    "추첨 신청 기간",
+    "추첨일",
+    "보장 엔트리 신청 기간",
     "기록 기준 인정 기간"
    ],
    "unknown": [
-    "추첨 신청 기간",
     "참가비",
     "코스·출발 시각"
    ],
-   "caution": "NYRR 사이트는 접속 대기열이 걸려 있어 페이지 전체를 직접 열지 못했고, 공식 페이지 발췌 내용을 기준으로 정리했어요. 대회일(2027.11.07)은 기록 기준 안내 페이지의 연령 계산 기준일과 같아요.",
-   "verified": "2026-10-31"
+   "caution": "NYRR 사이트(www.nyrr.org)는 접속 대기열이 걸려 있어, 같은 공식 내용을 담은 prod.nyrr.org의 'Run in 2027' 페이지로 확인했어요. NYRR은 모든 날짜가 바뀔 수 있다고 안내해요. 대회일(2027.11.07)은 기록 기준 안내 페이지의 연령 계산 기준일과 같아요.",
+   "verified": "2026-12-18"
   },
   {
    "id": "o-osaka",
@@ -713,7 +738,6 @@
   },
   {
    "id": "o-goldcoast",
-   "status_hint": "soon",
    "slug": "gold-coast",
    "name": "ASICS 골드코스트 마라톤 2027",
    "name_en": "ASICS Gold Coast Marathon 2027",
@@ -725,40 +749,73 @@
    "distances": [
     {
      "label": "마라톤 42.195km",
-     "note": "최소 참가 연령 18세"
+     "note": "최소 참가 연령 18세 · 추첨"
+    },
+    {
+     "label": "하프 마라톤 21.0975km",
+     "note": "추첨"
+    },
+    {
+     "label": "골드코스트 더블 63.3km",
+     "note": "하프와 마라톤을 대회 주말 이틀에 걸쳐 달려요 · 추첨"
+    },
+    {
+     "label": "10km·5km·주니어 대시·휠체어",
+     "note": "추첨 없이 2027년 2월 2일 접수 시작"
     }
    ],
    "entry": [
     {
+     "type": "추첨",
+     "text": "2027년 마라톤, 하프 마라톤, 더블(63.3km) 참가권은 추첨으로 배정해요. 추첨 신청은 2026년 12월 8일 08:00부터 2027년 1월 8일 23:59까지(호주 동부 시간) 받고, 기간 안에 언제 신청해도 당첨 확률은 같아요. 결과는 2027년 1월 19~28일에 이메일로 알려 주고, 당첨자는 결과 메일의 링크로 72시간 안에 등록과 결제를 마쳐야 해요."
+    },
+    {
      "type": "일반 접수",
-     "text": "2027년 엔트리는 2026년 12월 초에 열릴 예정이고, 정확한 날짜는 공식 사이트에서 공지한다고 해요."
+     "text": "10km, 5km, 주니어 대시, 휠체어 종목은 추첨 없이 2027년 2월 2일에 접수를 시작해요."
     }
    ],
-   "periods": [],
-   "fee": "",
+   "periods": [
+    {
+     "label": "추첨 신청(마라톤·하프·더블 63.3km)",
+     "start": "2026-12-08",
+     "end": "2027-01-08",
+     "note": "호주 동부 시간 12/8 08:00 ~ 1/8 23:59 · 결과는 2027.01.19~28 이메일 발표 · 당첨자는 72시간 안에 등록·결제",
+     "primary": true
+    },
+    {
+     "label": "10km·5km·주니어 대시·휠체어 접수",
+     "start": "2027-02-02",
+     "end": "",
+     "note": "2027.02.02 접수 시작 · 휠체어, 10km, 5km는 호주 동부 시간 12:00 오픈"
+    }
+   ],
+   "fee": "마라톤 275호주달러 · 하프 마라톤 200호주달러",
    "capacity": "",
    "limit": "",
    "age": "만 18세 이상",
    "course": "",
    "highlights": "공식 사이트는 평탄하고 빠른 해안 코스이고 참가자의 60%가 매년 개인 최고 기록을 세운다고 소개해요. 보스턴 마라톤 기록 기준을 노리는 러너에게 적합하다고도 적혀 있어요.",
    "official_url": "https://goldcoastmarathon.com.au/",
-   "entry_url": "https://goldcoastmarathon.com.au/races/marathon/",
+   "entry_url": "https://goldcoastmarathon.com.au/enter/ballot/",
    "sources": [
+    "https://goldcoastmarathon.com.au/enter/ballot/",
+    "https://goldcoastmarathon.com.au/enter/",
     "https://goldcoastmarathon.com.au/races/marathon/"
    ],
    "checked": [
     "대회일",
-    "엔트리 시작 시기",
+    "추첨 신청 기간",
+    "추첨 결과 발표·등록 기한",
+    "다른 종목 접수 시작일",
+    "참가비",
     "최소 참가 연령"
    ],
    "unknown": [
-    "접수 정확한 날짜",
-    "참가비",
     "정원",
     "출발 시각",
-    "하프·10km 등 다른 종목"
+    "제한 시간"
    ],
-   "verified": "2026-10-31"
+   "verified": "2026-12-18"
   },
   {
    "id": "o-honolulu",

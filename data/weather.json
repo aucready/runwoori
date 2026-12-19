@@ -7,17 +7,17 @@
   "o-taipei": {
    "cat": "rain",
    "date": "2026-12-20",
-   "fetched": "2026-12-19T05:34:14+09:00",
+   "fetched": "2026-12-20T05:29:27+09:00",
    "geo": "city",
    "label": "소나기",
    "pop": 100,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "06:30",
-   "tmax": 18.5,
-   "tmin": 13.1,
-   "tstart": 15.1,
-   "wind": 3.56
+   "tmax": 16.7,
+   "tmin": 12.8,
+   "tstart": 14.4,
+   "wind": 3.54
   }
  },
  "pending": {
@@ -415,8 +415,8 @@
  "stats": {
   "failed_requests": 0,
   "forecast": 1,
-  "no_coords": 32,
+  "no_coords": 30,
   "pending": 77
  },
- "updated": "2026-12-19T05:34:14+09:00"
+ "updated": "2026-12-20T05:29:27+09:00"
 }

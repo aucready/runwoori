@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-21",
+"generated": "2026-12-22",
 "pages": [
 {
 "path": "deadline.html",
@@ -8,9 +8,9 @@
 "count": 2,
 "changefreq": "daily",
 "priority": "0.9",
-"lastmod": "2026-12-21",
-"hash": "f3dbd2c59cca5436",
-"chars": 2306
+"lastmod": "2026-12-22",
+"hash": "1fca787809ee95cd",
+"chars": 2366
 },
 {
 "path": "month/2026-10.html",
@@ -19,7 +19,7 @@
 "count": 10,
 "changefreq": "yearly",
 "priority": "0.4",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "9947a5c9dea4c593",
 "chars": 1771
 },
@@ -30,7 +30,7 @@
 "count": 116,
 "changefreq": "yearly",
 "priority": "0.4",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "aeb4209aa00ef799",
 "chars": 8533
 },
@@ -41,9 +41,9 @@
 "count": 32,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "1cec01ebd029d964",
-"chars": 3493
+"chars": 3500
 },
 {
 "path": "month/2027-01.html",
@@ -52,9 +52,9 @@
 "count": 15,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "04b38fc79be8b1b3",
-"chars": 2571
+"chars": 2581
 },
 {
 "path": "month/2027-02.html",
@@ -63,8 +63,8 @@
 "count": 17,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
-"hash": "7bf78f927bc41fb9",
+"lastmod": "2026-12-22",
+"hash": "de47d2edde5a60fe",
 "chars": 2814
 },
 {
@@ -74,9 +74,9 @@
 "count": 24,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "47180f7c6ae9b5bb",
-"chars": 3134
+"chars": 3133
 },
 {
 "path": "month/2027-04.html",
@@ -85,9 +85,9 @@
 "count": 21,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "2b3e0965961bf3fd",
-"chars": 3705
+"chars": 3703
 },
 {
 "path": "region/seoul.html",
@@ -96,9 +96,9 @@
 "count": 23,
 "changefreq": "daily",
 "priority": "0.7",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "534ef4e7609e1085",
-"chars": 3283
+"chars": 3289
 },
 {
 "path": "region/gyeonggi.html",
@@ -107,9 +107,9 @@
 "count": 7,
 "changefreq": "daily",
 "priority": "0.7",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "70e60f8ea879dea6",
-"chars": 2155
+"chars": 2154
 },
 {
 "path": "region/jeonbuk.html",
@@ -118,7 +118,7 @@
 "count": 7,
 "changefreq": "daily",
 "priority": "0.7",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "60a49d1b26a678d0",
 "chars": 2365
 },
@@ -129,8 +129,8 @@
 "count": 6,
 "changefreq": "daily",
 "priority": "0.7",
-"lastmod": "2026-12-21",
-"hash": "d3375008c51cba48",
+"lastmod": "2026-12-22",
+"hash": "7dcce72f67aa921d",
 "chars": 2194
 },
 {
@@ -140,9 +140,9 @@
 "count": 6,
 "changefreq": "daily",
 "priority": "0.7",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "8c73e60ed98a6527",
-"chars": 2202
+"chars": 2200
 },
 {
 "path": "region/gyeongnam.html",
@@ -151,7 +151,7 @@
 "count": 5,
 "changefreq": "daily",
 "priority": "0.7",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "209416843b0b21e8",
 "chars": 2003
 },
@@ -162,9 +162,9 @@
 "count": 5,
 "changefreq": "daily",
 "priority": "0.7",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "6e56ed2a271fc7b3",
-"chars": 2130
+"chars": 2129
 },
 {
 "path": "region/gangwon.html",
@@ -173,7 +173,7 @@
 "count": 5,
 "changefreq": "daily",
 "priority": "0.7",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "2a7cd9f1ad6d7fbd",
 "chars": 1882
 },
@@ -184,7 +184,7 @@
 "count": 5,
 "changefreq": "daily",
 "priority": "0.7",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "f138b81d0ac872a9",
 "chars": 2049
 },
@@ -195,7 +195,7 @@
 "count": 4,
 "changefreq": "daily",
 "priority": "0.7",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "511983d4806a5f23",
 "chars": 1739
 },
@@ -206,7 +206,7 @@
 "count": 158,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "b40d90f93e7143ec",
 "chars": 5796
 },
@@ -217,9 +217,9 @@
 "count": 85,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
-"hash": "8a950cbf8892dcf6",
-"chars": 3707
+"lastmod": "2026-12-22",
+"hash": "818c03b6ed989506",
+"chars": 3708
 },
 {
 "path": "distance/half.html",
@@ -228,9 +228,9 @@
 "count": 42,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
-"hash": "d13a1d657c592988",
-"chars": 4411
+"lastmod": "2026-12-22",
+"hash": "c946e0e8b319972f",
+"chars": 4409
 },
 {
 "path": "distance/10k.html",
@@ -239,9 +239,9 @@
 "count": 64,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
-"hash": "12c89d41d1ff536e",
-"chars": 5644
+"lastmod": "2026-12-22",
+"hash": "b5c2882861d6be9e",
+"chars": 5642
 },
 {
 "path": "distance/5k.html",
@@ -250,8 +250,8 @@
 "count": 55,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
-"hash": "ab2db9f159f7515f",
+"lastmod": "2026-12-22",
+"hash": "3b759d971a816beb",
 "chars": 5155
 },
 {
@@ -261,9 +261,9 @@
 "count": 15,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "f4b6f85c6427cd77",
-"chars": 2268
+"chars": 2266
 },
 {
 "path": "open.html",
@@ -272,9 +272,9 @@
 "count": 41,
 "changefreq": "daily",
 "priority": "0.9",
-"lastmod": "2026-12-21",
-"hash": "1720a8115008e8e4",
-"chars": 5209
+"lastmod": "2026-12-22",
+"hash": "a9500473256aed6f",
+"chars": 5204
 },
 {
 "path": "registration/half.html",
@@ -283,9 +283,9 @@
 "count": 24,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
-"hash": "928c6bf6f27cd59f",
-"chars": 3935
+"lastmod": "2026-12-22",
+"hash": "f6b5f99c6daacf3a",
+"chars": 3933
 },
 {
 "path": "registration/10k.html",
@@ -294,9 +294,9 @@
 "count": 33,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
-"hash": "ea0fd078019f1b62",
-"chars": 4817
+"lastmod": "2026-12-22",
+"hash": "3f727db1742e65f4",
+"chars": 4815
 },
 {
 "path": "registration/5k.html",
@@ -305,8 +305,8 @@
 "count": 30,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
-"hash": "0176174fc1dff880",
+"lastmod": "2026-12-22",
+"hash": "8d79ee379601319e",
 "chars": 4631
 },
 {
@@ -316,9 +316,9 @@
 "count": 86,
 "changefreq": "daily",
 "priority": "0.8",
-"lastmod": "2026-12-21",
-"hash": "9464db3156931082165",
-"chars": 3258
+"lastmod": "2026-12-22",
+"hash": "857ce0e3727f35ab165",
+"chars": 3259
 },
 {
 "path": "marathon-diary.html",
@@ -327,9 +327,9 @@
 "count": 41,
 "changefreq": "weekly",
 "priority": "0.7",
-"lastmod": "2026-12-21",
+"lastmod": "2026-12-22",
 "hash": "diary412",
-"chars": 1950
+"chars": 1948
 }
 ]
 }

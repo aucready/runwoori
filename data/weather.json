@@ -3,7 +3,38 @@
   "domestic": 10,
   "overseas": 14
  },
- "items": {},
+ "items": {
+  "r4993d29a": {
+   "cat": "cloud",
+   "date": "2027-01-01",
+   "fetched": "2026-12-22T05:28:04+09:00",
+   "geo": "city",
+   "label": "흐림",
+   "pop": 6,
+   "provider": "open-meteo",
+   "source": "Open-Meteo",
+   "start_time": "09:00",
+   "tmax": 0.2,
+   "tmin": -7.0,
+   "tstart": -5.8,
+   "wind": 1.1
+  },
+  "r5d0604a7": {
+   "cat": "cloud",
+   "date": "2027-01-01",
+   "fetched": "2026-12-22T05:28:04+09:00",
+   "geo": "venue",
+   "label": "흐림",
+   "pop": 10,
+   "provider": "open-meteo",
+   "source": "Open-Meteo",
+   "start_time": "11:11",
+   "tmax": 3.8,
+   "tmin": -3.4,
+   "tstart": 0.0,
+   "wind": 1.83
+  }
+ },
  "pending": {
   "o-aomori": {
    "date": "2027-04-18",
@@ -205,11 +236,6 @@
    "geo": "venue",
    "show_from": "2027-04-01"
   },
-  "r4993d29a": {
-   "date": "2027-01-01",
-   "geo": "city",
-   "show_from": "2026-12-22"
-  },
   "r58ae6b29": {
    "date": "2027-02-20",
    "geo": "venue",
@@ -219,11 +245,6 @@
    "date": "2027-02-28",
    "geo": "city",
    "show_from": "2027-02-18"
-  },
-  "r5d0604a7": {
-   "date": "2027-01-01",
-   "geo": "venue",
-   "show_from": "2026-12-22"
   },
   "r5e7cc4b8": {
    "date": "2027-05-16",
@@ -403,9 +424,9 @@
  "schema": 1,
  "stats": {
   "failed_requests": 0,
-  "forecast": 0,
+  "forecast": 2,
   "no_coords": 37,
-  "pending": 78
+  "pending": 76
  },
- "updated": "2026-12-21T09:58:49+09:00"
+ "updated": "2026-12-22T05:28:04+09:00"
 }

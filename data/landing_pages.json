@@ -5,12 +5,12 @@
 "path": "deadline.html",
 "url": "https://runwoori.com/deadline.html",
 "indexable": true,
-"count": 1,
+"count": 2,
 "changefreq": "daily",
 "priority": "0.9",
 "lastmod": "2026-12-21",
-"hash": "a76bfa2015c8832a",
-"chars": 2305
+"hash": "f3dbd2c59cca5436",
+"chars": 2306
 },
 {
 "path": "month/2026-10.html",
@@ -54,7 +54,7 @@
 "priority": "0.8",
 "lastmod": "2026-12-21",
 "hash": "04b38fc79be8b1b3",
-"chars": 2565
+"chars": 2571
 },
 {
 "path": "month/2027-02.html",
@@ -64,8 +64,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-21",
-"hash": "de47d2edde5a60fe",
-"chars": 2817
+"hash": "7bf78f927bc41fb9",
+"chars": 2814
 },
 {
 "path": "month/2027-03.html",
@@ -76,7 +76,7 @@
 "priority": "0.8",
 "lastmod": "2026-12-21",
 "hash": "47180f7c6ae9b5bb",
-"chars": 3133
+"chars": 3134
 },
 {
 "path": "month/2027-04.html",
@@ -130,8 +130,8 @@
 "changefreq": "daily",
 "priority": "0.7",
 "lastmod": "2026-12-21",
-"hash": "7dcce72f67aa921d",
-"chars": 2196
+"hash": "d3375008c51cba48",
+"chars": 2194
 },
 {
 "path": "region/chungbuk.html",
@@ -164,7 +164,7 @@
 "priority": "0.7",
 "lastmod": "2026-12-21",
 "hash": "6e56ed2a271fc7b3",
-"chars": 2100
+"chars": 2130
 },
 {
 "path": "region/gangwon.html",
@@ -218,8 +218,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-21",
-"hash": "818c03b6ed989506",
-"chars": 3708
+"hash": "8a950cbf8892dcf6",
+"chars": 3707
 },
 {
 "path": "distance/half.html",
@@ -229,8 +229,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-21",
-"hash": "c946e0e8b319972f",
-"chars": 4417
+"hash": "d13a1d657c592988",
+"chars": 4411
 },
 {
 "path": "distance/10k.html",
@@ -240,7 +240,7 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-21",
-"hash": "b5c2882861d6be9e",
+"hash": "12c89d41d1ff536e",
 "chars": 5644
 },
 {
@@ -251,7 +251,7 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-21",
-"hash": "3b759d971a816beb",
+"hash": "ab2db9f159f7515f",
 "chars": 5155
 },
 {
@@ -273,8 +273,8 @@
 "changefreq": "daily",
 "priority": "0.9",
 "lastmod": "2026-12-21",
-"hash": "f3f7d65a6f439763",
-"chars": 5208
+"hash": "1720a8115008e8e4",
+"chars": 5209
 },
 {
 "path": "registration/half.html",
@@ -284,8 +284,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-21",
-"hash": "1479157fd568c425",
-"chars": 3944
+"hash": "928c6bf6f27cd59f",
+"chars": 3935
 },
 {
 "path": "registration/10k.html",
@@ -295,8 +295,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-21",
-"hash": "08961e313204c73d",
-"chars": 4811
+"hash": "ea0fd078019f1b62",
+"chars": 4817
 },
 {
 "path": "registration/5k.html",
@@ -306,8 +306,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-21",
-"hash": "3023ca7c98d44bc6",
-"chars": 4625
+"hash": "0176174fc1dff880",
+"chars": 4631
 },
 {
 "path": "marathon-fee.html",
@@ -317,8 +317,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2026-12-21",
-"hash": "857ce0e3727f35ab165",
-"chars": 3259
+"hash": "9464db3156931082165",
+"chars": 3258
 },
 {
 "path": "marathon-diary.html",
@@ -328,8 +328,8 @@
 "changefreq": "weekly",
 "priority": "0.7",
 "lastmod": "2026-12-21",
-"hash": "diary411",
-"chars": 1956
+"hash": "diary412",
+"chars": 1950
 }
 ]
 }

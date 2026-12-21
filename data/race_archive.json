@@ -11,12 +11,12 @@
 "distances": [
 {
 "fee": 45000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 45000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 }
 ],
@@ -66,12 +66,12 @@
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -214,7 +214,7 @@
 },
 {
 "fee": 45000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 }
 ],
@@ -427,12 +427,12 @@
 "distances": [
 {
 "fee": null,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": null,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -558,12 +558,12 @@
 "distances": [
 {
 "fee": 120000,
-"km": 40.0,
+"km": 40,
 "label": "40km 트레일"
 },
 {
 "fee": 90000,
-"km": 20.0,
+"km": 20,
 "label": "20km 트레일"
 }
 ],
@@ -996,12 +996,12 @@
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -1333,25 +1333,25 @@
 "distances": [
 {
 "fee": null,
-"km": 5.0,
+"km": 5,
 "label": "5km",
 "note": "러닝 · 12/12(토) 10:00 출발 · 접수 마감"
 },
 {
 "fee": null,
-"km": 10.0,
+"km": 10,
 "label": "10km",
 "note": "러닝 · 12/12(토)·12/13(일) 양일 10:00 출발 · 접수 중"
 },
 {
 "fee": null,
-"km": 15.0,
+"km": 15,
 "label": "15km",
 "note": "트레일런 · 12/12(토) 10:00 출발 · 접수 마감"
 },
 {
 "fee": null,
-"km": 28.0,
+"km": 28,
 "label": "28km",
 "note": "트레일런 · 12/13(일) 08:00 출발 · 접수 마감"
 }
@@ -1450,17 +1450,17 @@
 "distances": [
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 55000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 55000,
-"km": 10.0,
+"km": 10,
 "label": "10km 짝꿍런",
 "note": "남녀 2인 1조 · 단체 신청"
 }
@@ -1509,12 +1509,12 @@
 "distances": [
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -1662,22 +1662,22 @@
 "distances": [
 {
 "fee": 40000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 30000,
-"km": 5.0,
+"km": 5,
 "label": "5km(마니아)"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km·커플"
 },
 {
 "fee": 40000,
-"km": 10.0,
+"km": 10,
 "label": "10km·커플(마니아)"
 },
 {
@@ -1921,12 +1921,12 @@
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -1971,7 +1971,7 @@
 "distances": [
 {
 "fee": 70000,
-"km": 10.0,
+"km": 10,
 "label": "10km (국민통합런)"
 },
 {
@@ -2157,12 +2157,12 @@
 },
 {
 "fee": 40000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 40000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -2428,17 +2428,17 @@
 "distances": [
 {
 "fee": 35000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 25000,
-"km": 5.0,
+"km": 5,
 "label": "5km(이천시민)"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -2530,12 +2530,12 @@
 "distances": [
 {
 "fee": 45000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -2634,12 +2634,12 @@
 "distances": [
 {
 "fee": 35000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -2780,12 +2780,12 @@
 "distances": [
 {
 "fee": 20000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 20000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -2830,12 +2830,12 @@
 "distances": [
 {
 "fee": null,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": null,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 }
 ],
@@ -3061,12 +3061,12 @@
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -3113,13 +3113,13 @@
 "distances": [
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km",
 "note": "제한시간 1시간"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km",
 "note": "제한시간 2시간"
 },
@@ -3141,14 +3141,14 @@
 "reg_close": "2026-12-14",
 "reg_note": "2026.10.28 ~ 2026.12.14(월) 낮 12시까지 · 종목별 선착순 조기 마감될 수 있음",
 "reg_open": "2026-10-28",
-"reg_state": "open",
+"reg_state": "closed",
 "reg_url": null,
 "region": "서울",
 "sources": {},
 "start_time": "09:00",
 "venue": "신정교하부육상트랙구장",
 "verified": {
-"date": "2026-12-07",
+"date": "2026-12-21",
 "fields": [
 "출발 시각",
 "장소 주소",
@@ -3398,6 +3398,70 @@
 "start_time": null,
 "venue": "문경시민운동장"
 },
+"r4e8a9c12": {
+"_last_seen": "2026-12-21",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-04-24",
+"dist_tags": [],
+"distances": [
+{
+"fee": 190000,
+"km": 52.4,
+"label": "DDC50 (52.4km)",
+"note": "제한 13시간 · 상승고도 3,300m+"
+},
+{
+"fee": 130000,
+"km": 23.5,
+"label": "DDC20 (23.5km)",
+"note": "제한 7시간 · 상승고도 1,230m+"
+},
+{
+"fee": 91000,
+"km": 23.5,
+"label": "DDC20 U23 (23.5km)",
+"note": "2004.1.1 이후 출생자 · 제한 7시간"
+},
+{
+"fee": 90000,
+"km": 11.6,
+"label": "DDC10 (11.6km)",
+"note": "제한 4시간 · 상승고도 630m+"
+}
+],
+"end_date": null,
+"fee_max": 190000,
+"fee_min": 90000,
+"id": "r4e8a9c12",
+"locality": "동두천시",
+"name": "2027 KOREA 50K DDC(동두천)",
+"official_url": "https://korea50k.com/ddcnotice",
+"organizer": "JSCENO",
+"reg_close": "2026-12-20",
+"reg_note": "추첨제(총 3,000명: DDC50 1,300 · DDC20 1,100 · DDC20 U23 100 · DDC10 500) · 예비 등록 2026.12.17 16:00~12.20 23:59 마감 · 당첨자 발표 및 본 결제 12.22 14:00~12.27 23:59 · 대기자 결제 12.28 08:00~ · 출발: DDC50 06:00/06:20, DDC20 09:00/09:20, U23 09:40, DDC10 10:00",
+"reg_open": "2026-12-17",
+"reg_state": "closed",
+"reg_url": null,
+"region": "경기",
+"sources": {},
+"start_time": "06:00",
+"venue": "보산역 한미우호의광장",
+"verified": {
+"date": "2026-12-21",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목·참가비",
+"접수 기간",
+"접수 상태",
+"정원"
+],
+"url": "https://korea50k.com/ddcnotice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177002377&t=board"
+}
+},
 "r4f63127a": {
 "_last_seen": "2026-11-15",
 "category": null,
@@ -3494,7 +3558,7 @@
 "distances": [
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -3758,12 +3822,12 @@
 "distances": [
 {
 "fee": 35000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 }
 ],
@@ -3871,13 +3935,13 @@
 },
 {
 "fee": 60000,
-"km": 10.0,
+"km": 10,
 "label": "10km",
 "note": "제한 1시간 30분"
 },
 {
 "fee": 30000,
-"km": 5.0,
+"km": 5,
 "label": "건강달리기 5km",
 "note": "제한 1시간"
 }
@@ -3919,12 +3983,12 @@
 "distances": [
 {
 "fee": 30000,
-"km": 7.0,
+"km": 7,
 "label": "7km"
 },
 {
 "fee": 20000,
-"km": 7.0,
+"km": 7,
 "label": "7km(청소년)"
 }
 ],
@@ -4016,17 +4080,17 @@
 },
 {
 "fee": 60000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 40000,
-"km": 3.0,
+"km": 3,
 "label": "3km 걷기"
 }
 ],
@@ -4472,12 +4536,12 @@
 },
 {
 "fee": 35000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 25000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -4583,17 +4647,17 @@
 "distances": [
 {
 "fee": 15000,
-"km": 5.0,
+"km": 5,
 "label": "5km(금산군민)"
 },
 {
 "fee": 40000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -4800,12 +4864,12 @@
 "distances": [
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -5012,12 +5076,12 @@
 "distances": [
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -5145,7 +5209,7 @@
 "distances": [
 {
 "fee": 130000,
-"km": 30.0,
+"km": 30,
 "label": "30km 트레일",
 "note": "CP1에서 16K 숏컷 가능"
 }
@@ -5176,6 +5240,39 @@
 "접수 상태"
 ],
 "url": "https://srtrail.kr/28"
+}
+},
+"r6f4b2d71": {
+"_last_seen": "2026-12-21",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-07-18",
+"dist_tags": [],
+"distances": [],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "r6f4b2d71",
+"locality": "울릉군",
+"name": "2027 UiiT 울릉도 국제 트레일러닝 대회",
+"official_url": "https://osk.run/uiitintro",
+"organizer": "(주)아웃도어스포츠코리아(OSK)",
+"reg_close": null,
+"reg_note": "공식 페이지에 대회일(2027.07.18) 게시 · 종목·참가비·접수 기간·출발 시각·세부 집결 장소는 공식 페이지 텍스트로 확인하지 못해 비움",
+"reg_open": null,
+"reg_state": null,
+"reg_url": null,
+"region": "경북",
+"sources": {},
+"start_time": null,
+"venue": null,
+"verified": {
+"date": "2026-12-21",
+"fields": [
+"대회일",
+"주최"
+],
+"url": "https://osk.run/uiitintro"
 }
 },
 "r6f546f92": {
@@ -5287,12 +5384,12 @@
 "distances": [
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 55000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 }
 ],
@@ -5428,17 +5525,17 @@
 },
 {
 "fee": 40000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 20000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 20000,
-"km": 5.0,
+"km": 5,
 "label": "5km 패밀리런",
 "note": "1인 기준"
 }
@@ -5734,6 +5831,68 @@
 "start_time": null,
 "venue": "장선마을회관 앞"
 },
+"r7b2d5f04": {
+"_last_seen": "2026-12-21",
+"category": null,
+"conflicts": [],
+"date": "2027-04-25",
+"dist_tags": [
+"5K",
+"10K",
+"하프"
+],
+"distances": [
+{
+"fee": 40000,
+"km": 21.0975,
+"label": "하프"
+},
+{
+"fee": 35000,
+"km": 10,
+"label": "10km"
+},
+{
+"fee": 25000,
+"km": 5,
+"label": "5km 건강달리기"
+},
+{
+"fee": 25000,
+"km": 5,
+"label": "5km 장애인부(휠체어)"
+}
+],
+"end_date": null,
+"fee_max": 40000,
+"fee_min": 25000,
+"id": "r7b2d5f04",
+"locality": "포항시",
+"name": "제25회 통일기원 포항마라톤대회",
+"official_url": "https://phrun.co.kr/",
+"organizer": null,
+"reg_close": null,
+"reg_note": "2026.12.17(목) 10:00부터 참가비 입금순 선착순 10,000명 모집(마감일 별도 표기 없음) · 07:00 집결 · 출발: 하프 08:00, 10km 08:10, 5km 장애인부(휠체어) 08:15, 5km 건강달리기 08:20 · 수정·취소·환불 기한 2027.1.29 17:00 · 장소·주최는 공식 메인 페이지 텍스트 미표기로 비움",
+"reg_open": "2026-12-17",
+"reg_state": "open",
+"reg_url": null,
+"region": "경북",
+"sources": {},
+"start_time": "08:00",
+"venue": null,
+"verified": {
+"date": "2026-12-21",
+"fields": [
+"대회일",
+"출발 시각",
+"종목·참가비",
+"접수 시작",
+"접수 상태",
+"정원"
+],
+"url": "https://phrun.co.kr/"
+}
+},
 "r7bf2d16e": {
 "_last_seen": "2026-12-21",
 "category": null,
@@ -5746,12 +5905,12 @@
 "distances": [
 {
 "fee": 40000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 25000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -5799,12 +5958,12 @@
 "distances": [
 {
 "fee": 30000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -5855,7 +6014,7 @@
 "distances": [
 {
 "fee": 60000,
-"km": 31.0,
+"km": 31,
 "label": "31km"
 },
 {
@@ -5866,12 +6025,12 @@
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 45000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -5982,12 +6141,12 @@
 "distances": [
 {
 "fee": 25000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 40000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -6339,12 +6498,12 @@
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 40000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -6455,7 +6614,7 @@
 "distances": [
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 }
 ],
@@ -6654,12 +6813,12 @@
 },
 {
 "fee": 30000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 20000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -6824,12 +6983,12 @@
 "distances": [
 {
 "fee": 25000,
-"km": 5.0,
+"km": 5,
 "label": "5km (성인)"
 },
 {
 "fee": 45000,
-"km": 10.0,
+"km": 10,
 "label": "10km (성인)"
 },
 {
@@ -7230,12 +7389,12 @@
 "distances": [
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -7375,6 +7534,59 @@
 "url": "https://mara1080.com/event/92394e8e-a27c-4c3a-b286-7233340a9e7a"
 }
 },
+"r9c1e3a88": {
+"_last_seen": "2026-12-21",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-04-08",
+"dist_tags": [
+"10K"
+],
+"distances": [
+{
+"fee": null,
+"km": 100,
+"label": "100K 스테이지",
+"note": "응모제 · 참가비 공식 페이지 미표기"
+},
+{
+"fee": 150000,
+"km": 36,
+"label": "36K"
+},
+{
+"fee": 100000,
+"km": 10,
+"label": "10K"
+}
+],
+"end_date": "2027-04-11",
+"fee_max": 150000,
+"fee_min": 100000,
+"id": "r9c1e3a88",
+"name": "2027 파타고니아 제주국제트레일러닝",
+"official_url": "https://www.jejutrail.com/",
+"organizer": "트레일월드",
+"reg_close": null,
+"reg_note": "2027.4.8~11 진행 · 공식 홈페이지에 '접수 마감'으로 표시 · 100K 스테이지(응모)·36K(150,000원)·10K(100,000원) · 100K 참가비·정확한 접수 기간·집결 장소·출발 시각은 공식 페이지 텍스트로 확인하지 못해 비움",
+"reg_open": null,
+"reg_state": "closed",
+"reg_url": null,
+"region": "제주",
+"sources": {},
+"start_time": null,
+"venue": null,
+"verified": {
+"date": "2026-12-21",
+"fields": [
+"대회일",
+"주최",
+"종목·참가비(10K·36K)",
+"접수 상태"
+],
+"url": "https://www.jejutrail.com/"
+}
+},
 "r9ee07475": {
 "_last_seen": "2026-12-21",
 "category": "트레일",
@@ -7384,7 +7596,7 @@
 "distances": [
 {
 "fee": null,
-"km": 200.0,
+"km": 200,
 "label": "200km 트레일(4일 스테이지)"
 }
 ],
@@ -7427,19 +7639,19 @@
 "distances": [
 {
 "fee": 10000,
-"km": 5.0,
+"km": 5,
 "label": "5km(학생부)",
 "note": "학생부"
 },
 {
 "fee": 20000,
-"km": 5.0,
+"km": 5,
 "label": "5km",
 "note": "기록칩 미사용"
 },
 {
 "fee": 30000,
-"km": 10.0,
+"km": 10,
 "label": "10km",
 "note": "기록칩 사용"
 },
@@ -7523,12 +7735,12 @@
 "distances": [
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10K"
 },
 {
 "fee": 40000,
-"km": 5.0,
+"km": 5,
 "label": "5K"
 }
 ],
@@ -7638,17 +7850,17 @@
 "distances": [
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 55000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 55000,
-"km": 10.0,
+"km": 10,
 "label": "10km 짝꿍런",
 "note": "남녀 2인 1조 · 단체 신청"
 }
@@ -7959,7 +8171,7 @@
 "distances": [
 {
 "fee": 70000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 }
 ],
@@ -8014,12 +8226,12 @@
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 40000,
-"km": 6.0,
+"km": 6,
 "label": "6km"
 }
 ],
@@ -8105,12 +8317,12 @@
 "distances": [
 {
 "fee": 45000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 45000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
@@ -8329,21 +8541,18 @@
 "distances": [
 {
 "fee": 50000,
-"km": 5.0,
-"label": "5km",
-"note": "5km"
-},
-{
-"fee": 50000,
-"km": 10.0,
-"label": "10km",
-"note": "10km"
-},
-{
-"fee": 50000,
 "km": 21.0975,
-"label": "Half",
-"note": "하프"
+"label": "하프"
+},
+{
+"fee": 50000,
+"km": 10,
+"label": "10km"
+},
+{
+"fee": 50000,
+"km": 5,
+"label": "5km"
 }
 ],
 "end_date": null,
@@ -8351,19 +8560,29 @@
 "fee_min": 50000,
 "id": "rb398f661",
 "name": "제4회 마스터즈 하프 마라톤",
-"official_url": "https://mastershalf.kr/join/register.asp",
+"official_url": "https://mastershalf.kr/",
 "organizer": "(사)사회안전예방중앙회",
-"reg_close": null,
-"reg_note": null,
+"reg_close": "2027-05-16",
+"reg_note": "접수 ~2027.5.16(일)까지(시작일은 공식 페이지에 표기 없음) · 전 종목(하프·10km·5km) 50,000원 · 참가취소 및 환불 2027.5.2(일)까지",
 "reg_open": null,
-"reg_state": "upcoming",
-"reg_url": null,
+"reg_state": "open",
+"reg_url": "https://mastershalf.kr/join/register.asp",
 "region": "서울",
-"sources": {
-"kormarathon": "https://www.kormarathon.com/ko/races/4th-masters-half-marathon-f2f709e11a6a4f97ad361dcd2971f70a"
-},
-"start_time": null,
-"venue": "뚝섬한강공원 수변무대"
+"sources": {},
+"start_time": "08:00",
+"venue": "뚝섬한강공원 수변무대",
+"verified": {
+"date": "2026-12-21",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"종목·참가비",
+"접수 마감",
+"접수 상태"
+],
+"url": "https://mastershalf.kr/"
+}
 },
 "rb4afaefb": {
 "_last_seen": "2026-12-21",
@@ -8383,12 +8602,12 @@
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -8434,13 +8653,13 @@
 "distances": [
 {
 "fee": 60000,
-"km": 5.0,
+"km": 5,
 "label": "5km",
 "note": "일반 · 바람막이 기념품 포함 · 08:45 출발"
 },
 {
 "fee": 60000,
-"km": 10.0,
+"km": 10,
 "label": "10km",
 "note": "일반 · 바람막이 기념품 포함 · 08:30 출발"
 },
@@ -8452,13 +8671,13 @@
 },
 {
 "fee": 45000,
-"km": 5.0,
+"km": 5,
 "label": "5km 매니아",
 "note": "바람막이 기념품 제외 · 08:45 출발"
 },
 {
 "fee": 45000,
-"km": 10.0,
+"km": 10,
 "label": "10km 매니아",
 "note": "바람막이 기념품 제외 · 08:30 출발"
 },
@@ -8804,17 +9023,17 @@
 },
 {
 "fee": 50000,
-"km": 30.0,
+"km": 30,
 "label": "30km"
 },
 {
 "fee": 45000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 35000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -9178,12 +9397,12 @@
 "distances": [
 {
 "fee": 50000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -9193,7 +9412,7 @@
 },
 {
 "fee": 50000,
-"km": 32.0,
+"km": 32,
 "label": "32km"
 }
 ],
@@ -9446,17 +9665,17 @@
 "distances": [
 {
 "fee": 25000,
-"km": 5.0,
+"km": 5,
 "label": "5km(무주군민)"
 },
 {
 "fee": 35000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -9766,17 +9985,17 @@
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km(짝꿍런)"
 },
 {
 "fee": 35000,
-"km": 4.0,
+"km": 4,
 "label": "4km"
 }
 ],
@@ -9864,12 +10083,12 @@
 "distances": [
 {
 "fee": 30000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 },
 {
 "fee": 40000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
@@ -10032,12 +10251,12 @@
 },
 {
 "fee": 40000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 20000,
-"km": 5.0,
+"km": 5,
 "label": "5km 가족사랑 건강달리기"
 }
 ],
@@ -10110,14 +10329,14 @@
 "reg_close": "2026-12-10",
 "reg_note": "2026.10.28 ~ 2026.12.10(목) 24:00까지 · 선착순 2,000명 종목별 입금자순 · 개회식 09:30, 10km 10:00 / 5km 학생 10:05 / 5km 일반 10:10 출발",
 "reg_open": "2026-10-28",
-"reg_state": "open",
+"reg_state": "closed",
 "reg_url": null,
 "region": "대구",
 "sources": {},
 "start_time": "10:00",
 "venue": "대구육상진흥센터 앞 (대구 수성구 미술관로88)",
 "verified": {
-"date": "2026-11-30",
+"date": "2026-12-21",
 "fields": [
 "출발 시각",
 "접수 마감",
@@ -10212,17 +10431,17 @@
 "distances": [
 {
 "fee": 50000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 47500,
-"km": 7.0,
+"km": 7,
 "label": "7km"
 },
 {
 "fee": 45000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -10365,12 +10584,12 @@
 "distances": [
 {
 "fee": 30000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 20000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -10573,7 +10792,7 @@
 "distances": [
 {
 "fee": 100000,
-"km": 100.0,
+"km": 100,
 "label": "100km"
 }
 ],
@@ -11019,12 +11238,12 @@
 },
 {
 "fee": 40000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 },
 {
 "fee": 20000,
-"km": 5.0,
+"km": 5,
 "label": "5km"
 }
 ],
@@ -11330,7 +11549,7 @@
 },
 {
 "fee": 70000,
-"km": 10.0,
+"km": 10,
 "label": "10km"
 }
 ],
@@ -11417,12 +11636,12 @@
 "distances": [
 {
 "fee": 120000,
-"km": 100.0,
+"km": 100,
 "label": "100km"
 },
 {
 "fee": 80000,
-"km": 50.0,
+"km": 50,
 "label": "50km"
 }
 ],

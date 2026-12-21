@@ -115,6 +115,11 @@
    "geo": "city",
    "show_from": "2027-02-21"
   },
+  "o-valencia": {
+   "date": "2027-12-05",
+   "geo": "city",
+   "show_from": "2027-11-21"
+  },
   "r0567f03f": {
    "date": "2027-03-27",
    "geo": "city",
@@ -399,8 +404,8 @@
  "stats": {
   "failed_requests": 0,
   "forecast": 0,
-  "no_coords": 30,
-  "pending": 77
+  "no_coords": 37,
+  "pending": 78
  },
- "updated": "2026-12-21T05:34:56+09:00"
+ "updated": "2026-12-21T09:01:15+09:00"
 }

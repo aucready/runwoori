@@ -7,10 +7,10 @@
   "r4993d29a": {
    "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-22T18:07:12+09:00",
+   "fetched": "2026-12-23T05:31:32+09:00",
    "geo": "city",
    "label": "흐림",
-   "pop": 4,
+   "pop": 6,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
@@ -22,10 +22,10 @@
   "r5d0604a7": {
    "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-22T18:07:12+09:00",
+   "fetched": "2026-12-23T05:31:32+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 3,
+   "pop": 4,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:11",
@@ -33,6 +33,21 @@
    "tmin": -2.2,
    "tstart": 0.7,
    "wind": 1.43
+  },
+  "r7bf2d16e": {
+   "cat": "fog",
+   "date": "2027-01-02",
+   "fetched": "2026-12-23T05:31:32+09:00",
+   "geo": "venue",
+   "label": "안개",
+   "pop": 0,
+   "provider": "open-meteo",
+   "source": "Open-Meteo",
+   "start_time": "10:00",
+   "tmax": 9.6,
+   "tmin": -2.5,
+   "tstart": 2.0,
+   "wind": 4.85
   }
  },
  "pending": {
@@ -296,11 +311,6 @@
    "geo": "venue",
    "show_from": "2027-03-04"
   },
-  "r7bf2d16e": {
-   "date": "2027-01-02",
-   "geo": "venue",
-   "show_from": "2026-12-23"
-  },
   "r7ecfd143": {
    "date": "2027-02-28",
    "geo": "venue",
@@ -424,9 +434,9 @@
  "schema": 1,
  "stats": {
   "failed_requests": 0,
-  "forecast": 2,
+  "forecast": 3,
   "no_coords": 37,
-  "pending": 76
+  "pending": 75
  },
- "updated": "2026-12-22T18:07:12+09:00"
+ "updated": "2026-12-23T05:31:32+09:00"
 }

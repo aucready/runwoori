@@ -7,32 +7,32 @@
   "r4993d29a": {
    "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-22T05:28:04+09:00",
+   "fetched": "2026-12-22T18:07:12+09:00",
    "geo": "city",
    "label": "흐림",
-   "pop": 6,
+   "pop": 4,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
-   "tmax": 0.2,
-   "tmin": -7.0,
-   "tstart": -5.8,
-   "wind": 1.1
+   "tmax": 1.2,
+   "tmin": -5.9,
+   "tstart": -4.7,
+   "wind": 1.05
   },
   "r5d0604a7": {
    "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-22T05:28:04+09:00",
+   "fetched": "2026-12-22T18:07:12+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 10,
+   "pop": 3,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:11",
-   "tmax": 3.8,
-   "tmin": -3.4,
-   "tstart": 0.0,
-   "wind": 1.83
+   "tmax": 3.4,
+   "tmin": -2.2,
+   "tstart": 0.7,
+   "wind": 1.43
   }
  },
  "pending": {
@@ -428,5 +428,5 @@
   "no_coords": 37,
   "pending": 76
  },
- "updated": "2026-12-22T05:28:04+09:00"
+ "updated": "2026-12-22T18:07:12+09:00"
 }

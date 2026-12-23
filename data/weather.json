@@ -7,47 +7,62 @@
   "r4993d29a": {
    "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-23T05:31:32+09:00",
+   "fetched": "2026-12-24T05:37:01+09:00",
    "geo": "city",
    "label": "흐림",
-   "pop": 6,
+   "pop": 5,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
-   "tmax": 1.2,
-   "tmin": -5.9,
-   "tstart": -4.7,
-   "wind": 1.05
+   "tmax": 0.5,
+   "tmin": -6.0,
+   "tstart": -2.4,
+   "wind": 3.39
   },
   "r5d0604a7": {
    "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-23T05:31:32+09:00",
+   "fetched": "2026-12-24T05:37:01+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 4,
+   "pop": 8,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:11",
-   "tmax": 3.4,
-   "tmin": -2.2,
-   "tstart": 0.7,
-   "wind": 1.43
+   "tmax": 3.1,
+   "tmin": -4.4,
+   "tstart": 2.1,
+   "wind": 4.1
   },
   "r7bf2d16e": {
-   "cat": "fog",
+   "cat": "sun",
    "date": "2027-01-02",
-   "fetched": "2026-12-23T05:31:32+09:00",
+   "fetched": "2026-12-24T05:37:01+09:00",
    "geo": "venue",
-   "label": "안개",
-   "pop": 0,
+   "label": "대체로 맑음",
+   "pop": 5,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 9.6,
-   "tmin": -2.5,
-   "tstart": 2.0,
-   "wind": 4.85
+   "tmax": 3.6,
+   "tmin": -1.8,
+   "tstart": 0.4,
+   "wind": 6.26
+  },
+  "rd9643408": {
+   "cat": "sun",
+   "date": "2027-01-03",
+   "fetched": "2026-12-24T05:37:01+09:00",
+   "geo": "venue",
+   "label": "맑음",
+   "pop": 2,
+   "provider": "open-meteo",
+   "source": "Open-Meteo",
+   "start_time": "10:00",
+   "tmax": 7.0,
+   "tmin": -4.1,
+   "tstart": 0.6,
+   "wind": 3.72
   }
  },
  "pending": {
@@ -166,10 +181,20 @@
    "geo": "city",
    "show_from": "2027-11-21"
   },
+  "r04450cc5": {
+   "date": "2027-03-20",
+   "geo": "city",
+   "show_from": "2027-03-10"
+  },
   "r0567f03f": {
    "date": "2027-03-27",
    "geo": "city",
    "show_from": "2027-03-17"
+  },
+  "r0a2a02ed": {
+   "date": "2027-04-11",
+   "geo": "venue",
+   "show_from": "2027-04-01"
   },
   "r0b1bdfde": {
    "date": "2027-01-10",
@@ -216,6 +241,11 @@
    "geo": "city",
    "show_from": "2027-05-12"
   },
+  "r2dc088b7": {
+   "date": "2027-05-30",
+   "geo": "city",
+   "show_from": "2027-05-20"
+  },
   "r31e746d8": {
    "date": "2027-03-20",
    "geo": "venue",
@@ -231,6 +261,11 @@
    "geo": "venue",
    "show_from": "2027-03-04"
   },
+  "r3cf85e6b": {
+   "date": "2027-04-24",
+   "geo": "venue",
+   "show_from": "2027-04-14"
+  },
   "r4085cd4e": {
    "date": "2027-02-20",
    "geo": "venue",
@@ -245,6 +280,11 @@
    "date": "2027-03-21",
    "geo": "city",
    "show_from": "2027-03-11"
+  },
+  "r485e6711": {
+   "date": "2027-03-13",
+   "geo": "city",
+   "show_from": "2027-03-03"
   },
   "r491a9ae2": {
    "date": "2027-04-11",
@@ -316,6 +356,11 @@
    "geo": "venue",
    "show_from": "2027-02-18"
   },
+  "r87fc5dfb": {
+   "date": "2027-05-16",
+   "geo": "venue",
+   "show_from": "2027-05-06"
+  },
   "r89a53dd8": {
    "date": "2027-03-14",
    "geo": "venue",
@@ -325,6 +370,11 @@
    "date": "2027-01-24",
    "geo": "venue",
    "show_from": "2027-01-14"
+  },
+  "r9b9c578d": {
+   "date": "2027-03-28",
+   "geo": "venue",
+   "show_from": "2027-03-18"
   },
   "ra1e02cbd": {
    "date": "2027-04-24",
@@ -341,6 +391,11 @@
    "geo": "city",
    "show_from": "2027-04-08"
   },
+  "ra9b65235": {
+   "date": "2027-04-11",
+   "geo": "venue",
+   "show_from": "2027-04-01"
+  },
   "raa9f2625": {
    "date": "2027-03-14",
    "geo": "venue",
@@ -350,6 +405,11 @@
    "date": "2027-02-28",
    "geo": "city",
    "show_from": "2027-02-18"
+  },
+  "rae2e4a3e": {
+   "date": "2027-04-25",
+   "geo": "venue",
+   "show_from": "2027-04-15"
   },
   "rb398f661": {
    "date": "2027-05-23",
@@ -376,15 +436,20 @@
    "geo": "venue",
    "show_from": "2027-02-10"
   },
+  "rc389a5ec": {
+   "date": "2027-04-18",
+   "geo": "venue",
+   "show_from": "2027-04-08"
+  },
   "rd6665e53": {
    "date": "2027-02-14",
    "geo": "venue",
    "show_from": "2027-02-04"
   },
-  "rd9643408": {
-   "date": "2027-01-03",
-   "geo": "venue",
-   "show_from": "2026-12-24"
+  "rdbe5251a": {
+   "date": "2027-05-23",
+   "geo": "city",
+   "show_from": "2027-05-13"
   },
   "rddb9752f": {
    "date": "2027-04-03",
@@ -434,9 +499,9 @@
  "schema": 1,
  "stats": {
   "failed_requests": 0,
-  "forecast": 3,
-  "no_coords": 37,
-  "pending": 75
+  "forecast": 4,
+  "no_coords": 38,
+  "pending": 85
  },
- "updated": "2026-12-23T05:31:32+09:00"
+ "updated": "2026-12-24T05:37:01+09:00"
 }

@@ -5,64 +5,64 @@
  },
  "items": {
   "r4993d29a": {
-   "cat": "sun",
+   "cat": "snow",
    "date": "2027-01-01",
-   "fetched": "2026-12-25T10:01:09+09:00",
+   "fetched": "2026-12-26T05:33:17+09:00",
    "geo": "city",
-   "label": "대체로 맑음",
-   "pop": 7,
+   "label": "약한 눈",
+   "pop": 28,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
-   "tmax": 1.5,
-   "tmin": -15.3,
-   "tstart": -6.3,
-   "wind": 6.54
+   "tmax": 1.1,
+   "tmin": -12.8,
+   "tstart": -11.9,
+   "wind": 7.09
   },
   "r5d0604a7": {
-   "cat": "cloud",
+   "cat": "snow",
    "date": "2027-01-01",
-   "fetched": "2026-12-25T10:01:09+09:00",
+   "fetched": "2026-12-26T05:33:17+09:00",
    "geo": "venue",
-   "label": "흐림",
-   "pop": 12,
+   "label": "눈 소나기",
+   "pop": 39,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:11",
-   "tmax": 2.5,
-   "tmin": -12.7,
-   "tstart": -2.5,
-   "wind": 7.15
+   "tmax": 2.2,
+   "tmin": -8.3,
+   "tstart": -6.1,
+   "wind": 7.59
   },
   "r7bf2d16e": {
    "cat": "snow",
    "date": "2027-01-02",
-   "fetched": "2026-12-25T10:01:09+09:00",
+   "fetched": "2026-12-26T05:33:17+09:00",
    "geo": "venue",
    "label": "약한 눈",
-   "pop": 20,
+   "pop": 39,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": -2.3,
-   "tmin": -6.7,
-   "tstart": -5.6,
-   "wind": 6.93
+   "tmax": 1.3,
+   "tmin": -3.2,
+   "tstart": -1.4,
+   "wind": 7.14
   },
   "rd9643408": {
-   "cat": "partly",
+   "cat": "cloud",
    "date": "2027-01-03",
-   "fetched": "2026-12-25T10:01:09+09:00",
+   "fetched": "2026-12-26T05:33:17+09:00",
    "geo": "venue",
-   "label": "구름 조금",
+   "label": "흐림",
    "pop": 2,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 4.6,
-   "tmin": -8.5,
-   "tstart": -3.7,
-   "wind": 4.52
+   "tmax": 1.9,
+   "tmin": -9.5,
+   "tstart": -6.6,
+   "wind": 5.1
   }
  },
  "pending": {
@@ -503,5 +503,5 @@
   "no_coords": 38,
   "pending": 85
  },
- "updated": "2026-12-25T10:01:09+09:00"
+ "updated": "2026-12-26T05:33:17+09:00"
 }

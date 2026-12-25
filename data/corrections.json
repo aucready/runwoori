@@ -2,6 +2,25 @@
  "_note": "정정 기록(corrections.html) 원본. 공식 출처로 확인해 고친 내용만 적는다. 새 항목은 맨 위에 추가.",
  "entries": [
   {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "race_id": "rf1551be7",
+     "name": "제24회 태화강 국제마라톤대회",
+     "change": "공식 대회요강에 접수기간이 2027년 1월 11일부터 2월 21일까지로 안내돼 있어, 접수 시작일을 1월 1일에서 1월 11일로 변경",
+     "source": "공식 대회요강",
+     "url": "https://ulsanmaeilmara.com/html/01_introduce/summary.php"
+    },
+    {
+     "race_id": "r5e7cc4b8",
+     "name": "소아암환우돕기 제24회 서울시민마라톤대회",
+     "change": "공식 홈페이지에 접수 기간이 2027년 1월 18일부터 2월 22일까지, 선착순 3,000명으로 안내돼 있어, 접수 마감일을 3월 30일에서 2월 22일로 변경",
+     "source": "공식 홈페이지",
+     "url": "https://soaam.runningdr.co.kr/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "items": [
     {

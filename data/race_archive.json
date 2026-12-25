@@ -4518,8 +4518,8 @@
 "name": "소아암환우돕기 제24회 서울시민마라톤대회",
 "official_url": "https://soaam.runningdr.co.kr/",
 "organizer": "소아암환우돕기 마라톤 조직위원회",
-"reg_close": "2027-03-30",
-"reg_note": "2027.1.18 ~ 3.30 선착순 3,000명 · 하프 08:00, 10km 08:10, 5km 08:20, 3km 걷기 08:30 출발 · 참가 수익금은 소아암 어린이 치료비로 기부",
+"reg_close": "2027-02-22",
+"reg_note": "2027.1.18 10:00 ~ 2.22 선착순 3,000명 · 참가확인 및 수정·환불 기한 2.22 · 하프 08:00, 10km 08:10, 5km 08:20, 3km 걷기 08:30 출발 · 참가 수익금은 소아암 어린이 치료비로 기부",
 "reg_open": "2027-01-18",
 "reg_state": "upcoming",
 "reg_url": null,
@@ -4528,7 +4528,7 @@
 "start_time": "08:00",
 "venue": "여의도 한강공원 물빛광장",
 "verified": {
-"date": "2026-11-23",
+"date": "2026-12-25",
 "fields": [
 "대회일",
 "출발 시각",
@@ -11975,8 +11975,8 @@
 "official_url": "https://www.ulsanmaeilmara.com/",
 "organizer": "울산매일신문사 (주최·주관)",
 "reg_close": "2027-02-21",
-"reg_note": "공식 대회요강: 접수 2027.1.1 ~ 2.21 (1.1 09시 접수 시작 예정, 별도 접수 홈페이지) · 환불 2.1~2.10 · 08:00 개막식, 풀 08:20·하프 08:30·10km 08:40·5km 08:50 출발 · 주최·주관 울산매일신문사",
-"reg_open": "2027-01-01",
+"reg_note": "공식 대회요강: 접수 2027.1.11 ~ 2.21 · 환불 2.1~2.10 · 08:00 개막식, 풀 08:20·하프 08:30·10km 08:40·5km 08:50 출발 · 주최·주관 울산매일신문사",
+"reg_open": "2027-01-11",
 "reg_state": "upcoming",
 "reg_url": null,
 "region": "울산",
@@ -11984,7 +11984,7 @@
 "start_time": "08:00",
 "venue": "태화강국가정원 야외공연장",
 "verified": {
-"date": "2026-12-14",
+"date": "2026-12-25",
 "fields": [
 "대회일(예정)",
 "장소",
@@ -11993,7 +11993,7 @@
 "출발 시각",
 "접수 기간"
 ],
-"url": "https://www.ulsanmaeilmara.com/html/01_introduce/summary.php"
+"url": "https://ulsanmaeilmara.com/html/01_introduce/summary.php"
 }
 },
 "rf1e85a68": {

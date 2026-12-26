@@ -5,64 +5,64 @@
  },
  "items": {
   "r4993d29a": {
-   "cat": "snow",
+   "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-26T05:33:17+09:00",
+   "fetched": "2026-12-27T05:32:52+09:00",
    "geo": "city",
-   "label": "약한 눈",
-   "pop": 28,
+   "label": "흐림",
+   "pop": 20,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
-   "tmax": 1.1,
-   "tmin": -12.8,
-   "tstart": -11.9,
-   "wind": 7.09
+   "tmax": -3.3,
+   "tmin": -15.8,
+   "tstart": -14.2,
+   "wind": 7.83
   },
   "r5d0604a7": {
-   "cat": "snow",
+   "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-26T05:33:17+09:00",
+   "fetched": "2026-12-27T05:32:52+09:00",
    "geo": "venue",
-   "label": "눈 소나기",
-   "pop": 39,
+   "label": "흐림",
+   "pop": 22,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:11",
-   "tmax": 2.2,
-   "tmin": -8.3,
-   "tstart": -6.1,
-   "wind": 7.59
+   "tmax": 0.8,
+   "tmin": -8.1,
+   "tstart": -6.7,
+   "wind": 7.17
   },
   "r7bf2d16e": {
    "cat": "snow",
    "date": "2027-01-02",
-   "fetched": "2026-12-26T05:33:17+09:00",
+   "fetched": "2026-12-27T05:32:52+09:00",
    "geo": "venue",
    "label": "약한 눈",
-   "pop": 39,
+   "pop": 25,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 1.3,
-   "tmin": -3.2,
-   "tstart": -1.4,
-   "wind": 7.14
+   "tmax": 4.0,
+   "tmin": -3.8,
+   "tstart": -0.7,
+   "wind": 7.94
   },
   "rd9643408": {
-   "cat": "cloud",
+   "cat": "sun",
    "date": "2027-01-03",
-   "fetched": "2026-12-26T05:33:17+09:00",
+   "fetched": "2026-12-27T05:32:52+09:00",
    "geo": "venue",
-   "label": "흐림",
-   "pop": 2,
+   "label": "대체로 맑음",
+   "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 1.9,
-   "tmin": -9.5,
-   "tstart": -6.6,
-   "wind": 5.1
+   "tmax": -3.0,
+   "tmin": -12.0,
+   "tstart": -9.3,
+   "wind": 6.93
   }
  },
  "pending": {
@@ -500,8 +500,8 @@
  "stats": {
   "failed_requests": 0,
   "forecast": 4,
-  "no_coords": 38,
+  "no_coords": 37,
   "pending": 85
  },
- "updated": "2026-12-26T05:33:17+09:00"
+ "updated": "2026-12-27T05:32:52+09:00"
 }

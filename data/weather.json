@@ -7,62 +7,62 @@
   "r4993d29a": {
    "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-27T05:32:52+09:00",
+   "fetched": "2026-12-28T05:29:41+09:00",
    "geo": "city",
    "label": "흐림",
-   "pop": 20,
+   "pop": 2,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
-   "tmax": -3.3,
-   "tmin": -15.8,
-   "tstart": -14.2,
-   "wind": 7.83
+   "tmax": -8.3,
+   "tmin": -14.6,
+   "tstart": -14.3,
+   "wind": 6.42
   },
   "r5d0604a7": {
    "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-27T05:32:52+09:00",
+   "fetched": "2026-12-28T05:29:41+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 22,
+   "pop": 10,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:11",
-   "tmax": 0.8,
-   "tmin": -8.1,
-   "tstart": -6.7,
-   "wind": 7.17
+   "tmax": -2.5,
+   "tmin": -9.3,
+   "tstart": -7.4,
+   "wind": 6.93
   },
   "r7bf2d16e": {
-   "cat": "snow",
+   "cat": "cloud",
    "date": "2027-01-02",
-   "fetched": "2026-12-27T05:32:52+09:00",
+   "fetched": "2026-12-28T05:29:41+09:00",
    "geo": "venue",
-   "label": "약한 눈",
-   "pop": 25,
+   "label": "흐림",
+   "pop": 6,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 4.0,
-   "tmin": -3.8,
-   "tstart": -0.7,
-   "wind": 7.94
+   "tmax": 4.6,
+   "tmin": -0.5,
+   "tstart": 2.5,
+   "wind": 7.09
   },
   "rd9643408": {
-   "cat": "sun",
+   "cat": "cloud",
    "date": "2027-01-03",
-   "fetched": "2026-12-27T05:32:52+09:00",
+   "fetched": "2026-12-28T05:29:41+09:00",
    "geo": "venue",
-   "label": "대체로 맑음",
+   "label": "흐림",
    "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": -3.0,
-   "tmin": -12.0,
-   "tstart": -9.3,
-   "wind": 6.93
+   "tmax": 2.3,
+   "tmin": -7.8,
+   "tstart": -5.4,
+   "wind": 4.87
   }
  },
  "pending": {
@@ -503,5 +503,5 @@
   "no_coords": 37,
   "pending": 85
  },
- "updated": "2026-12-27T05:32:52+09:00"
+ "updated": "2026-12-28T05:29:41+09:00"
 }

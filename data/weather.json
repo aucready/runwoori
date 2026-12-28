@@ -7,10 +7,10 @@
   "r4993d29a": {
    "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-28T05:29:41+09:00",
+   "fetched": "2026-12-28T09:10:36+09:00",
    "geo": "city",
    "label": "흐림",
-   "pop": 2,
+   "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
@@ -22,10 +22,10 @@
   "r5d0604a7": {
    "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-28T05:29:41+09:00",
+   "fetched": "2026-12-28T09:10:36+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 10,
+   "pop": 4,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:11",
@@ -37,10 +37,10 @@
   "r7bf2d16e": {
    "cat": "cloud",
    "date": "2027-01-02",
-   "fetched": "2026-12-28T05:29:41+09:00",
+   "fetched": "2026-12-28T09:10:36+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 6,
+   "pop": 4,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
@@ -52,10 +52,10 @@
   "rd9643408": {
    "cat": "cloud",
    "date": "2027-01-03",
-   "fetched": "2026-12-28T05:29:41+09:00",
+   "fetched": "2026-12-28T09:10:36+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 0,
+   "pop": 2,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
@@ -100,6 +100,11 @@
    "date": "2027-01-17",
    "geo": "city",
    "show_from": "2027-01-03"
+  },
+  "o-honolulu": {
+   "date": "2027-12-12",
+   "geo": "city",
+   "show_from": "2027-11-28"
   },
   "o-kagoshima": {
    "date": "2027-03-07",
@@ -251,6 +256,11 @@
    "geo": "venue",
    "show_from": "2027-03-10"
   },
+  "r3a7c9e21": {
+   "date": "2027-03-27",
+   "geo": "venue",
+   "show_from": "2027-03-17"
+  },
   "r3c4247fd": {
    "date": "2027-02-28",
    "geo": "venue",
@@ -370,6 +380,11 @@
    "date": "2027-01-24",
    "geo": "venue",
    "show_from": "2027-01-14"
+  },
+  "r8d4f1b63": {
+   "date": "2027-04-04",
+   "geo": "venue",
+   "show_from": "2027-03-25"
   },
   "r9b9c578d": {
    "date": "2027-03-28",
@@ -500,8 +515,8 @@
  "stats": {
   "failed_requests": 0,
   "forecast": 4,
-  "no_coords": 37,
-  "pending": 85
+  "no_coords": 42,
+  "pending": 88
  },
- "updated": "2026-12-28T05:29:41+09:00"
+ "updated": "2026-12-28T09:10:36+09:00"
 }

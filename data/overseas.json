@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "verified": "2026-11-23",
+  "verified": "2026-12-28",
   "note": "모든 값은 각 대회 공식 홈페이지에서 확인한 내용입니다. 비어 있는 항목은 공식 페이지에서 확인하지 못한 항목입니다.",
   "races": [
     {
@@ -820,72 +820,74 @@
     {
       "id": "o-honolulu",
       "slug": "honolulu",
-      "name": "JAL 호놀룰루 마라톤 2026",
-      "name_en": "JAL Honolulu Marathon 2026",
+      "name": "JAL 호놀룰루 마라톤 2027",
+      "name_en": "JAL Honolulu Marathon 2027",
       "group": "popular",
       "country": "미국",
       "city": "호놀룰루(하와이)",
-      "venue": "",
-      "date": "2026-12-13",
+      "venue": "알라모아나 블러바드 / 피코이 스트리트 출발 · 카피올라니 공원 골인",
+      "date": "2027-12-12",
       "start_time": "05:00",
       "distances": [
         {
           "label": "마라톤 42.195km",
-          "note": "12월 13일"
+          "note": "12월 12일 05:00 출발 · 제한 시간 없음"
         },
         {
           "label": "스타트 투 파크 10km",
-          "note": "12월 13일"
+          "note": "12월 12일 05:00 출발"
         },
         {
           "label": "칼라카우아 메리 마일",
-          "note": "12월 12일"
+          "note": "12월 11일 07:00 출발"
         }
       ],
       "entry": [
         {
-          "type": "일반 접수",
-          "text": "2026년 대회 온라인 접수가 열려 있어요. 공식 홈페이지의 How to Enter에서 거주 지역(하와이·미국 본토와 캐나다·해외)에 맞는 링크로 신청해요."
+          "type": "얼리 엔트리(접수중)",
+          "text": "제55회 대회(2027.12.11~12) 2027 Early Entry가 열렸어요. 공식 홈페이지 How to Enter에서 거주 지역(하와이·미국 본토와 캐나다·해외·일본)에 맞는 링크로 신청해요."
         },
         {
-          "type": "현장 접수",
-          "text": "엑스포 현장 접수는 참가비가 460달러로 올라요(미국 현역 군인·학생은 360달러)."
+          "type": "자선(VIP Charity)",
+          "text": "2027 VIP Charity 엔트리도 함께 접수하고 있어요."
         }
       ],
       "periods": [
         {
-          "label": "온라인 접수",
-          "start": "2026-06-02",
-          "end": "2026-12-03",
-          "note": "6/2 ~ 12/3 · 해외 거주자 마라톤 참가비는 6/2~9/7 260달러, 9/8~10/12 310달러, 10/13~12/3 320달러(현재 구간) · 엑스포 현장 460달러",
-          "primary": true
+          "label": "2027 얼리 엔트리",
+          "start": "2026-12-28",
+          "note": "공식 홈페이지에 '2027 Early Entry Open' 게시 · 세부 마감일과 2027 참가비는 신청 링크(Let's Do This)에서 확인",
+          "primary": true,
+          "end": ""
         }
       ],
-      "fee": "마라톤 해외 거주자 320달러(10/13~12/3 구간) · 미국·캐나다 거주자 255달러 · 하와이 거주자 255달러 · 엑스포 현장 접수 460달러 · 10km 130달러 · 메리 마일 70달러",
+      "fee": "",
       "capacity": "",
-      "limit": "",
+      "limit": "제한 시간 없음 (마지막 주자까지 카피올라니 공원 피니시 라인 오픈)",
       "age": "",
-      "course": "",
-      "highlights": "엑스포와 선수 용품 수령은 하와이 컨벤션 센터에서 12월 10일(목) 10:00~18:00, 11일(금) 09:00~19:00, 12일(토) 09:00~17:00에 진행해요.",
+      "course": "알라모아나 블러바드/피코이 스트리트에서 05:00 일제 출발해 카피올라니 공원으로 골인해요.",
+      "highlights": "제55회 호놀룰루 마라톤 위켄드(2027년 12월 11~12일)예요. 제한 시간이 없어 초보 마라토너도 완주에 도전할 수 있어요.",
       "official_url": "https://www.honolulumarathon.org/",
-      "entry_url": "https://www.honolulumarathon.org/",
+      "entry_url": "https://www.honolulumarathon.org/get-ready/how-to-enter/",
       "sources": [
-        "https://www.honolulumarathon.org/"
+        "https://www.honolulumarathon.org/",
+        "https://www.honolulumarathon.org/race-information/",
+        "https://www.honolulumarathon.org/get-ready/how-to-enter/"
       ],
       "checked": [
         "대회일",
         "출발 시각",
+        "출발·도착 장소",
         "종목",
-        "접수 기간",
-        "참가비",
-        "엑스포 일정"
+        "제한 시간",
+        "접수 상태"
       ],
       "unknown": [
-        "정원",
-        "제한 시간",
-        "코스"
+        "2027 참가비",
+        "접수 마감일",
+        "정원"
       ],
-      "verified": "2026-11-02"
+      "verified": "2026-12-28"
     },
     {
       "id": "o-paris",
@@ -2206,7 +2208,9 @@
       "unknown": [
         "해외 참가자 전용 신청 마감일"
       ],
-      "verified": "2026-12-21"
+      "verified": "2026-12-28",
+      "reg_state": "full",
+      "reg_line": "일반Ⅱ·숙박플랜·자선 정원 도달로 접수 종료"
     },
     {
       "id": "o-prague",
@@ -2257,6 +2261,224 @@
         "세부 출발 장소"
       ],
       "verified": "2026-12-21"
+    },
+    {
+      "id": "o-karuizawa-half",
+      "slug": "karuizawa-half",
+      "name": "가루이자와 하프 마라톤 2027",
+      "name_en": "Karuizawa Half Marathon 2027",
+      "group": "more",
+      "country": "일본",
+      "city": "가루이자와(나가노현)",
+      "venue": "가루이자와 프린스호텔 스키장 주차장 (JR 가루이자와역 남쪽 출구 도보 8분)",
+      "date": "2027-05-16",
+      "start_time": "09:00",
+      "distances": [
+        {
+          "label": "하프 21.0975km",
+          "note": "정원 5,500명 · 10,000엔(RUNNET 수수료 6% 별도) · 제1웨이브 09:00 / 제2웨이브 09:05 · 제한 2시간 50분"
+        },
+        {
+          "label": "패밀리 페어 2.1km",
+          "note": "250조 500명 · 5,000엔(초등학생 2명 6,000엔) · 09:20 출발 · 제한 20분"
+        }
+      ],
+      "entry": [
+        {
+          "type": "선착순(접수중)",
+          "text": "2026년 12월 12일 10:00 ~ 2027년 2월 28일 23:59 선착순으로 RUNNET에서 접수해요. 해외 거주 참가자는 일본판 RUNNET 회원가입 없이 전용 Foreign Runners Entry로 신청할 수 있어요."
+        }
+      ],
+      "periods": [
+        {
+          "label": "선착순 엔트리",
+          "start": "2026-12-12",
+          "end": "2027-02-28",
+          "note": "2026.12.12(토) 10:00 ~ 2027.2.28(일) 23:59 · 선착순 마감",
+          "primary": true
+        }
+      ],
+      "fee": "하프 10,000엔 · 패밀리 페어 5,000엔(초등 2명 6,000엔) · RUNNET 수수료 6% 별도",
+      "capacity": "하프 5,500명 · 패밀리 페어 250조(500명)",
+      "limit": "하프 2시간 50분 (12:00 경기 종료) · 패밀리 페어 20분",
+      "age": "하프: 대회 당일 만 18세 이상(고교생 제외) · 패밀리 페어: 만 20세 이상 보호자와 초등학생",
+      "course": "",
+      "highlights": "신록의 고원 휴양지 가루이자와에서 열리는 봄 하프 마라톤이에요. JR 가루이자와역 남쪽 출구에서 대회장까지 도보 8분으로 접근성이 좋아요.",
+      "official_url": "https://karuizawa-marathon.com/",
+      "entry_url": "https://karuizawa-marathon.com/entry",
+      "sources": [
+        "https://karuizawa-marathon.com/outline",
+        "https://karuizawa-marathon.com/entry"
+      ],
+      "checked": [
+        "대회일",
+        "출발 시각",
+        "장소",
+        "종목",
+        "정원",
+        "참가비",
+        "제한 시간",
+        "참가 자격",
+        "접수 기간",
+        "엔트리 방식"
+      ],
+      "unknown": [
+        "세부 코스 경로"
+      ],
+      "verified": "2026-12-28"
+    },
+    {
+      "id": "o-rotterdam",
+      "slug": "rotterdam",
+      "name": "로테르담 마라톤 2027",
+      "name_en": "NN Marathon Rotterdam 2027",
+      "group": "more",
+      "country": "네덜란드",
+      "city": "로테르담",
+      "venue": "",
+      "date": "2027-04-11",
+      "distances": [
+        {
+          "label": "마라톤 42.195km",
+          "note": "네덜란드에서 가장 빠른 플랫 코스 · 2027 마라톤 거리 매진"
+        }
+      ],
+      "entry": [
+        {
+          "type": "일반 접수(매진 · 대기자 명단)",
+          "text": "공식 홈페이지에서 2027년 마라톤 거리가 매진(Sold Out)으로 안내되고 있어요. 현재 공식 대기자 명단(waiting list) 등록이 열려 있어요."
+        }
+      ],
+      "periods": [],
+      "fee": "",
+      "capacity": "",
+      "limit": "",
+      "age": "",
+      "course": "",
+      "highlights": "평탄하고 빠른 기록 코스와 열띤 거리 응원으로 유명한 네덜란드 대표 봄 마라톤이에요.",
+      "official_url": "https://nnmarathonrotterdam.nl/en/",
+      "entry_url": "https://nnmarathonrotterdam.nl/en/register/nn-marathon-rotterdam-2/",
+      "sources": [
+        "https://nnmarathonrotterdam.nl/en/register/nn-marathon-rotterdam-2/"
+      ],
+      "reg_state": "full",
+      "reg_line": "마라톤 매진 · 대기자 명단 접수중",
+      "checked": [
+        "대회일",
+        "매진 상태",
+        "대기자 명단"
+      ],
+      "unknown": [
+        "참가비",
+        "정원",
+        "출발 시각",
+        "제한 시간",
+        "세부 출발 장소"
+      ],
+      "verified": "2026-12-28"
+    },
+    {
+      "id": "o-vienna",
+      "slug": "vienna",
+      "name": "비엔나 시티 마라톤 2027",
+      "name_en": "44th Vienna City Marathon 2027",
+      "group": "more",
+      "country": "오스트리아",
+      "city": "비엔나",
+      "venue": "",
+      "date": "2027-04-18",
+      "distances": [
+        {
+          "label": "마라톤 42.195km",
+          "note": "제44회 대회 · 일반 접수 2026.9.20 마감"
+        }
+      ],
+      "entry": [
+        {
+          "type": "일반 접수 마감 · 대기자 명단",
+          "text": "2027년 마라톤 일반 접수는 2026년 9월 20일에 마감됐어요. 무료 대기자 명단(waiting list)이 열려 있으며, 반납 자리가 생기면 2027년 3월 7일까지 순차 배정해요."
+        }
+      ],
+      "periods": [],
+      "fee": "",
+      "capacity": "",
+      "limit": "",
+      "age": "",
+      "course": "",
+      "highlights": "음악의 도시 비엔나에서 열리는 제44회 오스트리아 대표 마라톤이에요.",
+      "official_url": "https://www.vienna-marathon.com/?lang=en",
+      "entry_url": "https://www.vienna-marathon.com/?go=marathon&lang=en",
+      "sources": [
+        "https://www.vienna-marathon.com/?lang=en",
+        "https://www.vienna-marathon.com/?go=marathon&lang=en"
+      ],
+      "reg_state": "full",
+      "reg_line": "일반 접수 마감(2026.9.20) · 대기자 명단(~2027.3.7)",
+      "checked": [
+        "대회일",
+        "접수 마감일",
+        "대기자 명단 운영"
+      ],
+      "unknown": [
+        "참가비",
+        "정원",
+        "출발 시각",
+        "제한 시간",
+        "세부 출발 장소"
+      ],
+      "verified": "2026-12-28"
+    },
+    {
+      "id": "o-copenhagen",
+      "slug": "copenhagen",
+      "name": "코펜하겐 마라톤 2027",
+      "name_en": "Copenhagen Marathon 2027",
+      "group": "more",
+      "country": "덴마크",
+      "city": "코펜하겐",
+      "venue": "",
+      "date": "2027-05-09",
+      "start_time": "09:30",
+      "distances": [
+        {
+          "label": "마라톤 42.195km",
+          "note": "정원 35,000명 · 09:30(CET) 출발 · 추첨제 80,000명 이상 신청 후 매진"
+        }
+      ],
+      "entry": [
+        {
+          "type": "추첨제(매진)",
+          "text": "2027년 대회는 처음으로 추첨제를 도입해 80,000명 이상이 지원했고, 정원 35,000장이 모두 매진됐어요."
+        }
+      ],
+      "periods": [],
+      "fee": "",
+      "capacity": "35,000명(매진)",
+      "limit": "",
+      "age": "",
+      "course": "",
+      "highlights": "2027년부터 로열 아레나(Royal Arena)에서 엑스포를 열며, 유럽 대표 평지 도심 마라톤으로 꼽혀요.",
+      "official_url": "https://copenhagenmarathon.dk/en/",
+      "entry_url": "https://copenhagenmarathon.dk/en/",
+      "sources": [
+        "https://copenhagenmarathon.dk/en/",
+        "https://copenhagenmarathon.dk/en/massive-interest-in-copenhagen-marathon-more-than-80000-runners-apply-for-an-entry/"
+      ],
+      "reg_state": "full",
+      "reg_line": "2027 추첨제 35,000명 매진",
+      "checked": [
+        "대회일",
+        "출발 시각",
+        "정원",
+        "매진 상태",
+        "엔트리 방식"
+      ],
+      "unknown": [
+        "참가비",
+        "제한 시간",
+        "세부 출발 장소"
+      ],
+      "verified": "2026-12-28"
     }
   ]
 }

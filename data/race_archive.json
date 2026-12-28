@@ -129,22 +129,23 @@
 "official_url": "https://kdjrun.kr/",
 "organizer": "김대중재단 (주최), 김대중평화마라톤대회 조직위원회 (주관)",
 "reg_close": "2027-03-21",
-"reg_note": "접수 ~2027.3.21(일)까지(시작일은 공식 페이지에 표기 없음) · 전 종목 50,000원",
+"reg_note": "접수 ~2027.3.21(일)까지(시작일은 공식 페이지에 표기 없음) · 전 종목(하프·10km·5km) 50,000원 · 공식 홈페이지 개인/단체 참가신청 진행 중",
 "reg_open": null,
-"reg_state": "upcoming",
+"reg_state": "open",
 "reg_url": null,
 "region": "서울",
 "sources": {},
 "start_time": "08:00",
 "venue": "뚝섬 한강공원 수변무대",
 "verified": {
-"date": "2026-11-30",
+"date": "2026-12-28",
 "fields": [
 "대회일",
 "출발 시각",
 "장소",
 "종목·참가비",
-"접수 마감"
+"접수 마감",
+"접수 상태"
 ],
 "url": "https://kdjrun.kr/"
 }
@@ -2620,6 +2621,76 @@
 "start_time": null,
 "venue": "대전 엑스포 다리 밑 (갑천변)"
 },
+"r3a7c9e21": {
+"_last_seen": "2026-12-28",
+"category": null,
+"conflicts": [],
+"date": "2027-03-27",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": 45000,
+"km": 10,
+"label": "10km 개인전"
+},
+{
+"fee": 45000,
+"km": 5,
+"label": "5km 개인전"
+},
+{
+"fee": 90000,
+"km": 10,
+"label": "10km 커플런 (2인)",
+"note": "1팀(2인) 90,000원"
+},
+{
+"fee": 180000,
+"km": 10,
+"label": "10km 단체전 (4인 1조)",
+"note": "1팀 180,000원 · 여성 1인 이상 필수"
+},
+{
+"fee": 90000,
+"km": 5,
+"label": "5km 패밀리런 (3인 1조)",
+"note": "성인 2명 + 어린이 1명(2015년생 이후 무료)"
+}
+],
+"end_date": null,
+"fee_max": 180000,
+"fee_min": 45000,
+"id": "r3a7c9e21",
+"locality": "남양주시",
+"name": "제3회 봄바람 유러닝페스타",
+"official_url": "https://urfesta.com/2027/",
+"organizer": "유러닝페스타운영위원회",
+"reg_close": null,
+"reg_note": "2026.12.28(월)부터 선착순 마감(마감일 별도 표기 없음) · 5km·10km 개인전 각 45,000원, 10km 커플런(2인) 90,000원, 10km 단체전(4인 1조·여성 1인 이상 필수) 180,000원, 5km 패밀리런(성인 2+어린이 1) 90,000원",
+"reg_open": "2026-12-28",
+"reg_state": "open",
+"reg_url": null,
+"region": "경기",
+"sources": {},
+"start_time": "09:00",
+"venue": "남양주 도농체육공원",
+"verified": {
+"date": "2026-12-28",
+"fields": [
+"대회일",
+"출발 시각",
+"장소",
+"주최",
+"종목·참가비",
+"접수 시작",
+"접수 상태"
+],
+"url": "https://urfesta.com/2027/"
+}
+},
 "r3ba3b95c": {
 "_last_seen": "2026-11-07",
 "category": "걷기",
@@ -4540,6 +4611,57 @@
 "url": "https://soaam.runningdr.co.kr/"
 }
 },
+"r5e9a2c47": {
+"_last_seen": "2026-12-28",
+"category": "트레일",
+"conflicts": [],
+"date": "2027-04-17",
+"dist_tags": [
+"하프"
+],
+"distances": [
+{
+"fee": null,
+"km": 65,
+"label": "65K",
+"note": "성남누비길 한바퀴 · 참가비 미표기"
+},
+{
+"fee": null,
+"km": 21,
+"label": "21K",
+"note": "꽃길 탄천을 함께 · 참가비 미표기"
+}
+],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "r5e9a2c47",
+"locality": "성남시",
+"name": "2027 SEASON 1 SNTR (성남 트레일 레이스)",
+"official_url": "https://ktra.kr/",
+"organizer": "(사)대한트레일런협회",
+"reg_close": null,
+"reg_note": "2027.01.01(금) 낮 12시부터 참가신청 접수 시작 · 종목: 65K(성남누비길 한바퀴)·21K(꽃길 탄천을 함께) · 참가비·출발 시각·세부 집결 장소·접수 마감일은 공식 메인 페이지 미표기로 비움",
+"reg_open": "2027-01-01",
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "경기",
+"sources": {},
+"start_time": null,
+"venue": null,
+"verified": {
+"date": "2026-12-28",
+"fields": [
+"대회일",
+"주최",
+"종목",
+"접수 시작",
+"접수 상태"
+],
+"url": "https://ktra.kr/"
+}
+},
 "r5ebf8d91": {
 "_last_seen": "2026-11-22",
 "category": null,
@@ -5123,55 +5245,61 @@
 ],
 "distances": [
 {
-"fee": null,
-"km": 5.0,
-"label": "5km",
-"note": "전년도와 동일 예정 · 변경 가능"
-},
-{
-"fee": null,
-"km": 10.0,
-"label": "10km",
-"note": "전년도와 동일 예정 · 변경 가능"
-},
-{
-"fee": null,
+"fee": 45000,
 "km": 21.0975,
-"label": "Half",
-"note": "전년도와 동일 예정 · 변경 가능"
+"label": "하프",
+"note": "제한 3시간 · 선착순 2,000명 · 만 18세 이상"
 },
 {
-"fee": null,
-"km": 30.0,
-"label": "30km",
-"note": "전년도와 동일 예정 · 변경 가능"
+"fee": 40000,
+"km": 10,
+"label": "10km",
+"note": "제한 2시간 · 선착순 1,500명"
+},
+{
+"fee": 25000,
+"km": 5,
+"label": "5km (관외)",
+"note": "제한 1시간 · 선착순 1,000명(관내·외 합산)"
+},
+{
+"fee": 15000,
+"km": 5,
+"label": "5km (관내/성주군민)",
+"note": "성주군민 · 방문 수령"
 }
 ],
 "end_date": null,
-"fee_max": null,
-"fee_min": null,
+"fee_max": 45000,
+"fee_min": 15000,
 "id": "r66a02eec",
 "locality": "성주군",
 "name": "2027 성주 참외 전국 마라톤 대회",
 "official_url": "https://sjmelon.kr/",
 "organizer": "성주군체육회 (주관 성주군체육회·매일신문·성주군육상연맹)",
-"reg_close": null,
-"reg_note": "공식 홈페이지: 신청기간 '12월 중'(정확한 날짜 미공지) · 참가종목 '전년과 동일(추후 변동 가능)' · 문의 054-931-1414(성주군체육회)",
-"reg_open": null,
-"reg_state": "upcoming",
+"reg_close": "2026-12-30",
+"reg_note": "2026.12.28(월) 11:00 ~ 12.30(수) 4,500명 선착순(조기마감) · 28일 하프(개인) 2,000명, 29일 10km(개인) 1,500명, 30일 5km(개인) 1,000명 및 단체(전체종목) · 08:00 집결 / 09:00 출발 · 제한시간 하프 3시간·10km 2시간·5km 1시간 · 5km 관내(성주군민) 15,000원(택배 미발송)",
+"reg_open": "2026-12-28",
+"reg_state": "open",
 "reg_url": null,
 "region": "경북",
 "sources": {},
 "start_time": "09:00",
 "venue": "성주별고을체육공원",
 "verified": {
-"date": "2026-12-07",
+"date": "2026-12-28",
 "fields": [
 "대회일",
 "출발 시각",
-"주최"
+"장소",
+"주최",
+"종목·참가비",
+"접수 기간",
+"접수 상태",
+"정원",
+"제한 시간"
 ],
-"url": "https://sjmelon.kr/"
+"url": "https://sjmelon.kr/sub1_1.php"
 }
 },
 "r67f45c41": {
@@ -7306,6 +7434,59 @@
 "환불 기한"
 ],
 "url": "http://ysmarathon.co.kr/"
+}
+},
+"r8d4f1b63": {
+"_last_seen": "2026-12-28",
+"category": null,
+"conflicts": [],
+"date": "2027-04-04",
+"dist_tags": [
+"5K",
+"10K"
+],
+"distances": [
+{
+"fee": null,
+"km": 10,
+"label": "10km",
+"note": "선착순 2,500명 · 참가비 미공지"
+},
+{
+"fee": null,
+"km": 5,
+"label": "5km 건강달리기",
+"note": "선착순 1,500명 · 참가비 미공지"
+}
+],
+"end_date": null,
+"fee_max": null,
+"fee_min": null,
+"id": "r8d4f1b63",
+"locality": "창원시",
+"name": "국립창원대와 MBC경남이 함께하는 제3회 벚꽃마라톤 대회",
+"official_url": "https://run.cwnu.ac.kr/site/cwnurun/99db3cdca769c37e8b00648b843a24e1/2675167a1be1b06e9611807f7eb4e2c2",
+"organizer": "국립창원대학교, MBC경남",
+"reg_close": null,
+"reg_note": "접수 기간: 2027년 1월 중(정확한 시작·마감일 미공지, 모집 완료 시 조기 마감) · 선착순 총 4,000명(10km 2,500명·5km 건강달리기 1,500명) · 참가비·출발 시각은 공식 요강 페이지 미표기로 비움",
+"reg_open": null,
+"reg_state": "upcoming",
+"reg_url": null,
+"region": "경남",
+"sources": {},
+"start_time": null,
+"venue": "국립창원대학교 일원 (집결: 국립창원대학교 대운동장)",
+"verified": {
+"date": "2026-12-28",
+"fields": [
+"대회일",
+"장소",
+"주최",
+"종목",
+"정원",
+"접수 예정"
+],
+"url": "https://run.cwnu.ac.kr/site/cwnurun/99db3cdca769c37e8b00648b843a24e1/2675167a1be1b06e9611807f7eb4e2c2"
 }
 },
 "r8d84b1cc": {
@@ -11663,20 +11844,22 @@
 "official_url": "https://marathon.jejumbc.com/",
 "organizer": "한국실업육상연맹, 제주MBC (주관 제주특별자치도육상연맹)",
 "reg_close": null,
-"reg_note": "대회안내·접수는 공식 홈페이지에서 '준비 중' · 종목·참가비·접수 기간 미공지",
-"reg_open": null,
+"reg_note": "2027.1.11(월) 14:00 접수 시작(정원 마감 시 조기종료) · 참가 취소 및 환불 마감 2027.1.22(금) 14:00 · 종목·참가비·마감일은 공식 홈페이지 준비 중으로 비움",
+"reg_open": "2027-01-11",
 "reg_state": "upcoming",
 "reg_url": null,
 "region": "제주",
 "sources": {},
-"start_time": null,
+"start_time": "09:00",
 "venue": "한림종합운동장",
 "verified": {
-"date": "2026-11-16",
+"date": "2026-12-28",
 "fields": [
 "대회일",
+"출발 시각",
 "장소",
 "주최",
+"접수 시작",
 "접수 상태"
 ],
 "url": "https://marathon.jejumbc.com/"
@@ -12622,16 +12805,16 @@
 "official_url": "https://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af",
 "organizer": "전국마라톤협회",
 "reg_close": "2026-12-23",
-"reg_note": "공식 공지 「▶신청/입금/변경/환불 가능: 12/23(수)까지 (※최종마감일 확정)」(2026-12-16 게시, 2026-12-22 재확인): 최종마감일은 12/23(수) · 전국마라톤협회 접수 시스템 신청 마감 표시 2026.12.22 06:00, 입금 마감 표시 2026.12.31 06:00",
+"reg_note": "공식 공지 「▶신청/입금/변경/환불 가능: 12/23(수) 12:00까지 (※최종마감일 확정)」 경과 → 접수 마감 · 배번호 택배 발송 12/30(수) 예정",
 "reg_open": "2026-10-01",
-"reg_state": "open",
+"reg_state": "closed",
 "reg_url": null,
 "region": "충남",
 "sources": {},
 "start_time": null,
 "venue": "금산인삼엑스포주차장",
 "verified": {
-"date": "2026-12-22",
+"date": "2026-12-28",
 "fields": [
 "접수 마감",
 "접수 상태"

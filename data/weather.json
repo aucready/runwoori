@@ -5,64 +5,64 @@
  },
  "items": {
   "r4993d29a": {
-   "cat": "partly",
+   "cat": "cloud",
    "date": "2027-01-01",
-   "fetched": "2026-12-29T05:32:29+09:00",
+   "fetched": "2026-12-29T18:15:12+09:00",
    "geo": "city",
-   "label": "구름 조금",
+   "label": "흐림",
    "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
-   "tmax": -7.2,
-   "tmin": -13.5,
-   "tstart": -12.9,
-   "wind": 5.94
+   "tmax": -6.7,
+   "tmin": -13.1,
+   "tstart": -12.8,
+   "wind": 4.24
   },
   "r5d0604a7": {
-   "cat": "cloud",
+   "cat": "snow",
    "date": "2027-01-01",
-   "fetched": "2026-12-29T05:32:29+09:00",
+   "fetched": "2026-12-29T18:15:12+09:00",
    "geo": "venue",
-   "label": "흐림",
+   "label": "약한 눈",
    "pop": 2,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:11",
-   "tmax": -3.5,
-   "tmin": -8.5,
-   "tstart": -6.7,
-   "wind": 6.28
+   "tmax": -3.7,
+   "tmin": -8.9,
+   "tstart": -6.6,
+   "wind": 7.85
   },
   "r7bf2d16e": {
    "cat": "cloud",
    "date": "2027-01-02",
-   "fetched": "2026-12-29T05:32:29+09:00",
+   "fetched": "2026-12-29T18:15:12+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 4,
+   "pop": 10,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 5.1,
-   "tmin": -0.3,
-   "tstart": 3.0,
-   "wind": 7.58
+   "tmax": 5.5,
+   "tmin": -0.4,
+   "tstart": 3.4,
+   "wind": 8.37
   },
   "rd9643408": {
    "cat": "cloud",
    "date": "2027-01-03",
-   "fetched": "2026-12-29T05:32:29+09:00",
+   "fetched": "2026-12-29T18:15:12+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 2,
+   "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 2.2,
-   "tmin": -5.9,
-   "tstart": -3.2,
-   "wind": 5.33
+   "tmax": 1.8,
+   "tmin": -8.9,
+   "tstart": -5.9,
+   "wind": 6.32
   }
  },
  "pending": {
@@ -518,5 +518,5 @@
   "no_coords": 42,
   "pending": 88
  },
- "updated": "2026-12-29T05:32:29+09:00"
+ "updated": "2026-12-29T18:15:12+09:00"
 }

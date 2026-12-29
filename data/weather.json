@@ -5,64 +5,64 @@
  },
  "items": {
   "r4993d29a": {
-   "cat": "cloud",
+   "cat": "partly",
    "date": "2027-01-01",
-   "fetched": "2026-12-29T18:15:12+09:00",
+   "fetched": "2026-12-30T05:37:05+09:00",
    "geo": "city",
-   "label": "흐림",
+   "label": "구름 조금",
    "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
-   "tmax": -6.7,
-   "tmin": -13.1,
-   "tstart": -12.8,
-   "wind": 4.24
+   "tmax": -6.5,
+   "tmin": -13.0,
+   "tstart": -12.7,
+   "wind": 3.94
   },
   "r5d0604a7": {
    "cat": "snow",
    "date": "2027-01-01",
-   "fetched": "2026-12-29T18:15:12+09:00",
+   "fetched": "2026-12-30T05:37:05+09:00",
    "geo": "venue",
    "label": "약한 눈",
    "pop": 2,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:11",
-   "tmax": -3.7,
+   "tmax": -3.9,
    "tmin": -8.9,
    "tstart": -6.6,
-   "wind": 7.85
+   "wind": 7.5
   },
   "r7bf2d16e": {
    "cat": "cloud",
    "date": "2027-01-02",
-   "fetched": "2026-12-29T18:15:12+09:00",
+   "fetched": "2026-12-30T05:37:05+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 10,
+   "pop": 9,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 5.5,
-   "tmin": -0.4,
-   "tstart": 3.4,
-   "wind": 8.37
+   "tmax": 5.7,
+   "tmin": -0.2,
+   "tstart": 4.4,
+   "wind": 9.08
   },
   "rd9643408": {
-   "cat": "cloud",
+   "cat": "sun",
    "date": "2027-01-03",
-   "fetched": "2026-12-29T18:15:12+09:00",
+   "fetched": "2026-12-30T05:37:05+09:00",
    "geo": "venue",
-   "label": "흐림",
+   "label": "대체로 맑음",
    "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 1.8,
-   "tmin": -8.9,
-   "tstart": -5.9,
-   "wind": 6.32
+   "tmax": 0.1,
+   "tmin": -9.4,
+   "tstart": -6.2,
+   "wind": 6.44
   }
  },
  "pending": {
@@ -518,5 +518,5 @@
   "no_coords": 42,
   "pending": 88
  },
- "updated": "2026-12-29T18:15:12+09:00"
+ "updated": "2026-12-30T05:37:05+09:00"
 }

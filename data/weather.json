@@ -4,65 +4,80 @@
   "overseas": 14
  },
  "items": {
+  "r0b1bdfde": {
+   "cat": "sun",
+   "date": "2027-01-10",
+   "fetched": "2026-12-31T05:33:16+09:00",
+   "geo": "venue",
+   "label": "대체로 맑음",
+   "pop": 31,
+   "provider": "open-meteo",
+   "source": "Open-Meteo",
+   "start_time": "11:00",
+   "tmax": 6.0,
+   "tmin": -7.5,
+   "tstart": -0.3,
+   "wind": 3.56
+  },
   "r4993d29a": {
-   "cat": "partly",
+   "cat": "sun",
    "date": "2027-01-01",
-   "fetched": "2026-12-30T05:37:05+09:00",
+   "fetched": "2026-12-31T05:33:16+09:00",
    "geo": "city",
-   "label": "구름 조금",
-   "pop": 0,
+   "label": "대체로 맑음",
+   "pop": 2,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "09:00",
-   "tmax": -6.5,
-   "tmin": -13.0,
+   "tmax": -6.9,
+   "tmin": -13.1,
    "tstart": -12.7,
-   "wind": 3.94
+   "wind": 4.0
   },
   "r5d0604a7": {
    "cat": "snow",
    "date": "2027-01-01",
-   "fetched": "2026-12-30T05:37:05+09:00",
+   "fetched": "2026-12-31T05:33:16+09:00",
    "geo": "venue",
-   "label": "약한 눈",
-   "pop": 2,
+   "label": "눈",
+   "pop": 1,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:11",
-   "tmax": -3.9,
-   "tmin": -8.9,
-   "tstart": -6.6,
-   "wind": 7.5
+   "tmax": -4.1,
+   "tmin": -9.8,
+   "tstart": -6.7,
+   "wind": 7.45
   },
   "r7bf2d16e": {
    "cat": "cloud",
    "date": "2027-01-02",
-   "fetched": "2026-12-30T05:37:05+09:00",
+   "fetched": "2026-12-31T05:33:16+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 9,
+   "pop": 22,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 5.7,
-   "tmin": -0.2,
-   "tstart": 4.4,
-   "wind": 9.08
+   "tmax": 5.3,
+   "tmin": 1.2,
+   "tstart": 4.1,
+   "wind": 8.72
   },
   "rd9643408": {
-   "cat": "sun",
+   "cat": "partly",
    "date": "2027-01-03",
-   "fetched": "2026-12-30T05:37:05+09:00",
+   "fetched": "2026-12-31T05:33:16+09:00",
    "geo": "venue",
-   "label": "대체로 맑음",
+   "label": "구름 조금",
    "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 0.1,
-   "tmin": -9.4,
-   "tstart": -6.2,
-   "wind": 6.44
+   "tmax": 0.5,
+   "tmin": -8.8,
+   "tstart": -5.5,
+   "wind": 5.03
   }
  },
  "pending": {
@@ -200,11 +215,6 @@
    "date": "2027-04-11",
    "geo": "venue",
    "show_from": "2027-04-01"
-  },
-  "r0b1bdfde": {
-   "date": "2027-01-10",
-   "geo": "venue",
-   "show_from": "2026-12-31"
   },
   "r0ca9f407": {
    "date": "2027-04-10",
@@ -514,9 +524,9 @@
  "schema": 1,
  "stats": {
   "failed_requests": 0,
-  "forecast": 4,
+  "forecast": 5,
   "no_coords": 42,
-  "pending": 88
+  "pending": 87
  },
- "updated": "2026-12-30T05:37:05+09:00"
+ "updated": "2026-12-31T05:33:16+09:00"
 }

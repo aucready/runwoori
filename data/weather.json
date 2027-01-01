@@ -5,79 +5,49 @@
  },
  "items": {
   "r0b1bdfde": {
-   "cat": "cloud",
+   "cat": "snow",
    "date": "2027-01-10",
-   "fetched": "2027-01-01T05:36:30+09:00",
+   "fetched": "2027-01-02T05:34:47+09:00",
    "geo": "venue",
-   "label": "흐림",
-   "pop": 10,
+   "label": "약한 눈",
+   "pop": 18,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "11:00",
-   "tmax": 3.2,
-   "tmin": -7.2,
-   "tstart": -1.2,
-   "wind": 1.26
-  },
-  "r4993d29a": {
-   "cat": "partly",
-   "date": "2027-01-01",
-   "fetched": "2027-01-01T05:36:30+09:00",
-   "geo": "city",
-   "label": "구름 조금",
-   "pop": 0,
-   "provider": "open-meteo",
-   "source": "Open-Meteo",
-   "start_time": "09:00",
-   "tmax": -6.4,
-   "tmin": -12.8,
-   "tstart": -12.6,
-   "wind": 4.12
-  },
-  "r5d0604a7": {
-   "cat": "snow",
-   "date": "2027-01-01",
-   "fetched": "2027-01-01T05:36:30+09:00",
-   "geo": "venue",
-   "label": "눈",
-   "pop": 0,
-   "provider": "open-meteo",
-   "source": "Open-Meteo",
-   "start_time": "11:11",
-   "tmax": -3.3,
-   "tmin": -9.0,
-   "tstart": -6.4,
-   "wind": 7.78
+   "tmax": 2.4,
+   "tmin": -5.0,
+   "tstart": 0.5,
+   "wind": 2.57
   },
   "r7bf2d16e": {
    "cat": "cloud",
    "date": "2027-01-02",
-   "fetched": "2027-01-01T05:36:30+09:00",
+   "fetched": "2027-01-02T05:34:47+09:00",
    "geo": "venue",
    "label": "흐림",
-   "pop": 18,
+   "pop": 8,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
    "tmax": 4.5,
-   "tmin": 1.0,
-   "tstart": 3.4,
-   "wind": 9.36
+   "tmin": 0.8,
+   "tstart": 3.6,
+   "wind": 9.24
   },
   "rd9643408": {
    "cat": "sun",
    "date": "2027-01-03",
-   "fetched": "2027-01-01T05:36:30+09:00",
+   "fetched": "2027-01-02T05:34:47+09:00",
    "geo": "venue",
-   "label": "맑음",
+   "label": "대체로 맑음",
    "pop": 0,
    "provider": "open-meteo",
    "source": "Open-Meteo",
    "start_time": "10:00",
-   "tmax": 0.6,
-   "tmin": -8.5,
-   "tstart": -4.5,
-   "wind": 4.7
+   "tmax": 1.1,
+   "tmin": -9.5,
+   "tstart": -5.1,
+   "wind": 4.05
   }
  },
  "pending": {
@@ -524,9 +494,9 @@
  "schema": 1,
  "stats": {
   "failed_requests": 0,
-  "forecast": 5,
-  "no_coords": 42,
+  "forecast": 3,
+  "no_coords": 41,
   "pending": 87
  },
- "updated": "2027-01-01T05:36:30+09:00"
+ "updated": "2027-01-02T05:34:47+09:00"
 }

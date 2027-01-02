@@ -3518,17 +3518,24 @@
 "name": "제5회 코리아오픈레이스",
 "official_url": "https://www.koreaopenrace.com/",
 "organizer": "굿피플착한사람들",
-"reg_close": "2027-02-13",
-"reg_note": "2026.12.18 ~ 2027.02.13",
+"reg_close": null,
+"reg_note": "2026.12.18부터 선착순 마감",
 "reg_open": "2026-12-18",
 "reg_state": "open",
 "reg_url": null,
 "region": "서울",
-"sources": {
-"kormarathon": "https://www.kormarathon.com/ko/races/korea-open-race-fa305d7772744bfebfe9466a5d01437e"
-},
+"sources": {},
 "start_time": null,
-"venue": "뚝섬한강공원 수변광장"
+"venue": "뚝섬한강공원 수변광장",
+"verified": {
+"date": "2027-01-02",
+"fields": [
+"접수 시작",
+"접수 마감",
+"접수 상태"
+],
+"url": "https://www.koreaopenrace.com/diorun/index.html"
+}
 },
 "r491a9ae2": {
 "_last_seen": "2027-01-02",
@@ -8139,17 +8146,23 @@
 "name": "제34회 3.15 마라톤대회",
 "official_url": "https://www.masanmarathon.or.kr/marathon34/main.php",
 "organizer": "3.15 의거 기념사업회",
-"reg_close": "2027-02-28",
-"reg_note": "2026.12.15 ~ 2027.02.28",
+"reg_close": null,
+"reg_note": "공식 홈페이지에 참가접수 마감으로 표시 (2027.01.02 확인)",
 "reg_open": "2026-12-15",
-"reg_state": "open",
+"reg_state": "closed",
 "reg_url": null,
 "region": "경남",
-"sources": {
-"kormarathon": "https://www.kormarathon.com/ko/races/3-15-marathon-6f1112df3bf94b43b569af1d4250a250"
-},
+"sources": {},
 "start_time": null,
-"venue": "마산 3.15 해양누리공원"
+"venue": "마산 3.15 해양누리공원",
+"verified": {
+"date": "2027-01-02",
+"fields": [
+"접수 마감",
+"접수 상태"
+],
+"url": "https://www.masanmarathon.or.kr/marathon34/application_info.php"
+}
 },
 "r9be770e4": {
 "_last_seen": "2027-01-02",
@@ -8194,8 +8207,8 @@
 "name": "제3회 영광광풍마라톤",
 "official_url": "https://mara1080.com/event/92394e8e-a27c-4c3a-b286-7233340a9e7a",
 "organizer": "영광군민의날 추진위원회/집행위원회",
-"reg_close": "2026-12-31",
-"reg_note": "전국마라톤협회 접수 시스템 신청 마감 2026.12.31 06:00 (선착순 마감)",
+"reg_close": "2027-02-28",
+"reg_note": "전국마라톤협회 접수 시스템의 현재 신청 마감일 2027.02.28 · 선착순으로 조기 마감될 수 있음",
 "reg_open": "2026-09-21",
 "reg_state": "open",
 "reg_url": null,
@@ -8204,7 +8217,7 @@
 "start_time": null,
 "venue": "영광스포티움",
 "verified": {
-"date": "2026-12-21",
+"date": "2027-01-02",
 "fields": [
 "접수 마감",
 "접수 상태"

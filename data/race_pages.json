@@ -1995,11 +1995,11 @@
 "id": "r485e6711",
 "url": "https://runwoori.com/race/r485e6711.html",
 "lastmod": "2027-01-02",
-"indexable": false,
+"indexable": true,
 "listed": true,
-"noindex_reason": "unverified",
+"noindex_reason": "",
 "ended": false,
-"hash": "8b5c294e12751ef2"
+"hash": "6b39bda4878f3e70"
 },
 {
 "id": "r651cbf94",
@@ -2165,11 +2165,11 @@
 "id": "r9b9c578d",
 "url": "https://runwoori.com/race/r9b9c578d.html",
 "lastmod": "2027-01-02",
-"indexable": false,
+"indexable": true,
 "listed": true,
-"noindex_reason": "unverified",
+"noindex_reason": "",
 "ended": false,
-"hash": "e3812ab901ba63f4"
+"hash": "0518aaf18abf0229"
 },
 {
 "id": "r9be770e4",
@@ -2179,7 +2179,7 @@
 "listed": true,
 "noindex_reason": "",
 "ended": false,
-"hash": "05591938f8dbc92f"
+"hash": "a8c76a5619154f02"
 },
 {
 "id": "rd7d8776f",

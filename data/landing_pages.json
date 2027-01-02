@@ -54,7 +54,7 @@
 "priority": "0.8",
 "lastmod": "2027-01-02",
 "hash": "655c8afc32f5c0a5",
-"chars": 2629
+"chars": 2628
 },
 {
 "path": "month/2027-02.html",
@@ -75,8 +75,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2027-01-02",
-"hash": "ef10b06af6ed886b",
-"chars": 3433
+"hash": "887d6c449b43dd4e",
+"chars": 3421
 },
 {
 "path": "month/2027-04.html",
@@ -109,7 +109,7 @@
 "priority": "0.7",
 "lastmod": "2027-01-02",
 "hash": "bb112ebbb764c82e",
-"chars": 3346
+"chars": 3339
 },
 {
 "path": "region/gyeonggi.html",
@@ -141,8 +141,8 @@
 "changefreq": "daily",
 "priority": "0.7",
 "lastmod": "2027-01-02",
-"hash": "d66a69081a931a58",
-"chars": 2265
+"hash": "29dc60f20fb1b2a0",
+"chars": 2205
 },
 {
 "path": "region/jeonnam.html",
@@ -152,8 +152,8 @@
 "changefreq": "daily",
 "priority": "0.7",
 "lastmod": "2027-01-02",
-"hash": "92320eb5fe0ec514",
-"chars": 2301
+"hash": "7691bc397a7da86a",
+"chars": 2306
 },
 {
 "path": "region/chungnam.html",
@@ -240,7 +240,7 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2027-01-02",
-"hash": "04e743e1047e4a40",
+"hash": "ac3f61241364beda",
 "chars": 4292
 },
 {
@@ -251,8 +251,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2027-01-02",
-"hash": "c4252791396211a7",
-"chars": 5025
+"hash": "92dd437d16958d4d",
+"chars": 5090
 },
 {
 "path": "distance/10k.html",
@@ -262,8 +262,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2027-01-02",
-"hash": "639ceef3e5f21148",
-"chars": 6488
+"hash": "92bfda9bc340170c",
+"chars": 6491
 },
 {
 "path": "distance/5k.html",
@@ -273,8 +273,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2027-01-02",
-"hash": "4599e7ceb7695e7d",
-"chars": 6048
+"hash": "cfe2695e252fb5fc",
+"chars": 6051
 },
 {
 "path": "distance/full.html",
@@ -295,19 +295,19 @@
 "changefreq": "daily",
 "priority": "0.9",
 "lastmod": "2027-01-02",
-"hash": "f8659c5c5e77f661",
-"chars": 5814
+"hash": "3ff89c3b6c2e7fbf",
+"chars": 5817
 },
 {
 "path": "registration/half.html",
 "url": "https://runwoori.com/registration/half.html",
 "indexable": true,
-"count": 29,
+"count": 30,
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2027-01-02",
-"hash": "bf17d02f3dd78b51",
-"chars": 4318
+"hash": "7ebe7e1143921e20",
+"chars": 4382
 },
 {
 "path": "registration/10k.html",
@@ -317,8 +317,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2027-01-02",
-"hash": "f52db1df736e51dd",
-"chars": 5393
+"hash": "b51d0efe40d0939c",
+"chars": 5389
 },
 {
 "path": "registration/5k.html",
@@ -328,8 +328,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2027-01-02",
-"hash": "2842f32b3f0c5743",
-"chars": 5257
+"hash": "0caaf51ef9a08db5",
+"chars": 5253
 },
 {
 "path": "marathon-fee.html",
@@ -339,8 +339,8 @@
 "changefreq": "daily",
 "priority": "0.8",
 "lastmod": "2027-01-02",
-"hash": "60ada6323aba1c15197",
-"chars": 3245
+"hash": "c358d34bc1ebe1c3197",
+"chars": 3244
 },
 {
 "path": "marathon-diary.html",
